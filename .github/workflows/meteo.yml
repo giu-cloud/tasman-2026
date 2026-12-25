@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: meteo
   cancel-in-progress: false
@@ -41,3 +42,5 @@ jobs:
           ls gribs/*.grb2 > /dev/null 2>&1 || { echo "Nessuna corsa nuova."; exit 0; }
           gh release upload gribs gribs/*.grb2 -R "$GITHUB_REPOSITORY" --clobber
           python tools/build_gribs.py --index gribs
+          # corsa nuova di vento: si rifanno le rotte
+          [ "$(ls gribs | grep -cE '^(gfs|ecmwf)_')" -gt 0 ] && gh workflow run rotte.yml --ref main || true

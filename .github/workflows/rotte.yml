@@ -1,0 +1,75 @@
+name: rotte
+# Calcola le rotte quando arriva una corsa nuova (lo lancia il lavoro meteo) o a mano, e le pubblica sul ramo "rotte".
+# Il motore di calcolo è privato: si scarica con una chiave di sola lettura, si compila e si cancella. Niente registri.
+on:
+  schedule:
+    - cron: "50 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rotte
+  cancel-in-progress: false
+jobs:
+  rotte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: c'è la chiave?
+        env:
+          CHIAVE: ${{ secrets.SHIFT_SOURCE_READ }}
+        run: '[ -n "$CHIAVE" ] || { echo "::error::manca il segreto SHIFT_SOURCE_READ"; exit 1; }'
+      - uses: actions/checkout@v4
+        with:
+          repository: giu-cloud/Shift
+          token: ${{ secrets.SHIFT_SOURCE_READ }}
+          path: motore
+          persist-credentials: false
+          sparse-checkout: |
+            app/src/main/java/app/regata/core
+            app/src/main/assets/maps
+            app/src/main/assets/polars
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: compila
+        run: |
+          curl -sSL --retry 3 -o "$RUNNER_TEMP/k.zip" https://github.com/JetBrains/kotlin/releases/download/v2.1.0/kotlin-compiler-2.1.0.zip
+          unzip -q "$RUNNER_TEMP/k.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/kotlinc/bin/kotlinc" -J-Xmx5g -nowarn -jvm-target 17 -include-runtime -d "$RUNNER_TEMP/m.jar" motore/app/src/main/java/app/regata/core/*.kt rotte/Rotte.kt > /dev/null 2>&1 || { echo "::error::compilazione non riuscita (dettagli non mostrati)"; exit 1; }
+          mkdir "$RUNNER_TEMP/dati"
+          cp motore/app/src/main/assets/maps/world.rgm "$RUNNER_TEMP/dati/"
+          cp motore/app/src/main/assets/polars/First40_ORC2026.csv "$RUNNER_TEMP/dati/First40.csv"
+          rm -rf motore
+      - name: posizioni, rotte di prima, GRIB
+        run: |
+          U="https://github.com/${{ github.repository }}.git"
+          git clone -q --depth 1 -b posizioni "$U" "$RUNNER_TEMP/pos"
+          # se il ramo c'è ma non si scarica il giro si ferma: ripartire da zero cancellerebbe lo storico
+          if git ls-remote --exit-code --heads origin rotte > /dev/null; then
+            git clone -q --depth 1 -b rotte "$U" "$RUNNER_TEMP/prima"
+          elif [ $? -ne 2 ]; then exit 1; fi
+          mkdir g; gh release download gribs --dir g --pattern 'ecmwf_*.grb2' --pattern 'gfs_*.grb2'; ls g
+      - name: calcola
+        id: calcola
+        env:
+          MAPPA: ${{ runner.temp }}/dati/world.rgm
+          POLARE_VIRTUALE: ${{ runner.temp }}/dati/First40.csv
+        run: python3 rotte/rotte.py "$RUNNER_TEMP/pos" "$RUNNER_TEMP/prima" "$RUNNER_TEMP/dopo" g "java -Xmx6g -cp $RUNNER_TEMP/m.jar RotteKt"
+      - name: pubblica
+        if: always()
+        run: |
+          rm -rf "$RUNNER_TEMP/m.jar" "$RUNNER_TEMP/dati"
+          cd "$RUNNER_TEMP/dopo" && [ -s rotte.json ] || { echo "niente da pubblicare"; exit 0; }
+          [ "$(find . -name '*.jar' -o -name '*.kt' -o -name '*.class' -o -name '*.rgm' | wc -l)" = 0 ] || exit 1
+          git init -q -b rotte
+          git config user.name "tasman"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Rotte $(date -u +%d/%m\ %H:%MZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" rotte:rotte
