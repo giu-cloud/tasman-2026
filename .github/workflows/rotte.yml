@@ -54,7 +54,7 @@ jobs:
           if git ls-remote --exit-code --heads origin rotte > /dev/null; then
             git clone -q --depth 1 -b rotte "$U" "$RUNNER_TEMP/prima"
           elif [ $? -ne 2 ]; then exit 1; fi
-          mkdir g; gh release download gribs --dir g --pattern 'ecmwf_*.grb2' --pattern 'gfs_*.grb2'; ls g
+          mkdir g; set -f; gh release download gribs --dir g $(for m in ecmwf gfs icon ukmo gem aifs corrente; do echo "--pattern ${m}_*.grb2"; done); ls g
       - name: calcola
         id: calcola
         env:

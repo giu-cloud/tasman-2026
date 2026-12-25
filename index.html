@@ -33,10 +33,10 @@ footer{padding:4px 12px 20px;color:var(--m);font-size:13px;max-width:75ch}footer
 <a class="t" href="https://github.com/giu-cloud/tasman-2026/actions/workflows/rotte.yml" target="_blank" rel="noopener">Ricalcola</a></div>
 <div class="scorri"><table><thead><tr><th>Barca<th>Restano<th>Arrivo, rotta ideale<th>Il modello più ottimista<th>Il più pessimista<th>Cambio dall'ultima corsa<th>Rispetto alla lepre</tr></thead><tbody id="righe"></tbody></table></div>
 <section id="torre" aria-label="Tower, le barche seguite"></section>
-<footer><p><b>Virtual 40</b> è una barca simulata: naviga nel vento dei modelli, non in quello vero. Segue la rotta ideale, navigata nel vento ECMWF. Il confronto con la flotta è un gioco, non una misura. I calcoli non contengono la corrente.</p>
+<footer><p><b>Virtual 40</b> è una barca simulata: naviga nel vento dei modelli, non in quello vero. Segue la rotta ideale, navigata nel vento ECMWF. Il confronto con la flotta è un gioco, non una misura. <span id="cor"></span></p>
 <p>La <b>rotta ideale</b> si sceglie provando ogni rotta nel vento di tutti i modelli: non è la più veloce in uno, è quella che conviene sapendo che nessuno ha ragione del tutto. L'arrivo è la media tra i modelli.</p>
 <p>La <b>lepre</b> è la rotta calcolata prima del via: il tempo dice di quanto la barca è avanti o indietro rispetto a quella previsione, con la rotta o il modello scelto. Le velocità vengono dai certificati ORC al 95%; per Challenge si usa quello di un altro Sydney 38. Ore italiane.</p>
-<p>Pagina personale, non ufficiale; non usare per la navigazione. Posizioni: <a href="https://yb.tl/rolexs2h2026">YB Tracking</a>. Vento: ECMWF open data (CC-BY-4.0, ritagliato, IFS e AIFS), GFS NOAA, ICON del DWD, UK Met Office e GEM canadese presi da <a href="https://open-meteo.com/">Open-Meteo</a> (CC-BY-4.0). Polari: dati ORC.</p></footer>
+<p>Pagina personale, non ufficiale; non usare per la navigazione. Posizioni: <a href="https://yb.tl/rolexs2h2026">YB Tracking</a>. Vento: ECMWF open data (CC-BY-4.0, ritagliato, IFS e AIFS), GFS NOAA, ICON del DWD, UK Met Office e GEM canadese presi da <a href="https://open-meteo.com/">Open-Meteo</a> (CC-BY-4.0). Corrente: Mercator Ocean, da Open-Meteo. Polari: dati ORC.</p></footer>
 <script>
 const R='https://raw.githubusercontent.com/giu-cloud/tasman-2026/',VIA=1798250400,VC='#ffd23f';
 const COL={'Challenge':'#ff7a59','Navy One':'#4cc9f0','Wings':'#9ef01a','Sticky':'#f5a3ff'},GEM={'PhillipCapital Faster Forward':'#ff7a59','Rising Sun':'#4cc9f0','Llama II':'#9ef01a'};
@@ -83,11 +83,12 @@ function avvisi(e){const o=Date.now()/1000,a=[],u=D.stato?.ultima_posizione;if(e
 if(D.rotte&&o-D.rotte.calcolato>9*3600)a.push(`Rotte vecchie, calcolate ${fmt(D.rotte.calcolato)}.`);$('avviso').textContent=a.join(' ');
 $('stato').textContent=`${D.flotta?.barche.length??'–'} barche, ultima posizione ${fmt(u)} · rotte ${fmt(D.rotte?.calcolato)}`+(D.rotte?' ('+Object.entries(D.rotte.corse).map(([k,c])=>`${NOMI[k]} ${new Date(c*1000).getUTCDate()}/12 ${String(new Date(c*1000).getUTCHours()).padStart(2,'0')}Z`).join(', ')+')':'')}
 async function prendiVento(){const m=mv(),c=D.rotte?.corse[m];if(!c||D.vento[m]?.corsa==c)return;try{D.vento[m]=await j('rotte/vento_'+m+'.json');muovi()}catch{}}
+function notaCorrente(){const c=D.rotte?.corrente;$('cor').textContent=c?`Le rotte tengono conto della corrente prevista (maree comprese), del ${+c.slice(6,8)}/${+c.slice(4,6)}.`:'Le rotte di questo giro non contengono la corrente.'}
 let giro=0;async function carica(){const vivo=Math.abs($('ora').value-Date.now()/1000)<1200,e=[],L=[['flotta','posizioni/flotta.json'],['stato','posizioni/stato.json'],['rotte','rotte/rotte.json']];if(giro%6==0)L.push(['tracce','posizioni/tracce.json']);
 await Promise.all(L.map(async([k,p])=>{try{D[k]=await j(p)}catch{e.push(k)}}));
 const o=Math.round(Date.now()/1000),r=$('ora'),fine=Math.max(...(D.rotte?.barche||[]).flatMap(b=>Object.values(b.rotte).map(x=>x.eta||0)),o+86400),x=+r.value;r.min=Math.min(VIA,o);r.max=fine;r.step=600;r.value=giro==0||vivo?o:x;
 const gr=[...new Set((D.flotta?.barche||[]).flatMap(b=>[...(b.gruppi||[]),...Object.keys(b.classi||{})]))].filter(z=>z&&z!='ALL BOATS').sort(),s=$('gruppo');if(gr.length){const v=s.value;s.replaceChildren(new Option('Tutta la flotta',''),...gr.map(z=>new Option(z)));s.value=gr.includes(v)?v:'';s.hidden=false}
-giro++;fissi();muovi();tabella();torre();avvisi(e);prendiVento()}
+giro++;fissi();muovi();tabella();torre();avvisi(e);notaCorrente();prendiVento()}
 $('ora').oninput=muovi;$('adesso').onclick=()=>{$('ora').value=Date.now()/1000;muovi()};$('modello').onchange=()=>{fissi();muovi();tabella();torre();prendiVento()};$('gruppo').onchange=muovi;
 carica();setInterval(carica,300000);
 </script></body></html>

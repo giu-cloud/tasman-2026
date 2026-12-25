@@ -5,7 +5,7 @@ import java.util.concurrent.Executors
 
 /* Un lavoro per riga (tabulazioni): id, polare, grib, lat, lon, ora di partenza (s), prime boe già passate, file d'uscita.
    La riga "ideale": ideale, id, polare, elenco dei GRIB (nome=file, separati da virgole), lat, lon, ora, boe già passate, GRIB
-   in cui navigarla (o -), file d'uscita. Dà la rotta più veloce di ogni modello e la rotta ideale su tutti.
+   in cui navigarla (o -), corrente (o -), file d'uscita. Dà la rotta più veloce di ogni modello e la rotta ideale su tutti.
    La riga "vento" scrive il campo di vento per la pagina: vento, grib, file d'uscita. */
 val S = PassMode.STARBOARD; val P = PassMode.PORT
 val VIA = listOf(PathPoint(-33.8295, 151.28033, S, 0.1), PathPoint(-33.837, 151.30233, S, 0.1), PathPoint(-43.25, 148.0, S, 0.3),
@@ -31,11 +31,11 @@ val PAR = RouteParams(stepMin = 30.0, efficiency = 0.95)
 fun ideale(f: List<String>, coast: CoastIndex) {
     val t0 = f[6].toLong() * 1000; val fatte = f[7].toInt(); val da = LatLon(f[4].toDouble(), f[5].toDouble()); val via = VIA.drop(fatte)
     val polar = (PolarParser.parse(File(f[2]).readText(), File(f[2]).name) as BoatFile.PolarFile).polar
-    val model = BoatModel(polar, PAR); val terra = coast.onLand(da.lat, da.lon)
+    val cor = corrente(f[9]); val model = BoatModel(polar, PAR, currents = cor); val terra = coast.onLand(da.lat, da.lon)
     val nomi = f[3].split(',').map { it.split('=') }
     val fatti = nomi.map { (nome, file) -> Triple(nome, grib(file), Pathway.route(grib(file), model, coast, da, via, FINE, t0)) }
     val casi = fatti.map { (nome, w, r) -> WindCase(nome, w, null, nome.substringBefore('_'), w.refTimeMs, r, Pathway.direct(w, model, coast, da, via, FINE, t0)) }
-    val res = IdealRoute.analyse(casi, polar, PAR, null, null, coast, null, da, FINE, t0, IdealOptions(simpleCandidates = via.isNotEmpty(), oroWind = false, guard = true, guardMin = true), via = via)
+    val res = IdealRoute.analyse(casi, polar, PAR, null, cor, coast, null, da, FINE, t0, IdealOptions(simpleCandidates = via.isNotEmpty(), oroWind = false, guard = true, guardMin = true), via = via)
     val sb = StringBuilder("{\"modelli\":{" + fatti.joinToString(",") { (nome, w, r) -> q(nome) + ":" + esito(nome, w, r, t0, da, fatte, terra) } + "}")
     if (res != null && res.idealPoints.size > 1) {
         val c = res.candidates[res.chosen]; val h = res.expectedH(); val a = res.arrivalRangeH()
@@ -48,8 +48,11 @@ fun ideale(f: List<String>, coast: CoastIndex) {
             sb.append(",\"navigata\":" + esito("navigata", w, r, t0, da, fatte, terra))
         }
     }
-    File(f[9]).writeText(sb.append("}").toString())
+    File(f[10]).writeText(sb.append("}").toString())
 }
+
+val correnti = java.util.concurrent.ConcurrentHashMap<String, CurrentGrid>()
+fun corrente(f: String): CurrentGrid? = if (f == "-") null else synchronized(correnti) { correnti.getOrPut(f) { CurrentGrid.from(GribReader.read(File(f).readBytes())) ?: error("GRIB senza corrente") } }
 
 fun rotta(f: List<String>, coast: CoastIndex) {
     val w = grib(f[2]); val t0 = f[5].toLong() * 1000; val fatte = f[6].toInt(); val da = LatLon(f[3].toDouble(), f[4].toDouble())

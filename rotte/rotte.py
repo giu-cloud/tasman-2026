@@ -67,7 +67,7 @@ def corse():
 
 
 def calcola(lavori):
-    """lavori: ("ideale", id, polare, GRIB, lat, lon, ora, boe fatte, GRIB in cui navigare) -> {id: {modelli, ideale, navigata}}"""
+    """lavori: ("ideale", id, polare, GRIB, lat, lon, ora, boe fatte, GRIB in cui navigare, corrente) -> {id: {modelli, ideale, navigata}}"""
     tmp = os.path.join(OUT, "tmp"); os.makedirs(tmp, exist_ok=True)
     righe = []
     for k, x in enumerate(lavori):
@@ -103,6 +103,15 @@ def scenari(cs, t=None):
     return out
 
 
+def corrente(t):
+    """L'ultima corrente uscita all'ora t che copre almeno i tre giorni e mezzo dopo; - se non c'è."""
+    v = []
+    for f in glob.glob(os.path.join(GRIBS, "corrente_*.grb2")):
+        r = int(dt.datetime.strptime(os.path.basename(f)[9:19], "%Y%m%d%H").replace(tzinfo=dt.timezone.utc).timestamp())
+        if r <= t < r + 150 * 3600 - 84 * 3600: v.append((r, f))
+    return max(v)[1] if v else "-"
+
+
 def elenco(l):
     return ",".join(os.path.basename(c["file"])[:-5] + "=" + c["file"] for c in l)
 
@@ -113,7 +122,7 @@ def virtuale(st, cs, polare):
     def piano(t, la, lo, fatte):
         s = scenari(cs, t); v = [c for c in s if c["modello"] == "ecmwf"] or [c for c in s if c["modello"] == "gfs"]
         if not v: return None
-        r = calcola([("ideale", "v", polare, elenco(s), la, lo, t, fatte, v[0]["file"])]).get("v")
+        r = calcola([("ideale", "v", polare, elenco(s), la, lo, t, fatte, v[0]["file"], corrente(t))]).get("v")
         if not r: return None
         n = r.get("navigata"); ripiego = r["modelli"][os.path.basename(v[0]["file"])[:-5]]
         if not n or not n["arriva"]: n = ripiego
@@ -163,7 +172,7 @@ def main():
         info[nome] = {"t": t, "lat": la, "lon": lo, "fatte": fatte, "restano": round(restano(la, lo, fatte), 1), "dtf_yb": b["dtf"], "stato": b.get("stato")}
         if str(b.get("stato", "")).upper() in ("RETIRED", "DNF", "RTD", "DNS", "FINISHED") or (not prima_del_via and fatte == 5 and (b["dtf"] == 0 or miglia((la, lo), BOE[5][1:]) < 0.4)):
             info[nome]["nota"] = "arrivata o ritirata"; continue
-        lavori.append(("ideale", nome, os.path.join(QUI, "polari", pol), elenco(scenari(cs)), la, lo, t, fatte, "-"))
+        lavori.append(("ideale", nome, os.path.join(QUI, "polari", pol), elenco(scenari(cs)), la, lo, t, fatte, "-", corrente(t)))
     res = calcola(lavori)
     barche = []
     for nome, x in info.items():
@@ -192,7 +201,7 @@ def main():
         barche.append(voce)
     st["virtuale"] = virtuale(st["virtuale"], cs, os.environ["POLARE_VIRTUALE"])
     v = st["virtuale"]
-    d = {"calcolato": ADESSO, "corse": {m: c["corsa"] for m, c in ultime.items()}, "boe": [list(b) for b in BOE], "linea": LINEA, "barche": barche,
+    d = {"calcolato": ADESSO, "corse": {m: c["corsa"] for m, c in ultime.items()}, "corrente": os.path.basename(corrente(max(ADESSO, VIA_)))[9:19] or None, "boe": [list(b) for b in BOE], "linea": LINEA, "barche": barche,
          "virtuale": {"nome": VIRTUALE, "prova": v["prova"], "tratti": v["tratti"], "piano": v["piano"]}}
     testo = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
     open(os.path.join(OUT, "rotte.json"), "w").write(testo)
