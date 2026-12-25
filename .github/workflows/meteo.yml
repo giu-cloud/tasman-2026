@@ -18,6 +18,8 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GRIB_BOX: "-46,-32,144,158"
       GRIB_HAVE: have.txt
+      # la cartella è quella di shift-grib: senza questa riga gh lavorerebbe su quel deposito
+      GH_REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v4
         with:
