@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tasman 2026</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+:root{--f:#0b1a2b;--p:#12263c;--b:#27425f;--t:#e6eef7;--m:#9db3ca;--v:#ffd23f}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--f);color:var(--t);font:15px/1.4 system-ui,sans-serif}
+body{display:flex;flex-direction:column;min-height:100%}
+header{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:8px 12px}h1{font-size:17px;margin:0}
+#stato{color:var(--m);font-size:13px}#avviso{background:#7a2e12;padding:6px 12px;font-size:14px}#avviso:empty{display:none}
+#carta{flex:1 0 58vh;min-height:360px;background:#0d2036}
+.barra{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 12px;background:var(--p);border-block:1px solid var(--b)}
+#ora{flex:1 1 180px;accent-color:var(--v);min-width:140px}#quando{min-width:150px;font-variant-numeric:tabular-nums}
+button,select,a.t{background:#1b3654;color:var(--t);border:1px solid var(--b);border-radius:6px;padding:7px 10px;font:inherit;text-decoration:none;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--v)}
+.scorri{flex:none;overflow-x:auto;padding:0 12px}table{border-collapse:collapse;width:100%;margin:10px 0;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--b);white-space:nowrap}th{color:var(--m);font-weight:500;font-size:13px}
+i.c{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px}
+footer{padding:4px 12px 20px;color:var(--m);font-size:13px;max-width:75ch}footer a{color:var(--t)}
+.leaflet-tooltip{background:var(--p);color:var(--t);border-color:var(--b)}.leaflet-tooltip:before{display:none}
+.nome{background:none;border:0;box-shadow:none;font-weight:600;text-shadow:0 0 3px #000,0 0 3px #000;padding:0 0 0 4px}
+@media(min-width:1000px){#carta{flex-basis:66vh}}
+</style></head><body>
+<header><h1>Tasman 2026 · Rolex Sydney Hobart</h1><span id="stato">Carico…</span></header>
+<div id="avviso" role="status"></div>
+<div id="carta"></div>
+<div class="barra"><button id="adesso">Adesso</button><input type="range" id="ora" aria-label="Ora sulla carta"><span id="quando"></span>
+<select id="modello" aria-label="Modello"><option value="ecmwf">ECMWF</option><option value="gfs">GFS</option></select>
+<select id="gruppo" aria-label="Divisione" hidden></select>
+<a class="t" href="https://github.com/giu-cloud/tasman-2026/actions/workflows/rotte.yml" target="_blank" rel="noopener">Ricalcola</a></div>
+<div class="scorri"><table><thead><tr><th>Barca<th>Restano<th>Arrivo ECMWF<th>Arrivo GFS<th>Cambio dall'ultima corsa<th>Rispetto alla lepre</tr></thead><tbody id="righe"></tbody></table></div>
+<footer><p><b>Virtual 40</b> è una barca simulata: naviga nel vento dei modelli, non in quello vero. Il confronto con la flotta è un gioco, non una misura. I calcoli non contengono la corrente.</p>
+<p>La <b>lepre</b> è la rotta calcolata prima del via: il tempo dice di quanto la barca è avanti o indietro rispetto a quella previsione, con il modello scelto. Le velocità vengono dai certificati ORC al 95%; per Challenge si usa quello di un altro Sydney 38. Ore italiane.</p>
+<p>Pagina personale, non ufficiale; non usare per la navigazione. Posizioni: <a href="https://yb.tl/rolexs2h2026">YB Tracking</a>. Vento: ECMWF open data (CC-BY-4.0, ritagliato) e GFS NOAA. Polari: dati ORC.</p></footer>
+<script>
+const R='https://raw.githubusercontent.com/giu-cloud/tasman-2026/',VIA=1798250400,VC='#ffd23f';
+const COL={'Challenge':'#ff7a59','Navy One':'#4cc9f0','Wings':'#9ef01a','Sticky':'#f5a3ff'},GEM={'PhillipCapital Faster Forward':'#ff7a59','Rising Sun':'#4cc9f0','Llama II':'#9ef01a'};
+const $=i=>document.getElementById(i),D={vento:{}};
+const fmt=(t,o)=>t?new Date(t*1000).toLocaleString('it-IT',{timeZone:'Europe/Rome',weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit',...o}):'–';
+const ore=x=>x==null?'–':(x>0?'+':'')+x.toFixed(1).replace('.',',')+' h';
+async function j(p){const r=await fetch(R+p+'?t='+Math.floor(Date.now()/120000));if(!r.ok)throw Error(p+' '+r.status);return r.json()}
+const carta=L.map('carta',{preferCanvas:true}).fitBounds([[-43.8,146.8],[-33.5,152.5]]);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{maxZoom:16,attribution:'© OpenStreetMap, © CARTO'}).addTo(carta);
+const Vento=L.Layer.extend({onAdd(m){this.c=L.DomUtil.create('canvas','',m.getPane('overlayPane'));this.c.style.pointerEvents='none';m.on('moveend zoomend resize',this.fa,this);this.fa()},
+fa(){const m=carta,s=m.getSize(),k=devicePixelRatio||1,c=this.c;c.width=s.x*k;c.height=s.y*k;c.style.width=s.x+'px';c.style.height=s.y+'px';L.DomUtil.setPosition(c,m.containerPointToLayerPoint([0,0]));
+const g=c.getContext('2d');g.scale(k,k);const v=D.vento[$('modello').value];if(!v)return;const t=+$('ora').value;let q=0;v.ore.forEach((o,i)=>{if(Math.abs(o-t)<Math.abs(v.ore[q]-t))q=i});if(Math.abs(v.ore[q]-t)>7200)return;
+const a=v.dir_forza[q],p0=m.latLngToContainerPoint([-40,150]),p1=m.latLngToContainerPoint([-40,150.5]),d=Math.max(1,Math.ceil(30/(p1.x-p0.x)));g.lineWidth=1.6;
+for(let i=0;i<v.nlat;i+=d)for(let n=0;n<v.nlon;n+=d){const h=2*(i*v.nlon+n),w=a[h],f=a[h+1];if(f==null)continue;const p=m.latLngToContainerPoint([v.lat0+i*v.passo,v.lon0+n*v.passo]);if(p.x<-20||p.y<-20||p.x>s.x+20||p.y>s.y+20)continue;
+g.save();g.translate(p.x,p.y);g.rotate((w+180)*Math.PI/180);g.strokeStyle=f<8?'#5b87b5':f<15?'#58c4a7':f<22?'#d9d36a':f<30?'#f29b4b':'#ff5d5d';const l=6+Math.min(f,40)*.35;g.beginPath();g.moveTo(0,l);g.lineTo(0,-l);g.moveTo(-4,-l+5);g.lineTo(0,-l);g.lineTo(4,-l+5);g.stroke();g.restore()}}});
+const vento=new Vento().addTo(carta),strato=L.layerGroup().addTo(carta),mobili=L.layerGroup().addTo(carta);
+function dove(p,t){if(!p||!p.length||t<p[0][0]||t>p[p.length-1][0])return null;for(let i=1;i<p.length;i++)if(t<=p[i][0]){const a=p[i-1],b=p[i],f=(t-a[0])/Math.max(1,b[0]-a[0]);return[a[1]+f*(b[1]-a[1]),a[2]+f*(b[2]-a[2])]}}
+const ll=p=>p.map(x=>[x[1],x[2]]);
+function virt(){const v=D.rotte?.virtuale;if(!v?.piano)return[];return v.tratti.flatMap(x=>x.punti).concat(v.piano.punti)}
+function testo(b){const e=document.createElement('span');e.textContent=`${b.nome} · ${b.vel??'–'} kn, ${b.rotta??'–'}° · ${fmt(b.t)}`;return e}
+function fissi(){strato.clearLayers();const m=$('modello').value,o=Date.now()/1000;
+(D.rotte?.boe||[]).forEach(b=>L.circleMarker([b[1],b[2]],{radius:4,color:'#fff',weight:1.5,fill:false}).bindTooltip(b[0]).addTo(strato));
+(D.rotte?.barche||[]).forEach(b=>{const r=b.rotte[m];if(r)L.polyline(ll(r.punti),{color:COL[b.nome],weight:2,dashArray:'6 5'}).bindTooltip(b.nome+', rotta calcolata').addTo(strato)});
+const p=virt();if(p.length){L.polyline(ll(p.filter(x=>x[0]>=o)),{color:VC,weight:2.5,dashArray:'2 6'}).addTo(strato);const f=p.filter(x=>x[0]<=o);if(f.length)L.polyline(ll(f),{color:VC,weight:3}).addTo(strato)}}
+function muovi(){mobili.clearLayers();const t=+$('ora').value,o=Date.now()/1000,m=$('modello').value,pass=t<o-900,fut=t>o+900,g=$('gruppo').value;$('quando').textContent=fmt(t);
+(D.flotta?.barche||[]).forEach(b=>{const c=COL[b.nome],e=GEM[b.nome];if(!c&&!e&&g&&!(b.gruppi||[]).includes(g)&&!(g in(b.classi||{})))return;if(fut)return;
+const tr=(D.tracce?.[b.nome]||[]).filter(x=>x[0]>=VIA-3600&&x[0]<=t),l=pass?dove(D.tracce?.[b.nome],t):[b.lat,b.lon];if(!l)return;
+if((c||e)&&tr.length>1)L.polyline(ll(tr),{color:c||e,weight:c?2.5:1.3,opacity:c?1:.7}).addTo(mobili);
+const k=L.circleMarker(l,{radius:c?7:e?5:3.5,color:c?'#fff':e||'#8fa9c4',weight:c?1.5:1,fillColor:c||e||'#8fa9c4',fillOpacity:c?1:.7}).addTo(mobili);
+if(c)k.bindTooltip(b.nome,{permanent:true,direction:'right',className:'nome'});else k.bindTooltip(testo(b))});
+if(fut)(D.rotte?.barche||[]).forEach(b=>{const l=dove(b.rotte[m]?.punti,t);if(l)L.circleMarker(l,{radius:7,color:COL[b.nome],weight:2,fill:false}).bindTooltip(b.nome,{permanent:true,direction:'right',className:'nome'}).addTo(mobili)});
+const v=virt(),l=dove(v,t)||(t<VIA&&v.length?[v[0][1],v[0][2]]:null);if(l)L.circleMarker(l,{radius:8,color:'#000',weight:1.5,fillColor:VC,fillOpacity:1}).bindTooltip('Virtual 40',{permanent:true,direction:'left',className:'nome'}).addTo(mobili);vento.fa()}
+function tabella(){const m=$('modello').value,tb=$('righe');tb.textContent='';const riga=(n,c,v)=>{const r=tb.insertRow(),a=r.insertCell(),i=document.createElement('i');i.className='c';i.style.background=c;a.append(i,n);v.forEach(x=>r.insertCell().textContent=x)};
+(D.rotte?.barche||[]).forEach(b=>{const r=b.rotte[m],s=r?.scarto,l=r?.lepre;riga(b.nome+(b.nota?` (${b.nota})`:''),COL[b.nome],[b.restano!=null?Math.round(b.restano)+' mn':'–',fmt(b.rotte.ecmwf?.eta),fmt(b.rotte.gfs?.eta),s?`${ore(s.eta_ore)}, fino a ${Math.round(s.miglia_max)} mn`:'–',l?.ore_avanti!=null?`${ore(Math.abs(l.ore_avanti)).replace('+','')} ${l.ore_avanti>=0?'avanti':'indietro'}`:'–'])});
+const p=D.rotte?.virtuale?.piano;if(p)riga('Virtual 40'+(D.rotte.virtuale.prova?' (parte alle 03:00 del 26)':''),VC,['–',p.modello=='ecmwf'?fmt(p.eta):'–',p.modello=='gfs'?fmt(p.eta):'–','–','–'])}
+function avvisi(e){const o=Date.now()/1000,a=[],u=D.stato?.ultima_posizione;if(e.length)a.push('Non riesco a leggere: '+e.join(', ')+'.');if(D.stato&&o-D.stato.giro>2400)a.push(`Le posizioni non si aggiornano dalle ${fmt(D.stato.giro)}.`);else if(D.stato&&!D.stato.riuscito)a.push('Il tracker non ha risposto all\'ultimo giro: posizioni di prima.');
+if(D.rotte&&o-D.rotte.calcolato>9*3600)a.push(`Rotte vecchie, calcolate ${fmt(D.rotte.calcolato)}.`);$('avviso').textContent=a.join(' ');
+$('stato').textContent=`${D.flotta?.barche.length??'–'} barche, ultima posizione ${fmt(u)} · rotte ${fmt(D.rotte?.calcolato)}`+(D.rotte?` (ECMWF ${new Date(D.rotte.corse.ecmwf*1000).getUTCDate()}/12 ${String(new Date(D.rotte.corse.ecmwf*1000).getUTCHours()).padStart(2,'0')}Z, GFS ${new Date(D.rotte.corse.gfs*1000).getUTCDate()}/12 ${String(new Date(D.rotte.corse.gfs*1000).getUTCHours()).padStart(2,'0')}Z)`:'')}
+let giro=0;async function carica(){const vivo=Math.abs($('ora').value-Date.now()/1000)<1200,e=[],L=[['flotta','posizioni/flotta.json'],['stato','posizioni/stato.json'],['rotte','rotte/rotte.json']];if(giro%6==0)L.push(['tracce','posizioni/tracce.json']);
+const prima=JSON.stringify(D.rotte?.corse);await Promise.all(L.map(async([k,p])=>{try{D[k]=await j(p)}catch{e.push(k)}}));
+if(JSON.stringify(D.rotte?.corse)!=prima)await Promise.all(['ecmwf','gfs'].map(async m=>{try{D.vento[m]=await j('rotte/vento_'+m+'.json')}catch{e.push('vento '+m)}}));
+const o=Math.round(Date.now()/1000),r=$('ora'),fine=Math.max(...(D.rotte?.barche||[]).flatMap(b=>Object.values(b.rotte).map(x=>x.eta||0)),o+86400),x=+r.value;r.min=Math.min(VIA,o);r.max=fine;r.step=600;r.value=giro==0||vivo?o:x;
+const gr=[...new Set((D.flotta?.barche||[]).flatMap(b=>[...(b.gruppi||[]),...Object.keys(b.classi||{})]))].filter(z=>z&&z!='ALL BOATS').sort(),s=$('gruppo');if(gr.length){const v=s.value;s.replaceChildren(new Option('Tutta la flotta',''),...gr.map(z=>new Option(z)));s.value=gr.includes(v)?v:'';s.hidden=false}
+giro++;fissi();muovi();tabella();avvisi(e)}
+$('ora').oninput=muovi;$('adesso').onclick=()=>{$('ora').value=Date.now()/1000;muovi()};$('modello').onchange=()=>{fissi();muovi();tabella()};$('gruppo').onchange=muovi;
+carica();setInterval(carica,300000);
+</script></body></html>
