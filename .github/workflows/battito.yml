@@ -1,0 +1,41 @@
+name: battito
+# GitHub salta molti giri programmati. Questo lavoro resta acceso 5 ore e 45 minuti e rilancia quelli che mancano; poi
+# rilancia se stesso. Si ferma da solo il 3/1/2027.
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: battito
+  cancel-in-progress: false
+jobs:
+  battito:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      FINE: "2027-01-03"
+    steps:
+      - name: guarda e rilancia
+        run: |
+          eta() {
+            s=$(gh api "repos/$REPO/actions/workflows/$1.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at // empty')
+            [ -z "$s" ] && echo 999999 || echo $(( ($(date +%s) - $(date -d "$s" +%s)) / 60 ))
+          }
+          rilancia() {
+            echo "$(date -u +%H:%MZ) rilancio $1"
+            gh api -X POST "repos/$REPO/actions/workflows/$1.yml/dispatches" -f ref=main || echo "lancio di $1 non riuscito"
+          }
+          stop=$(( $(date +%s) + 5*3600 + 45*60 ))
+          while [ "$(date +%s)" -lt "$stop" ] && [ "$(date -u +%F)" \< "$FINE" ]; do
+            [ "$(eta posizioni || echo 0)" -ge 10 ] && rilancia posizioni
+            [ "$(eta meteo || echo 0)" -ge 55 ] && rilancia meteo
+            sleep 120
+          done
+      - name: rilancia il battito
+        run: |
+          [ "$(date -u +%F)" \< "$FINE" ] && gh api -X POST "repos/$REPO/actions/workflows/battito.yml/dispatches" -f ref=main || echo "fine"

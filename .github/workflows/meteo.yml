@@ -1,0 +1,41 @@
+name: meteo
+# Ogni ora guarda se c'è una corsa nuova e completa di GFS ed ECMWF (vento, pressione) e delle onde ECMWF, la ritaglia sul
+# mar di Tasman e la aggiunge alla release "gribs". Le corse non si cancellano. Lo scaricatore è quello di shift-grib.
+on:
+  schedule:
+    - cron: "25 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: meteo
+  cancel-in-progress: false
+jobs:
+  meteo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GRIB_BOX: "-46,-32,144,158"
+      GRIB_HAVE: have.txt
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: giu-cloud/shift-grib
+          ref: 4ac225652c4faa05ec4ad256c72889d08db68f42
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet numpy requests eccodes scipy
+      - name: corse già prese
+        run: |
+          gh release view gribs -R "$GITHUB_REPOSITORY" > /dev/null 2>&1 || gh release create gribs -R "$GITHUB_REPOSITORY" --title "GRIB" --notes "Mar di Tasman, 46-32 S 144-158 E. GFS: dati aperti NOAA. ECMWF: dati aperti, CC-BY-4.0, ritagliati."
+          gh release view gribs -R "$GITHUB_REPOSITORY" --json assets -q '.assets[].name' > have.txt
+          cat have.txt
+      - name: scarica e ritaglia
+        run: python tools/build_gribs.py --out gribs --box=$GRIB_BOX --models gfs,ecmwf,ecmwf-wave
+      - name: pubblica
+        run: |
+          ls gribs/*.grb2 > /dev/null 2>&1 || { echo "Nessuna corsa nuova."; exit 0; }
+          gh release upload gribs gribs/*.grb2 -R "$GITHUB_REPOSITORY" --clobber
+          python tools/build_gribs.py --index gribs

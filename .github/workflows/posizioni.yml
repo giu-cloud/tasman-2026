@@ -1,0 +1,34 @@
+name: posizioni
+# Ogni 10 minuti legge le posizioni della flotta e le pubblica sul ramo "posizioni" (riscritto ogni volta).
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: posizioni
+  cancel-in-progress: false
+jobs:
+  posizioni:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: posizioni di prima
+        run: |
+          # se il ramo c'è ma non si scarica il giro si ferma: ripartire da zero cancellerebbe le tracce
+          if git ls-remote --exit-code --heads origin posizioni > /dev/null; then
+            git clone -q --depth 1 -b posizioni "https://github.com/${{ github.repository }}.git" "$RUNNER_TEMP/prima"
+          elif [ $? -ne 2 ]; then exit 1; fi
+      - name: leggi
+        run: python3 posizioni/posizioni.py "$RUNNER_TEMP/prima" "$RUNNER_TEMP/dopo"
+      - name: pubblica
+        run: |
+          cd "$RUNNER_TEMP/dopo"
+          git init -q -b posizioni
+          git config user.name "tasman"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Posizioni $(date -u +%d/%m\ %H:%MZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" posizioni:posizioni
