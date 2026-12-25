@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Le rotte della Hobart: quattro barche della flotta su ogni modello, più la barca virtuale.
+"""Le rotte della Hobart: quattro barche della flotta, ognuna su ogni modello e con la rotta ideale, più la barca virtuale.
 
 Uso: rotte.py POSIZIONI PRIMA USCITA GRIBS "comando java"
 Scrive in USCITA: rotte.json (ultimo calcolo), stato.json (memoria tra un giro e l'altro), storico/<ora>.json (tutti i
@@ -12,7 +12,8 @@ LINEA = (-33.8555, 151.2585)
 BOE = [("Mark X", -33.8295, 151.28033), ("Mark Y", -33.837, 151.30233), ("Tasman Island", -43.25, 148.0), ("Iron Pot", -43.05833, 147.41667), ("John Garrow Light", -42.91333, 147.36667), ("Finish", -42.88667, 147.34167)]
 BARCHE = [("Challenge", "Challenge", "challenge.json"), ("Navy One", "Navy One", "navy_one.json"), ("Wings", "Wings", "wings.json"), ("Sticky", "Sticky", "sticky.json")]
 VIRTUALE = "Virtual 40"
-USCITA_ORE = {"ecmwf": 8, "gfs": 5}                 # dopo quante ore una corsa è disponibile a bordo
+MODELLI = ["ecmwf", "gfs", "icon", "ukmo", "gem", "aifs"]
+USCITA_ORE = {m: 9 for m in MODELLI} | {"gfs": 5}   # dopo quante ore una corsa si considera disponibile a bordo
 QUI = os.path.dirname(os.path.abspath(__file__))
 POS, PRIMA, OUT, GRIBS, JAVA = sys.argv[1:6]
 ADESSO = int(os.environ.get("ADESSO") or dt.datetime.now(dt.timezone.utc).timestamp())
@@ -58,7 +59,7 @@ def dove(punti, t):
 def corse():
     out = []
     for f in glob.glob(os.path.join(GRIBS, "*.grb2")):
-        m = re.match(r"(ecmwf|gfs)_(\d{10})\.grb2$", os.path.basename(f))
+        m = re.match(r"(ecmwf|gfs|icon|ukmo|gem|aifs)_(\d{10})\.grb2$", os.path.basename(f))
         if m:
             r = int(dt.datetime.strptime(m[2], "%Y%m%d%H").replace(tzinfo=dt.timezone.utc).timestamp())
             out.append({"modello": m[1], "corsa": r, "file": f, "da": r + USCITA_ORE[m[1]] * 3600})
@@ -66,7 +67,7 @@ def corse():
 
 
 def calcola(lavori):
-    """lavori: (id, polare, file grib, lat, lon, ora, boe fatte) -> {id: rotta}"""
+    """lavori: ("ideale", id, polare, GRIB, lat, lon, ora, boe fatte, GRIB in cui navigare) -> {id: {modelli, ideale, navigata}}"""
     tmp = os.path.join(OUT, "tmp"); os.makedirs(tmp, exist_ok=True)
     righe = []
     for k, x in enumerate(lavori):
@@ -77,7 +78,7 @@ def calcola(lavori):
     res = {}
     for k, x in enumerate(lavori):
         f = os.path.join(tmp, f"{k}.json")
-        if x[0] != "vento" and os.path.exists(f): res[x[0]] = json.load(open(f))
+        if x[0] != "vento" and os.path.exists(f): res[x[1]] = json.load(open(f))
     shutil.rmtree(tmp)
     return res
 
@@ -88,36 +89,55 @@ def gpx(nome, punti, tipo):
     return '<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="tasman-2026" xmlns="http://www.topografix.com/GPX/1/1">' + a % nome + "".join(f'<{b} lat="{x[1]}" lon="{x[2]}"><time>{ora(x[0])}</time></{b}>' for x in punti) + c + "</gpx>\n"
 
 
+def scenari(cs, t=None):
+    """I GRIB per la rotta ideale: l'ultima corsa di ogni modello e, per i tre principali, anche quella di circa 12 ore prima
+    (uno scenario in più, che Shift pesa meno). Con t: solo quelle già uscite all'ora t."""
+    out = []
+    for m in MODELLI:
+        v = [c for c in cs if c["modello"] == m and (t is None or c["da"] <= t)]
+        if not v or (v[-1]["corsa"] < max(c["corsa"] for c in cs if t is None or c["da"] <= t) - 30 * 3600): continue
+        out.append(v[-1])
+        if m in ("ecmwf", "gfs", "icon"):
+            p = [c for c in v if c["corsa"] <= v[-1]["corsa"] - 12 * 3600 and c["corsa"] >= v[-1]["corsa"] - 24 * 3600]
+            if p: out.append(p[-1])
+    return out
+
+
+def elenco(l):
+    return ",".join(os.path.basename(c["file"])[:-5] + "=" + c["file"] for c in l)
+
+
 def virtuale(st, cs, polare):
-    """La barca virtuale: segue il suo piano e lo rifà quando arriva una corsa nuova. Se si è in ritardo recupera i giri."""
-    def scelta(t):
-        """La corsa che ha a bordo all'ora t: l'ultima ECMWF uscita, GFS se ECMWF manca da più di un giorno."""
-        e = [c for c in cs if c["modello"] == "ecmwf" and c["da"] <= t and t - c["corsa"] < 26 * 3600]
-        g = [c for c in cs if c["modello"] == "gfs" and c["da"] <= t]
-        return (e or g or [None])[-1]
+    """La barca virtuale: il suo piano è la rotta ideale su tutti i modelli usciti fino a quel momento, navigata nel vento
+    ECMWF (GFS se manca). Rifà il piano due volte al giorno, quando sono uscite le corse delle 00 e delle 12."""
+    def piano(t, la, lo, fatte):
+        s = scenari(cs, t); v = [c for c in s if c["modello"] == "ecmwf"] or [c for c in s if c["modello"] == "gfs"]
+        if not v: return None
+        r = calcola([("ideale", "v", polare, elenco(s), la, lo, t, fatte, v[0]["file"])]).get("v")
+        if not r: return None
+        n = r.get("navigata"); ripiego = r["modelli"][os.path.basename(v[0]["file"])[:-5]]
+        if not n or not n["arriva"]: n = ripiego
+        if not n["arriva"]: return None
+        i = r.get("ideale") or {}
+        return {**n, "modello": v[0]["modello"], "modelli": [os.path.basename(c["file"])[:-5] for c in s], "scelta": i.get("scelta"), "titolo": i.get("titolo"), "eta_ideale": i.get("eta")}
     if ADESSO < VIA_:
-        c = scelta(ADESSO)
-        r = calcola([("v", polare, c["file"], *LINEA, VIA_, 0)]).get("v") if c else None
-        return {"prova": True, "tratti": [], "piano": r and {**r, "modello": c["modello"]}, "fatte": 0}
+        return {"prova": True, "tratti": [], "piano": piano(VIA_, *LINEA, 0), "fatte": 0}
     if st.get("prova", True): st = {"prova": False, "tratti": [], "piano": None, "fatte": 0}
     if st["piano"] is None:
-        c = scelta(VIA_)
-        r = calcola([("v", polare, c["file"], *LINEA, VIA_, 0)]).get("v") if c else None
-        if not r: return st
-        st["piano"] = {**r, "modello": c["modello"]}
-    ultimo = lambda: st["piano"]
-    for t in sorted({c["da"] for c in cs if VIA_ < c["da"] <= ADESSO}):
-        p = ultimo(); c = scelta(t)
-        if t <= p["da"][0] or (p["eta"] and t >= p["eta"]) or not c or c["corsa"] <= p["corsa"] and c["modello"] == p["modello"]: continue
-        if c["modello"] != p["modello"] and c["corsa"] <= p["corsa"]: continue
-        la, lo = dove(p["punti"], t)
-        fatte = p["boe_fatte"] + sum(1 for b in p["boe"][:5 - p["boe_fatte"]] if b and b <= t)
-        fatte = max(fatte, st["fatte"])
-        r = calcola([("v", polare, c["file"], round(la, 5), round(lo, 5), t, fatte)]).get("v")
-        if not r or not r["arriva"]:
-            print("virtuale: piano nuovo non arrivato, tiene quello di prima"); continue
-        st["tratti"].append({"modello": p["modello"], "corsa": p["corsa"], "punti": [x for x in p["punti"] if x[0] < t] + [[t, round(la, 4), round(lo, 4), None, None, None]]})
-        st["piano"] = {**r, "modello": c["modello"]}; st["fatte"] = fatte
+        st["piano"] = piano(VIA_, *LINEA, 0)
+        if st["piano"] is None: return st
+    for t in range(VIA_ - VIA_ % 43200 - 43200 + 9 * 3600, ADESSO + 1, 43200):
+        p = st["piano"]
+        if t <= p["da"][0] or t >= p["eta"]: continue
+        if len({c["modello"] for c in cs if c["corsa"] == t - 9 * 3600}) < 5 and ADESSO < t + 3 * 3600: break    # aspetta gli altri modelli
+        la, lo = dove(p["punti"], t); fatti = [x for x in p["punti"] if x[0] < t]
+        fatte = max(st["fatte"], boe_fatte(fatti, p["boe_fatte"]))
+        n = piano(t, round(la, 5), round(lo, 5), fatte)
+        if not n or n["corsa"] <= p["corsa"]:
+            print("virtuale: niente piano nuovo, tiene quello di prima"); continue
+        st["tratti"].append({"modello": p["modello"], "corsa": p["corsa"], "scelta": p.get("scelta"), "titolo": p.get("titolo"), "modelli": p.get("modelli"), "eta": p["eta"],
+                             "punti": fatti + [[t, round(la, 4), round(lo, 4), None, None, None]]})
+        st["piano"] = n; st["fatte"] = fatte
     return st
 
 
@@ -130,6 +150,7 @@ def main():
     cs = corse(); ultime = {c["modello"]: c for c in cs}
     if not ultime: sys.exit("nessun GRIB")
     lavori = [("vento", c["file"], os.path.join(OUT, f"vento_{m}.json")) for m, c in ultime.items()]
+    print("scenari:", [os.path.basename(c["file"])[:-5] for c in scenari(cs)])
     info = {}
     for nome, yb, pol in BARCHE:
         b = flotta.get(yb)
@@ -142,14 +163,15 @@ def main():
         info[nome] = {"t": t, "lat": la, "lon": lo, "fatte": fatte, "restano": round(restano(la, lo, fatte), 1), "dtf_yb": b["dtf"], "stato": b.get("stato")}
         if str(b.get("stato", "")).upper() in ("RETIRED", "DNF", "RTD", "DNS", "FINISHED") or (not prima_del_via and fatte == 5 and (b["dtf"] == 0 or miglia((la, lo), BOE[5][1:]) < 0.4)):
             info[nome]["nota"] = "arrivata o ritirata"; continue
-        for m, c in ultime.items():
-            lavori.append((f"{nome}|{m}", os.path.join(QUI, "polari", pol), c["file"], la, lo, t, fatte))
+        lavori.append(("ideale", nome, os.path.join(QUI, "polari", pol), elenco(scenari(cs)), la, lo, t, fatte, "-"))
     res = calcola(lavori)
     barche = []
     for nome, x in info.items():
         voce = {"nome": nome, **x, "rotte": {}}
-        for m in ultime:
-            r = res.get(f"{nome}|{m}")
+        fatto = res.get(nome) or {"modelli": {}}
+        rotte = {m: fatto["modelli"].get(os.path.basename(c["file"])[:-5]) for m, c in ultime.items()}
+        if fatto.get("ideale"): rotte["ideale"] = {**fatto["ideale"], "corsa": max(c["corsa"] for c in ultime.values()), "modelli": list(fatto["modelli"])}
+        for m, r in rotte.items():
             if not r: continue
             k = f"{nome}|{m}"
             if x["t"] == VIA_: st["lepri"][k] = r                           # la lepre è l'ultima rotta calcolata prima del via
@@ -161,7 +183,10 @@ def main():
             elif v: r["scarto"] = v.get("scarto")
             l = st["lepri"].get(k)
             if l and x["t"] > VIA_:
-                g = next((p for p in l["punti"] if restano(p[1], p[2], boe_lepre(l, p[0])) <= x["restano"]), None)
+                g, bf = None, l["boe_fatte"]
+                for p in l["punti"]:
+                    bf = boe_fatte([p], bf)
+                    if restano(p[1], p[2], bf) <= x["restano"]: g = p; break
                 r["lepre"] = {"posizione": [round(z, 4) for z in dove(l["punti"], x["t"])], "ore_avanti": round((g[0] - x["t"]) / 3600, 1) if g else None}
             st["ultime"][k] = r; voce["rotte"][m] = r
         barche.append(voce)
@@ -182,14 +207,10 @@ def main():
         if fatti: open(os.path.join(OUT, "gpx", "Virtual_40_traccia.gpx"), "w").write(gpx(VIRTUALE, fatti, "trk"))
     ora = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%d/%m %H:%M") if t else "-"
     for b in barche:
-        print(b["nome"], b.get("nota", ""), {m: (ora(r["eta"]), r["messaggio"], r.get("lepre", {}).get("ore_avanti")) for m, r in b["rotte"].items()})
+        print(b["nome"], b.get("nota", ""), {m: (ora(r["eta"]), r.get("messaggio") or r.get("scelta"), (r.get("lepre") or {}).get("ore_avanti")) for m, r in b["rotte"].items()})
     print(VIRTUALE, "prova" if v["prova"] else f"{len(v['tratti'])} piani già rifatti", v["piano"] and (v["piano"]["modello"], ora(v["piano"]["corsa"]), ora(v["piano"]["eta"])))
     attese = sum(1 for x in lavori if x[0] != "vento")
     if len(res) < attese: sys.exit(f"rotte riuscite {len(res)} su {attese}")
-
-
-def boe_lepre(l, t):
-    return l["boe_fatte"] + sum(1 for b in l["boe"][:5 - l["boe_fatte"]] if b and b <= t)
 
 
 main()

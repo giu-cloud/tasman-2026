@@ -4,6 +4,8 @@ import java.util.Locale
 import java.util.concurrent.Executors
 
 /* Un lavoro per riga (tabulazioni): id, polare, grib, lat, lon, ora di partenza (s), prime boe già passate, file d'uscita.
+   La riga "ideale": ideale, id, polare, elenco dei GRIB (nome=file, separati da virgole), lat, lon, ora, boe già passate, GRIB
+   in cui navigarla (o -), file d'uscita. Dà la rotta più veloce di ogni modello e la rotta ideale su tutti.
    La riga "vento" scrive il campo di vento per la pagina: vento, grib, file d'uscita. */
 val S = PassMode.STARBOARD; val P = PassMode.PORT
 val VIA = listOf(PathPoint(-33.8295, 151.28033, S, 0.1), PathPoint(-33.837, 151.30233, S, 0.1), PathPoint(-43.25, 148.0, S, 0.3),
@@ -14,15 +16,46 @@ fun q(s: String?) = if (s == null) "null" else "\"" + s.replace("\\", "").replac
 val gribs = java.util.concurrent.ConcurrentHashMap<String, WindGrid>()
 fun grib(f: String): WindGrid = synchronized(gribs) { gribs.getOrPut(f) { WindGrid.from(GribReader.read(File(f).readBytes())) ?: error("GRIB senza vento") } }
 
+/** I punti, non più fitti di uno ogni 10 minuti (il primo e l'ultimo ci sono sempre). */
+fun radi(l: List<RoutePoint>): List<RoutePoint> { val o = ArrayList<RoutePoint>(); for ((i, p) in l.withIndex()) if (o.isEmpty() || i == l.lastIndex || p.timeMs - o.last().timeMs >= 600_000L) o.add(p); return o }
+fun punti(l: List<RoutePoint>) = "[" + radi(l).joinToString(",") { "[${it.timeMs / 1000},${n(it.lat, 4)},${n(it.lon, 4)},${n(it.twaDeg, 0)},${n(it.twsKn, 1)},${n(it.speedKn, 1)}]" } + "]"
+
+fun esito(id: String, w: WindGrid, r: RouteResult, t0: Long, da: LatLon, fatte: Int, terra: Boolean) =
+    "{\"id\":${q(id)},\"corsa\":${w.refTimeMs / 1000},\"grib_fine\":${w.endMs / 1000},\"da\":[${t0 / 1000},${n(da.lat, 5)},${n(da.lon, 5)}],\"boe_fatte\":$fatte," +
+        "\"arriva\":${r.arrived},\"messaggio\":${q(r.message ?: if (terra) "partenza a terra sulla costa del calcolo" else null)},\"eta\":${if (r.arrived) r.points.last().timeMs / 1000 else "null"}," +
+        "\"miglia\":${n(r.stats?.distanceNm ?: Double.NaN, 1)},\"boe\":[${r.markTimesMs.joinToString(",") { if (it == Long.MIN_VALUE) "null" else (it / 1000).toString() }}],\"punti\":${punti(r.points)}}"
+
+val PAR = RouteParams(stepMin = 30.0, efficiency = 0.95)
+
+/** Come Routing, poi Ideal route, in Shift: un routing per modello, ogni candidata provata nel vento di tutti. */
+fun ideale(f: List<String>, coast: CoastIndex) {
+    val t0 = f[6].toLong() * 1000; val fatte = f[7].toInt(); val da = LatLon(f[4].toDouble(), f[5].toDouble()); val via = VIA.drop(fatte)
+    val polar = (PolarParser.parse(File(f[2]).readText(), File(f[2]).name) as BoatFile.PolarFile).polar
+    val model = BoatModel(polar, PAR); val terra = coast.onLand(da.lat, da.lon)
+    val nomi = f[3].split(',').map { it.split('=') }
+    val fatti = nomi.map { (nome, file) -> Triple(nome, grib(file), Pathway.route(grib(file), model, coast, da, via, FINE, t0)) }
+    val casi = fatti.map { (nome, w, r) -> WindCase(nome, w, null, nome.substringBefore('_'), w.refTimeMs, r, Pathway.direct(w, model, coast, da, via, FINE, t0)) }
+    val res = IdealRoute.analyse(casi, polar, PAR, null, null, coast, null, da, FINE, t0, IdealOptions(simpleCandidates = via.isNotEmpty(), oroWind = false, guard = true, guardMin = true), via = via)
+    val sb = StringBuilder("{\"modelli\":{" + fatti.joinToString(",") { (nome, w, r) -> q(nome) + ":" + esito(nome, w, r, t0, da, fatte, terra) } + "}")
+    if (res != null && res.idealPoints.size > 1) {
+        val c = res.candidates[res.chosen]; val h = res.expectedH(); val a = res.arrivalRangeH()
+        sb.append(",\"ideale\":{\"scelta\":${q(c.name)},\"verdetto\":${q(res.verdict.name)},\"titolo\":${q(res.headline)},\"eta\":${if (h.isFinite()) (t0 / 1000 + (h * 3600).toLong()).toString() else "null"}," +
+            "\"eta_da\":${a?.let { (t0 / 1000 + (it.first * 3600).toLong()).toString() }},\"eta_a\":${a?.let { (t0 / 1000 + (it.second * 3600).toLong()).toString() }}," +
+            "\"nei_modelli\":{${res.caseNames.indices.joinToString(",") { q(res.caseNames[it]) + ":[" + n(res.timesH[res.chosen][it], 2) + "," + n(res.regretH[res.chosen][it], 2) + "," + n(res.weights[it], 3) + "]" }}}," +
+            "\"perche\":[${res.why.take(6).joinToString(",") { q(it) }}],\"rischi\":[${res.risks.take(4).joinToString(",") { q(it) }}],\"da\":[${t0 / 1000},${n(da.lat, 5)},${n(da.lon, 5)}],\"boe_fatte\":$fatte,\"punti\":${punti(res.idealPoints)}}")
+        if (f[8] != "-") {
+            val w = grib(f[8]); val r = IdealRoute.replay(c.waypoints, w, model, t0, tack = true, coast = coast)
+            sb.append(",\"navigata\":" + esito("navigata", w, r, t0, da, fatte, terra))
+        }
+    }
+    File(f[9]).writeText(sb.append("}").toString())
+}
+
 fun rotta(f: List<String>, coast: CoastIndex) {
     val w = grib(f[2]); val t0 = f[5].toLong() * 1000; val fatte = f[6].toInt(); val da = LatLon(f[3].toDouble(), f[4].toDouble())
     val polar = (PolarParser.parse(File(f[1]).readText(), File(f[1]).name) as BoatFile.PolarFile).polar
-    val r = Pathway.route(w, BoatModel(polar, RouteParams(stepMin = 30.0, efficiency = 0.95)), coast, da, VIA.drop(fatte), FINE, t0)
-    val terra = coast.onLand(da.lat, da.lon)
-    File(f[7]).writeText("{\"id\":${q(f[0])},\"corsa\":${w.refTimeMs / 1000},\"grib_fine\":${w.endMs / 1000},\"da\":[${t0 / 1000},${n(da.lat, 5)},${n(da.lon, 5)}],\"boe_fatte\":$fatte," +
-        "\"arriva\":${r.arrived},\"messaggio\":${q(r.message ?: if (terra) "partenza a terra sulla costa del calcolo" else null)},\"eta\":${if (r.arrived) r.points.last().timeMs / 1000 else "null"}," +
-        "\"miglia\":${n(r.stats?.distanceNm ?: Double.NaN, 1)},\"boe\":[${r.markTimesMs.joinToString(",") { if (it == Long.MIN_VALUE) "null" else (it / 1000).toString() }}]," +
-        "\"punti\":[${r.points.joinToString(",") { "[${it.timeMs / 1000},${n(it.lat, 4)},${n(it.lon, 4)},${n(it.twaDeg, 0)},${n(it.twsKn, 1)},${n(it.speedKn, 1)}]" }}]}")
+    val r = Pathway.route(w, BoatModel(polar, PAR), coast, da, VIA.drop(fatte), FINE, t0)
+    File(f[7]).writeText(esito(f[0], w, r, t0, da, fatte, coast.onLand(da.lat, da.lon)))
 }
 
 fun vento(f: List<String>) {
@@ -42,10 +75,10 @@ fun vento(f: List<String>) {
 
 fun main(a: Array<String>) {
     val coast = CoastIndex(MapPack.read(File(a[1]).inputStream()).levels[0])
-    val pool = Executors.newFixedThreadPool(2)
+    val pool = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors().coerceIn(2, 4))
     var male = 0
     File(a[0]).readLines().filter { it.isNotBlank() }.map { it.split('\t') }.map { f ->
-        pool.submit { try { if (f[0] == "vento") vento(f) else rotta(f, coast) } catch (e: Throwable) { println("${f[0]}: non riuscito (${e.javaClass.simpleName})"); synchronized(pool) { male++ } } }
+        pool.submit { try { when (f[0]) { "vento" -> vento(f); "ideale" -> ideale(f, coast); else -> rotta(f, coast) } } catch (e: Throwable) { println("${f[0]} ${f[1].substringAfterLast('/')}: non riuscito (${e.javaClass.simpleName})"); synchronized(pool) { male++ } } }
     }.forEach { it.get() }
     pool.shutdown(); if (male > 0) System.exit(3)
 }
