@@ -37,10 +37,17 @@ jobs:
           cat have.txt
       - name: scarica e ritaglia
         run: python tools/build_gribs.py --out gribs --box=$GRIB_BOX --models gfs,ecmwf,ecmwf-wave
+      - uses: actions/checkout@v4
+        with:
+          path: qui
+      - name: altri modelli (AIFS, ICON, UK Met Office, GEM)
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python qui/meteo/altri.py gribs have.txt
       - name: pubblica
         run: |
           ls gribs/*.grb2 > /dev/null 2>&1 || { echo "Nessuna corsa nuova."; exit 0; }
           gh release upload gribs gribs/*.grb2 -R "$GITHUB_REPOSITORY" --clobber
           python tools/build_gribs.py --index gribs
           # corsa nuova di vento: si rifanno le rotte
-          [ "$(ls gribs | grep -cE '^(gfs|ecmwf)_')" -gt 0 ] && gh workflow run rotte.yml --ref main || true
+          [ "$(ls gribs | grep -cE '^(gfs|ecmwf|aifs|icon|ukmo|gem)_')" -gt 0 ] && gh workflow run rotte.yml --ref main || true
