@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: posizioni
   cancel-in-progress: false
@@ -32,3 +33,15 @@ jobs:
           git add -A
           git commit -q -m "Posizioni $(date -u +%d/%m\ %H:%MZ)"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" posizioni:posizioni
+      - name: serve ricalcolare?
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone -q --depth 1 -b rotte "https://github.com/${{ github.repository }}.git" "$RUNNER_TEMP/rotte" || exit 0
+          if python3 posizioni/serve_ricalcolo.py "$RUNNER_TEMP/dopo/flotta.json" "$RUNNER_TEMP/rotte/rotte.json"; then
+            # se un calcolo è già in coda o in corso non se ne aggiunge un altro
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/rotte.yml/runs?per_page=5" --jq '[.workflow_runs[] | select(.status != "completed")] | length')
+            [ "$n" = 0 ] && gh workflow run rotte.yml -R "$GITHUB_REPOSITORY" --ref main
+          fi
+          exit 0
