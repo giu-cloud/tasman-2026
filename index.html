@@ -17,6 +17,8 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(
 .scorri{flex:none;overflow-x:auto;padding:0 12px}table{border-collapse:collapse;width:100%;margin:10px 0;font-variant-numeric:tabular-nums}
 th,td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--b);white-space:nowrap}th{color:var(--m);font-weight:500;font-size:13px}
 i.c{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px}
+#torre{flex:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;padding:10px 12px}
+.s{background:var(--p);border:1px solid var(--b);border-radius:8px;padding:10px 12px}.s h2{font-size:15px;margin:0 0 6px}.s dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0;font-variant-numeric:tabular-nums}.s dt{color:var(--m);font-size:13px}.s dd{margin:0;text-align:right}
 footer{padding:4px 12px 20px;color:var(--m);font-size:13px;max-width:75ch}footer a{color:var(--t)}
 .leaflet-tooltip{background:var(--p);color:var(--t);border-color:var(--b)}.leaflet-tooltip:before{display:none}
 .nome{background:none;border:0;box-shadow:none;font-weight:600;text-shadow:0 0 3px #000,0 0 3px #000;padding:0 0 0 4px}
@@ -30,6 +32,7 @@ footer{padding:4px 12px 20px;color:var(--m);font-size:13px;max-width:75ch}footer
 <select id="gruppo" aria-label="Divisione" hidden></select>
 <a class="t" href="https://github.com/giu-cloud/tasman-2026/actions/workflows/rotte.yml" target="_blank" rel="noopener">Ricalcola</a></div>
 <div class="scorri"><table><thead><tr><th>Barca<th>Restano<th>Arrivo ECMWF<th>Arrivo GFS<th>Cambio dall'ultima corsa<th>Rispetto alla lepre</tr></thead><tbody id="righe"></tbody></table></div>
+<section id="torre" aria-label="Tower, le barche seguite"></section>
 <footer><p><b>Virtual 40</b> è una barca simulata: naviga nel vento dei modelli, non in quello vero. Il confronto con la flotta è un gioco, non una misura. I calcoli non contengono la corrente.</p>
 <p>La <b>lepre</b> è la rotta calcolata prima del via: il tempo dice di quanto la barca è avanti o indietro rispetto a quella previsione, con il modello scelto. Le velocità vengono dai certificati ORC al 95%; per Challenge si usa quello di un altro Sydney 38. Ore italiane.</p>
 <p>Pagina personale, non ufficiale; non usare per la navigazione. Posizioni: <a href="https://yb.tl/rolexs2h2026">YB Tracking</a>. Vento: ECMWF open data (CC-BY-4.0, ritagliato) e GFS NOAA. Polari: dati ORC.</p></footer>
@@ -68,6 +71,12 @@ const v=virt(),l=dove(v,t)||(t<VIA&&v.length?[v[0][1],v[0][2]]:null);if(l)L.circ
 function tabella(){const m=$('modello').value,tb=$('righe');tb.textContent='';const riga=(n,c,v)=>{const r=tb.insertRow(),a=r.insertCell(),i=document.createElement('i');i.className='c';i.style.background=c;a.append(i,n);v.forEach(x=>r.insertCell().textContent=x)};
 (D.rotte?.barche||[]).forEach(b=>{const r=b.rotte[m],s=r?.scarto,l=r?.lepre;riga(b.nome+(b.nota?` (${b.nota})`:''),COL[b.nome],[b.restano!=null?Math.round(b.restano)+' mn':'–',fmt(b.rotte.ecmwf?.eta),fmt(b.rotte.gfs?.eta),s?`${ore(s.eta_ore)}, fino a ${Math.round(s.miglia_max)} mn`:'–',l?.ore_avanti!=null?`${ore(Math.abs(l.ore_avanti)).replace('+','')} ${l.ore_avanti>=0?'avanti':'indietro'}`:'–'])});
 const p=D.rotte?.virtuale?.piano;if(p)riga('Virtual 40'+(D.rotte.virtuale.prova?' (parte alle 03:00 del 26)':''),VC,['–',p.modello=='ecmwf'?fmt(p.eta):'–',p.modello=='gfs'?fmt(p.eta):'–','–','–'])}
+const nm=(a,b)=>carta.distance(a,b)/1852;
+function torre(){const T=$('torre'),m=$('modello').value,o=Date.now()/1000;T.textContent='';const scheda=(n,c,v)=>{const s=document.createElement('div'),h=document.createElement('h2'),i=document.createElement('i'),d=document.createElement('dl');s.className='s';i.className='c';i.style.background=c;h.append(i,n);v.forEach(([k,x])=>{const a=document.createElement('dt'),b=document.createElement('dd');a.textContent=k;b.textContent=x;d.append(a,b)});s.append(h,d);T.append(s)};
+const eta=t=>{const x=Math.round((o-t)/60);return x<120?x+' min fa':Math.round(x/60)+' h fa'};
+Object.keys(COL).concat(Object.keys(GEM)).forEach(n=>{const b=(D.flotta?.barche||[]).find(x=>x.nome==n);if(!b)return;const q=(D.rotte?.barche||[]).find(x=>x.nome==n),r=q?.rotte[m],l=r?.lepre,v=[['Velocità',(b.vel??'–')+' kn'],['Rotta',(b.rotta??'–')+'°'],['All\'arrivo',b.t<VIA||b.dtf==null?'–':Math.round(b.dtf)+' mn'],['Posizione',eta(b.t)]];
+if(COL[n])v.push(['Arrivo '+m.toUpperCase(),fmt(r?.eta)],['Dalla lepre',l?Math.round(nm([q.lat,q.lon],l.posizione))+' mn':'–'],['Lepre',l?.ore_avanti!=null?ore(Math.abs(l.ore_avanti)).replace('+','')+(l.ore_avanti>=0?' avanti':' indietro'):'–']);scheda(n,COL[n]||GEM[n],v)});
+const p=virt(),l=dove(p,o);if(p.length){let i=p.findIndex(x=>x[0]>=o);const x=l?p[Math.max(i,1)]:null,pn=D.rotte.virtuale.piano;scheda('Virtual 40 (simulata)',VC,[['Velocità',x?.[5]!=null?x[5]+' kn':'–'],['Vento',x?.[4]!=null?x[4]+' kn, angolo '+Math.abs(x[3])+'°':'–'],['Arrivo '+pn.modello.toUpperCase(),fmt(pn.eta)],['Piani fatti',D.rotte.virtuale.tratti.length+1]])}}
 function avvisi(e){const o=Date.now()/1000,a=[],u=D.stato?.ultima_posizione;if(e.length)a.push('Non riesco a leggere: '+e.join(', ')+'.');if(D.stato&&o-D.stato.giro>2400)a.push(`Le posizioni non si aggiornano dalle ${fmt(D.stato.giro)}.`);else if(D.stato&&!D.stato.riuscito)a.push('Il tracker non ha risposto all\'ultimo giro: posizioni di prima.');
 if(D.rotte&&o-D.rotte.calcolato>9*3600)a.push(`Rotte vecchie, calcolate ${fmt(D.rotte.calcolato)}.`);$('avviso').textContent=a.join(' ');
 $('stato').textContent=`${D.flotta?.barche.length??'–'} barche, ultima posizione ${fmt(u)} · rotte ${fmt(D.rotte?.calcolato)}`+(D.rotte?` (ECMWF ${new Date(D.rotte.corse.ecmwf*1000).getUTCDate()}/12 ${String(new Date(D.rotte.corse.ecmwf*1000).getUTCHours()).padStart(2,'0')}Z, GFS ${new Date(D.rotte.corse.gfs*1000).getUTCDate()}/12 ${String(new Date(D.rotte.corse.gfs*1000).getUTCHours()).padStart(2,'0')}Z)`:'')}
@@ -76,7 +85,7 @@ const prima=JSON.stringify(D.rotte?.corse);await Promise.all(L.map(async([k,p])=
 if(JSON.stringify(D.rotte?.corse)!=prima)await Promise.all(['ecmwf','gfs'].map(async m=>{try{D.vento[m]=await j('rotte/vento_'+m+'.json')}catch{e.push('vento '+m)}}));
 const o=Math.round(Date.now()/1000),r=$('ora'),fine=Math.max(...(D.rotte?.barche||[]).flatMap(b=>Object.values(b.rotte).map(x=>x.eta||0)),o+86400),x=+r.value;r.min=Math.min(VIA,o);r.max=fine;r.step=600;r.value=giro==0||vivo?o:x;
 const gr=[...new Set((D.flotta?.barche||[]).flatMap(b=>[...(b.gruppi||[]),...Object.keys(b.classi||{})]))].filter(z=>z&&z!='ALL BOATS').sort(),s=$('gruppo');if(gr.length){const v=s.value;s.replaceChildren(new Option('Tutta la flotta',''),...gr.map(z=>new Option(z)));s.value=gr.includes(v)?v:'';s.hidden=false}
-giro++;fissi();muovi();tabella();avvisi(e)}
-$('ora').oninput=muovi;$('adesso').onclick=()=>{$('ora').value=Date.now()/1000;muovi()};$('modello').onchange=()=>{fissi();muovi();tabella()};$('gruppo').onchange=muovi;
+giro++;fissi();muovi();tabella();torre();avvisi(e)}
+$('ora').oninput=muovi;$('adesso').onclick=()=>{$('ora').value=Date.now()/1000;muovi()};$('modello').onchange=()=>{fissi();muovi();tabella();torre()};$('gruppo').onchange=muovi;
 carica();setInterval(carica,300000);
 </script></body></html>
