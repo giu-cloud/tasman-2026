@@ -15,7 +15,7 @@ def miglia(a, b):
 motivi = []
 for q in R["barche"]:
     b = F.get(q["nome"]); r = q["rotte"].get("ideale")
-    if not b or not r or b["t"] < VIA or ORA - b["t"] > 5400 or b["dtf"] == 0 or b["vel"] in (None, 0): continue
+    if not b or not r or b["t"] < VIA or ORA - b["t"] > 5400 or b["vel"] in (None, 0) or miglia((b["lat"], b["lon"]), (-42.88667, 147.34167)) < 3: continue
     if R["calcolato"] < VIA: motivi.append(f"{q['nome']}: prima posizione dopo il via"); continue
     d, t = min((miglia((b["lat"], b["lon"]), p[1:3]), p[0]) for p in r["punti"])
     if d > 10: motivi.append(f"{q['nome']}: a {d:.0f} mn dalla rotta ideale")

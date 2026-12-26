@@ -14,7 +14,7 @@ concurrency:
 jobs:
   meteo:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     env:
       GH_TOKEN: ${{ github.token }}
       GRIB_BOX: "-46,-32,144,158"
@@ -42,11 +42,11 @@ jobs:
           path: qui
       - name: corrente
         continue-on-error: true
-        timeout-minutes: 12
+        timeout-minutes: 15
         run: python qui/meteo/corrente.py gribs have.txt
       - name: altri modelli (AIFS, ICON, UK Met Office, GEM)
         continue-on-error: true
-        timeout-minutes: 25
+        timeout-minutes: 40
         run: python qui/meteo/altri.py gribs have.txt
       - name: pubblica
         run: |

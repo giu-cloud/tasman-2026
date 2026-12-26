@@ -4,30 +4,39 @@ Uso: corrente.py CARTELLA have.txt"""
 import os, sys, time, datetime as dt
 import numpy as np, eccodes as ec, requests
 OUT, HAVE = sys.argv[1], {x.strip() for x in open(sys.argv[2])}
+def chiedi(url, q):
+    """Una richiesta a Open-Meteo, con pazienza: se scade o è occupato riprova (la corsa appena uscita a volte risponde piano)."""
+    err = "?"
+    for tent in range(5):
+        try:
+            r = requests.get(url, params=q, headers={"User-Agent": "tasman-2026 (personal, non-commercial)"}, timeout=150)
+            if r.status_code == 200: return r.json()
+            err = f"HTTP {r.status_code}: {r.text[:160]}"
+            if r.status_code not in (429, 500, 502, 503, 504): break
+            time.sleep(62 if r.status_code == 429 else 20)
+        except requests.RequestException as e:
+            err = type(e).__name__; print("  riprovo:", err, flush=True); time.sleep(15)
+    raise IOError(err)
+
+
 LATS, LONS = np.arange(-33, -44.1, -.25), np.arange(147, 155.1, .25)
 oggi = dt.datetime.now(dt.timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0, tzinfo=None)
 nome = f"corrente_{oggi:%Y%m%d%H}.grb2"
 if nome in HAVE: print("corrente: di oggi già presa"); sys.exit()
 os.makedirs(OUT, exist_ok=True)
 punti = [(a, o) for a in LATS for o in LONS]; serie = []; ore = None
-for k in range(0, len(punti), 100):
-    p = punti[k:k + 100]
+for k in range(0, len(punti), 50):
+    p = punti[k:k + 50]
     q = {"latitude": ",".join(f"{a:g}" for a, _ in p), "longitude": ",".join(f"{o:g}" for _, o in p), "hourly": "ocean_current_velocity,ocean_current_direction",
          "wind_speed_unit": "ms", "timeformat": "unixtime", "timezone": "GMT", "cell_selection": "sea", "forecast_days": 7}
-    for tent in range(3):
-        r = requests.get("https://marine-api.open-meteo.com/v1/marine", params=q, headers={"User-Agent": "tasman-2026 (personal, non-commercial)"}, timeout=90)
-        if r.status_code == 200: break
-        if r.status_code not in (429, 502, 503, 504): sys.exit(f"corrente: HTTP {r.status_code}: {r.text[:200]}")
-        time.sleep(62)
-    else: sys.exit(f"corrente: HTTP {r.status_code}: {r.text[:200]}")
-    j = r.json(); j = j if isinstance(j, list) else [j]
+    j = chiedi("https://marine-api.open-meteo.com/v1/marine", q); j = j if isinstance(j, list) else [j]
     if len(j) != len(p): sys.exit("corrente: punti mancanti")
     for x in j:
         f = {"km/h": 1 / 3.6, "m/s": 1.0, "kn": .514444, "mp/h": .44704}[x["hourly_units"]["ocean_current_velocity"]]
         n = lambda l: np.array([np.nan if z is None else z for z in l], float)
         v, d = n(x["hourly"]["ocean_current_velocity"]) * f, np.radians(n(x["hourly"]["ocean_current_direction"]))
         ore = x["hourly"]["time"]; serie.append((v * np.sin(d), v * np.cos(d)))        # direzione verso cui va
-    time.sleep(11)
+    time.sleep(5.5)
 S = np.array(serie); print("corrente: punti con dati", int((~np.isnan(S[:, 0, 0])).sum()), "su", len(punti))
 t0 = int(oggi.replace(tzinfo=dt.timezone.utc).timestamp()); msg = []; n = 0
 for i, t in enumerate(ore):

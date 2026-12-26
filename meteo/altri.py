@@ -14,6 +14,21 @@ UA = {"User-Agent": "tasman-2026 (personal, non-commercial)"}
 os.makedirs(OUT, exist_ok=True)
 
 
+def chiedi(url, q):
+    """Una richiesta a Open-Meteo, con pazienza: se scade o è occupato riprova (la corsa appena uscita a volte risponde piano)."""
+    err = "?"
+    for tent in range(5):
+        try:
+            r = requests.get(url, params=q, headers={"User-Agent": "tasman-2026 (personal, non-commercial)"}, timeout=150)
+            if r.status_code == 200: return r.json()
+            err = f"HTTP {r.status_code}: {r.text[:160]}"
+            if r.status_code not in (429, 500, 502, 503, 504): break
+            time.sleep(62 if r.status_code == 429 else 20)
+        except requests.RequestException as e:
+            err = type(e).__name__; print("  riprovo:", err, flush=True); time.sleep(15)
+    raise IOError(err)
+
+
 def corse(n=3):
     t = dt.datetime.now(dt.timezone.utc).replace(minute=0, second=0, microsecond=0, tzinfo=None)
     t -= dt.timedelta(hours=t.hour % 12)
@@ -42,22 +57,16 @@ def openmeteo(nome, run):
     api, centro = OM[nome]
     lats, lons = np.arange(LA1, LA0 - .1, -.5), np.arange(LO0, LO1 + .1, .5)
     punti = [(a, o) for a in lats for o in lons]; serie = []; ore = None
-    for k in range(0, len(punti), 100):
-        p = punti[k:k + 100]
+    for k in range(0, len(punti), 50):
+        p = punti[k:k + 50]
         q = {"latitude": ",".join(f"{a:g}" for a, _ in p), "longitude": ",".join(f"{o:g}" for _, o in p), "hourly": "wind_speed_10m,wind_direction_10m",
              "models": api, "wind_speed_unit": "ms", "timeformat": "unixtime", "timezone": "GMT", "cell_selection": "nearest", "run": run.strftime("%Y-%m-%dT%H:00"), "forecast_days": 7}
-        for tent in range(3):
-            r = requests.get("https://single-runs-api.open-meteo.com/v1/forecast", params=q, headers=UA, timeout=90)
-            if r.status_code == 200: break
-            if r.status_code not in (429, 502, 503, 504): raise IOError(f"HTTP {r.status_code}: {r.text[:160]}")
-            time.sleep(62)
-        else: raise IOError(f"HTTP {r.status_code}: {r.text[:160]}")
-        j = r.json(); j = j if isinstance(j, list) else [j]
+        j = chiedi("https://single-runs-api.open-meteo.com/v1/forecast", q); j = j if isinstance(j, list) else [j]
         if len(j) != len(p): raise IOError("punti mancanti")
         for x in j:
             h = x["hourly"]; v = [z for z in h if z.startswith("wind_speed_10m")][0]; d = [z for z in h if z.startswith("wind_direction_10m")][0]
             ore = h["time"]; serie.append((h[v], h[d]))
-        time.sleep(11)                                       # sotto i 600 punti al minuto
+        time.sleep(5.5)                                      # sotto i 600 punti al minuto
     t0 = int(run.replace(tzinfo=dt.timezone.utc).timestamp()); msg, ultimo = [], -1
     for i, t in enumerate(ore):
         s = (t - t0) // 3600
