@@ -67,6 +67,7 @@ jobs:
           rm -rf "$RUNNER_TEMP/m.jar" "$RUNNER_TEMP/dati"
           cd "$RUNNER_TEMP/dopo" && [ -s rotte.json ] || { echo "niente da pubblicare"; exit 0; }
           [ "$(find . -name '*.jar' -o -name '*.kt' -o -name '*.class' -o -name '*.rgm' | wc -l)" = 0 ] || exit 1
+          python3 "$GITHUB_WORKSPACE/rotte/pagella.py" "$RUNNER_TEMP/pos/tracce.json" storico 3 6 12 24 48 > pagella.txt || echo "pagella non riuscita"
           git init -q -b rotte
           git config user.name "tasman"
           git config user.email "actions@users.noreply.github.com"

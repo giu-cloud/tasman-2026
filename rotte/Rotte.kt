@@ -27,6 +27,44 @@ fun esito(id: String, w: WindGrid, r: RouteResult, t0: Long, da: LatLon, fatte: 
 
 val PAR = RouteParams(stepMin = 30.0, efficiency = 0.95)
 
+/**
+ * Gli orari lungo la rotta ideale, in media tra i modelli. Shift dà i punti con gli orari di un modello solo (quello di peso
+ * più alto): qui la stessa rotta si naviga nel vento di ognuno e in ogni punto si fa la media pesata degli orari.
+ */
+fun orariMedi(way: List<LatLon>, casi: List<Pair<WindGrid, Double>>, model: BoatModel, t0: Long): List<RoutePoint> {
+    val cum = DoubleArray(way.size); for (i in 1 until way.size) cum[i] = cum[i - 1] + Geo.distanceNm(way[i - 1], way[i])
+    /** Quanto è avanti lungo la rotta un punto: la proiezione sul tratto più vicino, senza tornare indietro. */
+    fun avanti(p: LatLon, da: Double): Double {
+        var best = 1e9; var s = da
+        for (i in 1 until way.size) {
+            if (cum[i] < da - 1.0 || cum[i - 1] > da + 40.0) continue
+            val k = Math.cos(Math.toRadians(p.lat)); val a = way[i - 1]; val b = way[i]
+            val bx = (b.lon - a.lon) * k; val by = b.lat - a.lat; val px = (p.lon - a.lon) * k; val py = p.lat - a.lat
+            val f = if (bx * bx + by * by < 1e-14) 0.0 else ((px * bx + py * by) / (bx * bx + by * by)).coerceIn(0.0, 1.0)
+            val d = Math.hypot(px - f * bx, py - f * by); if (d < best - 1e-9) { best = d; s = cum[i - 1] + f * (cum[i] - cum[i - 1]) }
+        }
+        return maxOf(s, da)
+    }
+    val serie = casi.mapNotNull { (w, peso) ->
+        val r = IdealRoute.replay(way, w, model, t0); if (!r.arrived || peso <= 0) return@mapNotNull null
+        var s = 0.0; peso to r.points.map { p -> s = avanti(LatLon(p.lat, p.lon), s); Triple(s, p.timeMs, p) }
+    }
+    if (serie.isEmpty()) return emptyList()
+    val tot = serie.sumOf { it.first }; val n = Math.ceil(cum.last() / 1.0).toInt().coerceAtLeast(2); val out = ArrayList<RoutePoint>()
+    for (i in 0..n) {
+        val s = cum.last() * i / n; var t = 0.0; var tws = 0.0; var v = 0.0; var twa = 0.0
+        for ((peso, l) in serie) {
+            var k = l.indexOfFirst { it.first >= s }; if (k < 0) k = l.lastIndex
+            val b = l[k]; val a = l[maxOf(0, k - 1)]; val f = if (b.first - a.first < 1e-9) 1.0 else (s - a.first) / (b.first - a.first)
+            t += peso * (a.second + f * (b.second - a.second) - t0); tws += peso * b.third.twsKn; v += peso * b.third.speedKn; twa += peso * Math.abs(b.third.twaDeg)
+        }
+        var j = 1; while (j < way.size - 1 && cum[j] < s) j++
+        val f = if (cum[j] - cum[j - 1] < 1e-9) 0.0 else (s - cum[j - 1]) / (cum[j] - cum[j - 1]); val a = way[j - 1]; val b = way[j]
+        out.add(RoutePoint(a.lat + f * (b.lat - a.lat), a.lon + f * (b.lon - a.lon), t0 + (t / tot).toLong(), Geo.bearing(a, b), twa / tot, tws / tot, v / tot))
+    }
+    return out
+}
+
 /** Come Routing, poi Ideal route, in Shift: un routing per modello, ogni candidata provata nel vento di tutti. */
 fun ideale(f: List<String>, coast: CoastIndex) {
     val t0 = f[6].toLong() * 1000; val fatte = f[7].toInt(); val da = LatLon(f[4].toDouble(), f[5].toDouble()); val via = VIA.drop(fatte)
@@ -38,11 +76,13 @@ fun ideale(f: List<String>, coast: CoastIndex) {
     val res = IdealRoute.analyse(casi, polar, PAR, null, cor, coast, null, da, FINE, t0, IdealOptions(simpleCandidates = via.isNotEmpty(), oroWind = false, guard = true, guardMin = true), via = via)
     val sb = StringBuilder("{\"modelli\":{" + fatti.joinToString(",") { (nome, w, r) -> q(nome) + ":" + esito(nome, w, r, t0, da, fatte, terra) } + "}")
     if (res != null && res.idealPoints.size > 1) {
-        val c = res.candidates[res.chosen]; val h = res.expectedH(); val a = res.arrivalRangeH()
+        val c = res.candidates[res.chosen]
+        val medi = orariMedi(c.waypoints, res.caseNames.indices.map { j -> grib(nomi.first { it[0] == res.caseNames[j] }[1]) to res.weights[j] }, model, t0).ifEmpty { res.idealPoints }
+        val h = res.expectedH(); val a = res.arrivalRangeH()
         sb.append(",\"ideale\":{\"scelta\":${q(c.name)},\"verdetto\":${q(res.verdict.name)},\"titolo\":${q(res.headline)},\"eta\":${if (h.isFinite()) (t0 / 1000 + (h * 3600).toLong()).toString() else "null"}," +
             "\"eta_da\":${a?.let { (t0 / 1000 + (it.first * 3600).toLong()).toString() }},\"eta_a\":${a?.let { (t0 / 1000 + (it.second * 3600).toLong()).toString() }}," +
             "\"nei_modelli\":{${res.caseNames.indices.joinToString(",") { q(res.caseNames[it]) + ":[" + n(res.timesH[res.chosen][it], 2) + "," + n(res.regretH[res.chosen][it], 2) + "," + n(res.weights[it], 3) + "]" }}}," +
-            "\"perche\":[${res.why.take(6).joinToString(",") { q(it) }}],\"rischi\":[${res.risks.take(4).joinToString(",") { q(it) }}],\"da\":[${t0 / 1000},${n(da.lat, 5)},${n(da.lon, 5)}],\"boe_fatte\":$fatte,\"punti\":${punti(res.idealPoints)}}")
+            "\"perche\":[${res.why.take(6).joinToString(",") { q(it) }}],\"rischi\":[${res.risks.take(4).joinToString(",") { q(it) }}],\"da\":[${t0 / 1000},${n(da.lat, 5)},${n(da.lon, 5)}],\"boe_fatte\":$fatte,\"punti\":${punti(medi)}}")
         if (f[8] != "-") {
             val w = grib(f[8]); val r = IdealRoute.replay(c.waypoints, w, model, t0, tack = true, coast = coast)
             sb.append(",\"navigata\":" + esito("navigata", w, r, t0, da, fatte, terra))

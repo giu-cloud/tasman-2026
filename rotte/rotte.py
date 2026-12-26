@@ -156,6 +156,11 @@ def main():
     st = leggi(os.path.join(OUT, "stato.json"), {"fatte": {}, "lepri": {}, "ultime": {}, "virtuale": {}})
     flotta = {b["nome"]: b for b in leggi(os.path.join(POS, "flotta.json"), {"barche": []})["barche"]}
     tracce = leggi(os.path.join(POS, "tracce.json"), {})
+    # Il 26/12 si è visto che gli orari lungo la rotta ideale del 25/12 22:22 erano quelli del solo GFS: stessa rotta e stesso
+    # arrivo, orari rifatti in media tra i modelli (lo storico resta com'era).
+    for nome, punti in leggi(os.path.join(QUI, "lepri_ideali.json"), {}).items():
+        l = st["lepri"].get(f"{nome}|ideale")
+        if l: l["punti"] = punti
     cs = corse(); ultime = {c["modello"]: c for c in cs}
     if not ultime: sys.exit("nessun GRIB")
     lavori = [("vento", c["file"], os.path.join(OUT, f"vento_{m}.json")) for m, c in ultime.items()]
