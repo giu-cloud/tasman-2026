@@ -24,6 +24,11 @@ jobs:
           elif [ $? -ne 2 ]; then exit 1; fi
       - name: leggi
         run: python3 posizioni/posizioni.py "$RUNNER_TEMP/prima" "$RUNNER_TEMP/dopo"
+      - name: quale modello ci azzecca
+        run: |
+          git clone -q --depth 1 -b rotte "https://github.com/${{ github.repository }}.git" "$RUNNER_TEMP/rotte" || true
+          p="$RUNNER_TEMP/prima/vento_flotta.json"; d="$RUNNER_TEMP/dopo"
+          python3 posizioni/vento_flotta.py "$d/tracce.json" "$d/flotta.json" "$RUNNER_TEMP/rotte" "$p" "$RUNNER_TEMP/vf.json" && mv "$RUNNER_TEMP/vf.json" "$d/vento_flotta.json" || { echo "vento dalla flotta non riuscito"; [ ! -f "$p" ] || cp "$p" "$d/"; }
       - name: pubblica
         run: |
           cd "$RUNNER_TEMP/dopo"
@@ -38,7 +43,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git clone -q --depth 1 -b rotte "https://github.com/${{ github.repository }}.git" "$RUNNER_TEMP/rotte" || exit 0
+          [ -f "$RUNNER_TEMP/rotte/rotte.json" ] || exit 0
           if python3 posizioni/serve_ricalcolo.py "$RUNNER_TEMP/dopo/flotta.json" "$RUNNER_TEMP/rotte/rotte.json"; then
             # se un calcolo è già in coda o in corso non se ne aggiunge un altro
             n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/rotte.yml/runs?per_page=5" --jq '[.workflow_runs[] | select(.status != "completed")] | length')
