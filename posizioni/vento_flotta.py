@@ -4,7 +4,10 @@
 Quando una barca stramba o vira passa da una rotta all'altra ai due lati del vento: la bisettrice delle due rotte è la direzione
 del vento vero, senza bisogno della polare. Qui si trovano le strambate e le virate di tutta la flotta, se ne ricava il vento e
 si confronta con quello di ogni modello nello stesso posto e alla stessa ora.
-Limiti: solo direzione, non forza; una manovra sola sbaglia anche di 15-20 gradi, quindi si guarda la mediana di almeno 6 barche;
+Per le barche seguite c'è anche la prova della forza: la velocità nell'acqua dell'ultima ora contro la polare nel vento di ogni
+modello. Oltre il 112 % quel modello è escluso: la barca non può andare così forte con quel vento. Il contrario non prova niente
+(una barca può andare piano per tanti motivi). Per Challenge la polare è di un altro Sydney 38.
+Limiti: una manovra sola sbaglia anche di 15-20 gradi, quindi si guarda la mediana di almeno 6 barche;
 la corrente di traverso sposta la bisettrice di qualche grado. Vale lì e in quelle ore: non cambia i pesi della rotta ideale.
 Ogni manovra si confronta una volta sola, con le corse che c'erano quando è stata vista: le corse uscite dopo non la correggono.
 Uso: vento_flotta.py tracce.json flotta.json CARTELLA_ROTTE prima.json dopo.json"""
@@ -12,12 +15,13 @@ import json, math, os, re, sys
 VIA = 1798250400
 SEGUITE = ["Challenge", "Navy One", "Wings", "Sticky"]
 MODELLI = ["ecmwf", "aifs", "gfs", "icon", "ukmo", "gem"]
-ORE, MIGLIA, MINIMO, VICINO = 3, 25, 6, 5
+POLARI = {"Challenge": "challenge", "Navy One": "navy_one", "Wings": "wings", "Sticky": "sticky"}
+ORE, MIGLIA, MINIMO, VICINO, TROPPO = 3, 25, 6, 5, 112
 D = lambda a, b: (a - b + 180) % 360 - 180
 med = lambda v: (sorted(v)[(len(v) - 1) // 2] + sorted(v)[len(v) // 2]) / 2
 
 
-def vento(w, la, lo, t):
+def vento(w, la, lo, t, vettore=False):
     o = w["ore"]; k = next((i for i in range(len(o) - 1) if o[i] <= t <= o[i + 1]), None)
     y, x = (la - w["lat0"]) / w["passo"], (lo - w["lon0"]) / w["passo"]; i, j = int(y), int(x)
     if k is None or not (0 <= y < w["nlat"] - 1 and 0 <= x < w["nlon"] - 1): return None
@@ -25,10 +29,47 @@ def vento(w, la, lo, t):
     for kk, p in ((k, 1 - ft), (k + 1, ft)):
         for ii, q in ((i, 1 - y + i), (i + 1, y - i)):
             for jj, r in ((j, 1 - x + j), (j + 1, x - j)):
-                z = 2 * (ii * w["nlon"] + jj); d, f = w["dir_forza"][kk][z:z + 2]
+                z = 2 * (ii * w["nlon"] + jj)
+                if vettore:                                     # la corrente: componenti in decimi di nodo, zero dove manca
+                    a, b = w["est_nord"][kk][z:z + 2]; u += p * q * r * (a or 0) / 10; v += p * q * r * (b or 0) / 10; continue
+                d, f = w["dir_forza"][kk][z:z + 2]
                 if d is None: return None
                 u += p * q * r * f * math.sin(math.radians(d)); v += p * q * r * f * math.cos(math.radians(d))
-    return round(math.degrees(math.atan2(u, v)) % 360), round(math.hypot(u, v), 1)
+    return (u, v) if vettore else (round(math.degrees(math.atan2(u, v)) % 360), round(math.hypot(u, v), 1))
+
+
+def riga(xs, ys, x):
+    for a, b, p, q in zip(xs, xs[1:], ys, ys[1:]):
+        if x <= b: return p + (q - p) * (x - a) / (b - a)
+    return ys[-1]
+
+
+def polare(vpp, twa, tws):
+    """Velocità del certificato ORC: angoli di tabella, più le andature di miglior guadagno in bolina e in poppa."""
+    v = [0] + vpp["speeds"]; g = [(0, 0.0)]; col = lambda k: riga(v, [0] + vpp[k], tws)
+    ba, ra = (riga(vpp["speeds"], vpp[k], max(tws, vpp["speeds"][0])) for k in ("beat_angle", "run_angle")); bv, rv = col("beat_vmg"), col("run_vmg")
+    g.append((ba, bv / math.cos(math.radians(ba)))); g += [(a, col(str(a))) for a in vpp["angles"] if a > ba + 1 and abs(a - ra) > 1]
+    if ra < 179: g.append((ra, rv / -math.cos(math.radians(ra))))
+    g.append((180, min(rv, g[-1][1]))); g.sort(); return riga([x[0] for x in g], [x[1] for x in g], abs(twa))
+
+
+def forza(t, vpp, W, cor, ora):
+    """Percentuale della polare nel vento di ogni modello, mediana dell'ultima ora, e l'angolo al vento; None se la barca manovra."""
+    t = [x for x in t if x[0] >= ora - 4200]; out = {}
+    if len(t) < 5: return None
+    if max(abs(D(tratto(a, b)[0], tratto(b, c)[0])) for a, b, c in zip(t, t[1:], t[2:])) > 25: t = t[-4:]
+    if max(abs(D(tratto(a, b)[0], tratto(b, c)[0])) for a, b, c in zip(t, t[1:], t[2:])) > 25: return None
+    for m, w in W.items():
+        v = []
+        for a, b in zip(t, t[1:]):
+            r, s = tratto(a, b); la, lo, q = (a[1] + b[1]) / 2, (a[2] + b[2]) / 2, (a[0] + b[0]) / 2; z = vento(w, la, lo, q); c = (vento(cor, la, lo, q, True) if cor else None) or (0, 0)
+            if not z: continue
+            x, y = s * math.sin(math.radians(r)) - c[0], s * math.cos(math.radians(r)) - c[1]
+            wx, wy = -z[1] * math.sin(math.radians(z[0])) - c[0], -z[1] * math.cos(math.radians(z[0])) - c[1]
+            twa = D(math.degrees(math.atan2(-wx, -wy)), math.degrees(math.atan2(x, y))); p = polare(vpp, twa, math.hypot(wx, wy))
+            if p > .5: v.append((100 * math.hypot(x, y) / p, abs(twa), z[1]))
+        if v: out[m] = [round(med([x[i] for x in v])) for i in range(3)]
+    return out or None
 
 
 def tratto(a, b):
@@ -60,6 +101,7 @@ def main():
     tr, fl, cart, prima, dopo = json.load(open(sys.argv[1])), json.load(open(sys.argv[2]))["barche"], *sys.argv[3:6]
     W = {m: json.load(open(p)) for m in MODELLI if os.path.exists(p := os.path.join(cart, f"vento_{m}.json"))}
     if not W: sys.exit("nessun vento")
+    p = os.path.join(cart, "corrente.json"); cor = json.load(open(p)) if os.path.exists(p) else None
     vecchie = json.load(open(prima))["manovre"] if os.path.exists(prima) else []
 
     def atteso(c):
@@ -89,6 +131,13 @@ def main():
     for n in SEGUITE:
         b = next((b for b in fl if b["nome"] == n), None)
         if b: zone[n] = conto([x for x in rec if math.hypot((x["lat"] - b["lat"]) * 60, (x["lon"] - b["lon"]) * 60 * math.cos(math.radians(b["lat"]))) <= MIGLIA])
+        if b and n in zone and b["t"] > ora - 3600:
+            vpp = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "rotte", "polari", POLARI[n] + ".json")))["vpp"]
+            f = forza(tr.get(n, []), vpp, W, cor, ora); z = zone[n]
+            if f:
+                z["polare"] = {m: v[0] for m, v in f.items()}; z["angolo"] = {m: v[1] for m, v in f.items()}; z["nodi"] = {m: v[2] for m, v in f.items()}
+                z["esclusi"] = [m for m, v in f.items() if v[0] > TROPPO]
+                if "combaciano" in z: z["combaciano"] = [m for m in z["combaciano"] if m not in z["esclusi"]]
     # la storia, a blocchi di tre ore: a fine regata dice se chi combacia adesso combacia anche dopo
     storia = [{"da": VIA + k * 10800, **conto([x for x in tutte if (x["t"] - VIA) // 10800 == k])} for k in sorted({(x["t"] - VIA) // 10800 for x in tutte})]
     json.dump({"ora": ora, "ore": ORE, "miglia": MIGLIA, "zone": zone, "flotta": conto(rec), "storia": storia, "manovre": tutte}, open(dopo, "w"), ensure_ascii=False, separators=(",", ":"))

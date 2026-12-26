@@ -71,14 +71,14 @@ def calcola(lavori):
     tmp = os.path.join(OUT, "tmp"); os.makedirs(tmp, exist_ok=True)
     righe = []
     for k, x in enumerate(lavori):
-        righe.append("\t".join(map(str, x if x[0] == "vento" else (*x, os.path.join(tmp, f"{k}.json")))))
+        righe.append("\t".join(map(str, x if x[0] in ("vento", "flusso") else (*x, os.path.join(tmp, f"{k}.json")))))
     p = os.path.join(tmp, "lavori.tsv"); open(p, "w").write("\n".join(righe))
     r = subprocess.run(JAVA.split() + [p, os.environ["MAPPA"]], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
     print(r.stdout.strip() or "calcolo finito", flush=True)
     res = {}
     for k, x in enumerate(lavori):
         f = os.path.join(tmp, f"{k}.json")
-        if x[0] != "vento" and os.path.exists(f): res[x[1]] = json.load(open(f))
+        if x[0] not in ("vento", "flusso") and os.path.exists(f): res[x[1]] = json.load(open(f))
     shutil.rmtree(tmp)
     return res
 
@@ -164,6 +164,9 @@ def main():
     cs = corse(); ultime = {c["modello"]: c for c in cs}
     if not ultime: sys.exit("nessun GRIB")
     lavori = [("vento", c["file"], os.path.join(OUT, f"vento_{m}.json")) for m, c in ultime.items()]
+    if corrente(max(ADESSO, VIA_)) != "-":
+        c = corrente(max(ADESSO, VIA_)); r = int(dt.datetime.strptime(os.path.basename(c)[9:19], "%Y%m%d%H").replace(tzinfo=dt.timezone.utc).timestamp())
+        lavori.append(("flusso", c, os.path.join(OUT, "corrente.json"), r))
     print("scenari:", [os.path.basename(c["file"])[:-5] for c in scenari(cs)])
     info = {}
     for nome, yb, pol in BARCHE:
@@ -223,7 +226,7 @@ def main():
     for b in barche:
         print(b["nome"], b.get("nota", ""), {m: (ora(r["eta"]), r.get("messaggio") or r.get("scelta"), (r.get("lepre") or {}).get("ore_avanti")) for m, r in b["rotte"].items()})
     print(VIRTUALE, "prova" if v["prova"] else f"{len(v['tratti'])} piani già rifatti", v["piano"] and (v["piano"]["modello"], ora(v["piano"]["corsa"]), ora(v["piano"]["eta"])))
-    attese = sum(1 for x in lavori if x[0] != "vento")
+    attese = sum(1 for x in lavori if x[0] not in ("vento", "flusso"))
     if len(res) < attese: sys.exit(f"rotte riuscite {len(res)} su {attese}")
 
 

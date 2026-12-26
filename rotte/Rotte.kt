@@ -101,6 +101,15 @@ fun rotta(f: List<String>, coast: CoastIndex) {
     File(f[7]).writeText(esito(f[0], w, r, t0, da, fatte, coast.onLand(da.lat, da.lon)))
 }
 
+/** La corrente per la lettura del vento dalle barche: ogni 3 ore, a mezzo grado, componenti verso est e verso nord in decimi di nodo. */
+fun flusso(f: List<String>) {
+    val c = corrente(f[1])!!; val r0 = f[3].toLong() * 1000; val ore = (0..48).map { r0 + it * 3 * 3_600_000L }
+    val righe = ore.map { t ->
+        (0..28).flatMap { i -> (0..28).map { j -> c.current(-46.0 + i * 0.5, 144.0 + j * 0.5, t)?.let { "${Math.round(it.eastKn * 10)},${Math.round(it.northKn * 10)}" } ?: "null,null" } }.joinToString(",", "[", "]")
+    }
+    File(f[2]).writeText("{\"corsa\":${r0 / 1000},\"lat0\":-46,\"lon0\":144,\"passo\":0.5,\"nlat\":29,\"nlon\":29,\"ore\":[${ore.joinToString(",") { (it / 1000).toString() }}],\"est_nord\":[${righe.joinToString(",")}]}")
+}
+
 fun vento(f: List<String>) {
     val w = grib(f[1]); val passo = 0.5; val righe = ArrayList<String>(); val ore = ArrayList<Long>()
     var t = w.startMs
@@ -121,7 +130,7 @@ fun main(a: Array<String>) {
     val pool = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors().coerceIn(2, 4))
     var male = 0
     File(a[0]).readLines().filter { it.isNotBlank() }.map { it.split('\t') }.map { f ->
-        pool.submit { try { when (f[0]) { "vento" -> vento(f); "ideale" -> ideale(f, coast); else -> rotta(f, coast) } } catch (e: Throwable) { println("${f[0]} ${f[1].substringAfterLast('/')}: non riuscito (${e.javaClass.simpleName})"); synchronized(pool) { male++ } } }
+        pool.submit { try { when (f[0]) { "vento" -> vento(f); "flusso" -> flusso(f); "ideale" -> ideale(f, coast); else -> rotta(f, coast) } } catch (e: Throwable) { println("${f[0]} ${f[1].substringAfterLast('/')}: non riuscito (${e.javaClass.simpleName})"); synchronized(pool) { male++ } } }
     }.forEach { it.get() }
     pool.shutdown(); if (male > 0) System.exit(3)
 }
