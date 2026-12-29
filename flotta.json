@@ -1,0 +1,2149 @@
+{
+ "letto": 1798571433,
+ "barche": [
+  {
+   "nome": "Abracadabra",
+   "classi": {
+    "ALL BOATS": "1"
+   },
+   "t": 1798570800,
+   "lat": -42.1101,
+   "lon": 148.47597,
+   "rotta": 192.0,
+   "vel": 7.4,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Akonga",
+   "classi": {
+    "ALL BOATS": "2"
+   },
+   "t": 1798570800,
+   "lat": -42.0272,
+   "lon": 148.95848,
+   "rotta": 232.0,
+   "vel": 7.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Ariel",
+   "classi": {
+    "ALL BOATS": "3"
+   },
+   "t": 1798570800,
+   "lat": -43.21798,
+   "lon": 148.05803,
+   "rotta": 187.0,
+   "vel": 0.7,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "BCI Origami",
+   "classi": {
+    "ALL BOATS": "4"
+   },
+   "t": 1798570800,
+   "lat": -43.21897,
+   "lon": 148.06523,
+   "rotta": 193.0,
+   "vel": 1.9,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Beautemps",
+   "classi": {
+    "ALL BOATS": "5"
+   },
+   "t": 1798570800,
+   "lat": -42.64983,
+   "lon": 148.31665,
+   "rotta": 203.0,
+   "vel": 8.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Blue Planet (DH)",
+   "classi": {
+    "ALL BOATS": "6",
+    "DH": "1"
+   },
+   "t": 1798570800,
+   "lat": -41.91383,
+   "lon": 148.93095,
+   "rotta": 232.0,
+   "vel": 4.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS",
+    "DH"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Cadence & Co Odin",
+   "classi": {
+    "ALL BOATS": "7"
+   },
+   "t": 1798570800,
+   "lat": -42.44187,
+   "lon": 148.42235,
+   "rotta": 215.0,
+   "vel": 8.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Calibre 12",
+   "classi": {
+    "ALL BOATS": "8"
+   },
+   "t": 1798570800,
+   "lat": -43.27498,
+   "lon": 147.79198,
+   "rotta": 255.0,
+   "vel": 5.6,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Carpe Diem X",
+   "classi": {
+    "ALL BOATS": "9"
+   },
+   "t": 1798570800,
+   "lat": -41.20412,
+   "lon": 148.99487,
+   "rotta": 204.0,
+   "vel": 3.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Clockwork",
+   "classi": {
+    "ALL BOATS": "10"
+   },
+   "t": 1798570800,
+   "lat": -42.76958,
+   "lon": 148.21807,
+   "rotta": 194.0,
+   "vel": 8.7,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Disko Trooper (DH)",
+   "classi": {
+    "ALL BOATS": "11",
+    "DH": "2"
+   },
+   "t": 1798570800,
+   "lat": -42.69845,
+   "lon": 148.31693,
+   "rotta": 197.0,
+   "vel": 8.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS",
+    "DH"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Employment Hero Alliance (DH)",
+   "classi": {
+    "ALL BOATS": "12",
+    "DH": "3"
+   },
+   "t": 1798570800,
+   "lat": -42.45558,
+   "lon": 148.29053,
+   "rotta": 189.0,
+   "vel": 7.6,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS",
+    "DH"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "First Light (DH)",
+   "classi": {
+    "ALL BOATS": "13",
+    "DH": "4"
+   },
+   "t": 1798570800,
+   "lat": -43.07997,
+   "lon": 147.43568,
+   "rotta": 346.0,
+   "vel": 4.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS",
+    "DH"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Flying Fish Arctos",
+   "classi": {
+    "ALL BOATS": "14"
+   },
+   "t": 1798570800,
+   "lat": -43.18212,
+   "lon": 148.09338,
+   "rotta": 205.0,
+   "vel": 7.7,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Fontana",
+   "classi": {
+    "ALL BOATS": "15"
+   },
+   "t": 1798570800,
+   "lat": -42.23612,
+   "lon": 148.46122,
+   "rotta": 204.0,
+   "vel": 4.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Free Bowl of Soup",
+   "classi": {
+    "ALL BOATS": "16"
+   },
+   "t": 1798570800,
+   "lat": -43.16302,
+   "lon": 147.64672,
+   "rotta": 299.0,
+   "vel": 6.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "GWM Pennant Hills",
+   "classi": {
+    "ALL BOATS": "17"
+   },
+   "t": 1798570800,
+   "lat": -43.1963,
+   "lon": 148.0919,
+   "rotta": 216.0,
+   "vel": 6.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Hutchies Yeah Baby",
+   "classi": {
+    "ALL BOATS": "18"
+   },
+   "t": 1798570800,
+   "lat": -43.07997,
+   "lon": 147.45427,
+   "rotta": 308.0,
+   "vel": 2.7,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Inner Circle",
+   "classi": {
+    "ALL BOATS": "19"
+   },
+   "t": 1798570800,
+   "lat": -41.70758,
+   "lon": 148.48147,
+   "rotta": 184.0,
+   "vel": 7.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Jupiter (DH)",
+   "classi": {
+    "ALL BOATS": "20",
+    "DH": "5"
+   },
+   "t": 1798570800,
+   "lat": -43.0422,
+   "lon": 148.2036,
+   "rotta": 213.0,
+   "vel": 7.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS",
+    "DH"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Kanreki",
+   "classi": {
+    "ALL BOATS": "21"
+   },
+   "t": 1798570800,
+   "lat": -43.03107,
+   "lon": 148.28827,
+   "rotta": 218.0,
+   "vel": 8.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Kraken Sails Toecutter",
+   "classi": {
+    "ALL BOATS": "22"
+   },
+   "t": 1798570800,
+   "lat": -43.2639,
+   "lon": 147.8507,
+   "rotta": 223.0,
+   "vel": 6.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Le Tiroflan",
+   "classi": {
+    "ALL BOATS": "23"
+   },
+   "t": 1798570800,
+   "lat": -43.18342,
+   "lon": 148.09703,
+   "rotta": 207.0,
+   "vel": 8.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Llama II",
+   "classi": {
+    "ALL BOATS": "24"
+   },
+   "t": 1798570800,
+   "lat": -42.56947,
+   "lon": 148.42068,
+   "rotta": 200.0,
+   "vel": 10.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Love & War",
+   "classi": {
+    "ALL BOATS": "25"
+   },
+   "t": 1798570800,
+   "lat": -43.10692,
+   "lon": 148.23882,
+   "rotta": 209.0,
+   "vel": 7.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Magellan",
+   "classi": {
+    "ALL BOATS": "26"
+   },
+   "t": 1798570800,
+   "lat": -41.89727,
+   "lon": 148.69958,
+   "rotta": 219.0,
+   "vel": 5.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Magic (DH)",
+   "classi": {
+    "ALL BOATS": "27",
+    "DH": "6"
+   },
+   "t": 1798570800,
+   "lat": -42.92632,
+   "lon": 148.26457,
+   "rotta": 207.0,
+   "vel": 8.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS",
+    "DH"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Making Waves Kayle",
+   "classi": {
+    "ALL BOATS": "28"
+   },
+   "t": 1798570800,
+   "lat": -43.17215,
+   "lon": 147.57953,
+   "rotta": 319.0,
+   "vel": 6.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Minerva",
+   "classi": {
+    "ALL BOATS": "29"
+   },
+   "t": 1798570800,
+   "lat": -43.16523,
+   "lon": 147.6533,
+   "rotta": 323.0,
+   "vel": 6.1,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Min River (DH)",
+   "classi": {
+    "ALL BOATS": "30",
+    "DH": "7"
+   },
+   "t": 1798570800,
+   "lat": -43.20032,
+   "lon": 147.56532,
+   "rotta": 327.0,
+   "vel": 6.7,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS",
+    "DH"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Mudgee Concrete",
+   "classi": {
+    "ALL BOATS": "31"
+   },
+   "t": 1798570800,
+   "lat": -43.28042,
+   "lon": 147.81338,
+   "rotta": 344.0,
+   "vel": 8.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Navy One",
+   "classi": {
+    "ALL BOATS": "32"
+   },
+   "t": 1798570800,
+   "lat": -40.32732,
+   "lon": 149.51078,
+   "rotta": 234.0,
+   "vel": 5.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "OrderXpress Mondo",
+   "classi": {
+    "ALL BOATS": "33"
+   },
+   "t": 1798570800,
+   "lat": -43.23723,
+   "lon": 147.91533,
+   "rotta": 227.0,
+   "vel": 3.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "PhillipCapital Faster Forward",
+   "classi": {
+    "ALL BOATS": "34"
+   },
+   "t": 1798570800,
+   "lat": -42.97463,
+   "lon": 148.2922,
+   "rotta": 210.0,
+   "vel": 7.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "PCRM Employment Hero",
+   "classi": {
+    "ALL BOATS": "35"
+   },
+   "t": 1798570800,
+   "lat": -43.25302,
+   "lon": 147.74887,
+   "rotta": 336.0,
+   "vel": 8.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Pretty Woman",
+   "classi": {
+    "ALL BOATS": "36"
+   },
+   "t": 1798571100,
+   "lat": -42.90627,
+   "lon": 147.36382,
+   "rotta": 320.0,
+   "vel": 4.6,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Prime Example",
+   "classi": {
+    "ALL BOATS": "37"
+   },
+   "t": 1798570800,
+   "lat": -43.2844,
+   "lon": 148.00457,
+   "rotta": 219.0,
+   "vel": 6.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Ragtime",
+   "classi": {
+    "ALL BOATS": "38"
+   },
+   "t": 1798570800,
+   "lat": -43.2177,
+   "lon": 148.05525,
+   "rotta": 166.0,
+   "vel": 1.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Rising Sun",
+   "classi": {
+    "ALL BOATS": "39"
+   },
+   "t": 1798570800,
+   "lat": -41.3652,
+   "lon": 148.43687,
+   "rotta": 181.0,
+   "vel": 8.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Roaring Forty (DH)",
+   "classi": {
+    "ALL BOATS": "40",
+    "DH": "8"
+   },
+   "t": 1798570800,
+   "lat": -42.22093,
+   "lon": 148.41385,
+   "rotta": 194.0,
+   "vel": 4.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS",
+    "DH"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "She's the Culprit",
+   "classi": {
+    "ALL BOATS": "41"
+   },
+   "t": 1798570800,
+   "lat": -43.11625,
+   "lon": 148.20655,
+   "rotta": 204.0,
+   "vel": 9.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Shimmer",
+   "classi": {
+    "ALL BOATS": "42"
+   },
+   "t": 1798570800,
+   "lat": -40.84612,
+   "lon": 149.40085,
+   "rotta": 162.0,
+   "vel": 5.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Sintara",
+   "classi": {
+    "ALL BOATS": "43"
+   },
+   "t": 1798570800,
+   "lat": -42.56147,
+   "lon": 148.52832,
+   "rotta": 218.0,
+   "vel": 8.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Supernova",
+   "classi": {
+    "ALL BOATS": "44"
+   },
+   "t": 1798570800,
+   "lat": -42.46313,
+   "lon": 148.33212,
+   "rotta": 207.0,
+   "vel": 8.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Tenacity",
+   "classi": {
+    "ALL BOATS": "45"
+   },
+   "t": 1798570800,
+   "lat": -43.13338,
+   "lon": 148.11032,
+   "rotta": 198.0,
+   "vel": 7.6,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Titoki (DH)",
+   "classi": {
+    "ALL BOATS": "46",
+    "DH": "9"
+   },
+   "t": 1798570800,
+   "lat": -40.66317,
+   "lon": 149.35278,
+   "rotta": 40.0,
+   "vel": 3.7,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS",
+    "DH"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Top Cat",
+   "classi": {
+    "ALL BOATS": "47"
+   },
+   "t": 1798570800,
+   "lat": -42.45702,
+   "lon": 148.4178,
+   "rotta": 189.0,
+   "vel": 7.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Troubadour",
+   "classi": {
+    "ALL BOATS": "48"
+   },
+   "t": 1798570800,
+   "lat": -41.59267,
+   "lon": 148.73712,
+   "rotta": 237.0,
+   "vel": 1.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Unicoin",
+   "classi": {
+    "ALL BOATS": "49"
+   },
+   "t": 1798570800,
+   "lat": -43.04693,
+   "lon": 148.12838,
+   "rotta": 197.0,
+   "vel": 6.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Verite (DH)",
+   "classi": {
+    "ALL BOATS": "50",
+    "DH": "10"
+   },
+   "t": 1798570800,
+   "lat": -42.56622,
+   "lon": 148.25357,
+   "rotta": 203.0,
+   "vel": 8.4,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS",
+    "DH"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Vertigo",
+   "classi": {
+    "ALL BOATS": "51"
+   },
+   "t": 1798570800,
+   "lat": -41.83333,
+   "lon": 148.78013,
+   "rotta": 33.0,
+   "vel": 1.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Vixen Racing",
+   "classi": {
+    "ALL BOATS": "52"
+   },
+   "t": 1798571100,
+   "lat": -43.05867,
+   "lon": 147.40498,
+   "rotta": 334.0,
+   "vel": 6.9,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Wild Oats",
+   "classi": {
+    "ALL BOATS": "53"
+   },
+   "t": 1798570800,
+   "lat": -41.75493,
+   "lon": 148.55273,
+   "rotta": 209.0,
+   "vel": 3.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Wings",
+   "classi": {
+    "ALL BOATS": "54"
+   },
+   "t": 1798570800,
+   "lat": -42.9742,
+   "lon": 148.18918,
+   "rotta": 200.0,
+   "vel": 9.4,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Wots Next",
+   "classi": {
+    "ALL BOATS": "55"
+   },
+   "t": 1798570800,
+   "lat": -42.90373,
+   "lon": 148.2947,
+   "rotta": 195.0,
+   "vel": 9.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Wyuna",
+   "classi": {
+    "ALL BOATS": "56"
+   },
+   "t": 1798570800,
+   "lat": -41.78457,
+   "lon": 149.6834,
+   "rotta": 180.0,
+   "vel": 10.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Disko Trooper No. 2",
+   "classi": {
+    "ALL BOATS": "57"
+   },
+   "t": 1798570800,
+   "lat": -42.6985,
+   "lon": 148.3169,
+   "rotta": 199.0,
+   "vel": 9.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Cyan Moon",
+   "classi": {
+    "ALL BOATS": "58"
+   },
+   "t": 1798570800,
+   "lat": -41.66797,
+   "lon": 148.98673,
+   "rotta": 200.0,
+   "vel": 5.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "SPARE 5",
+   "classi": {
+    "ALL BOATS": "59"
+   },
+   "t": 1797976800,
+   "lat": -33.86947,
+   "lon": 151.25617,
+   "rotta": 219.0,
+   "vel": 0.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Inukshuk No 2",
+   "classi": {
+    "ALL BOATS": "60"
+   },
+   "t": 1798570800,
+   "lat": -41.6817,
+   "lon": 148.4144,
+   "rotta": 178.0,
+   "vel": 6.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "PhillipCapital Faster Forward No 2",
+   "classi": {
+    "ALL BOATS": "61"
+   },
+   "t": 1798570800,
+   "lat": -42.9747,
+   "lon": 148.2923,
+   "rotta": 204.0,
+   "vel": 7.7,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "SPARE 2",
+   "classi": {
+    "ALL BOATS": "62"
+   },
+   "t": 1798056002,
+   "lat": -33.87307,
+   "lon": 151.23233,
+   "rotta": 30.0,
+   "vel": 0.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Inukshuk (DH)",
+   "classi": {
+    "ALL BOATS": "63"
+   },
+   "t": 1798570800,
+   "lat": -41.68167,
+   "lon": 148.41442,
+   "rotta": 175.0,
+   "vel": 6.1,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "SPARE",
+   "classi": {
+    "ALL BOATS": "64"
+   },
+   "t": 1798233499,
+   "lat": -33.87357,
+   "lon": 151.23163,
+   "rotta": 39.0,
+   "vel": 0.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Jupiter No 2",
+   "classi": {
+    "ALL BOATS": "65"
+   },
+   "t": 1798570800,
+   "lat": -43.0422,
+   "lon": 148.2036,
+   "rotta": 207.0,
+   "vel": 7.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Wyuna No 2",
+   "classi": {
+    "ALL BOATS": "66"
+   },
+   "t": 1798232400,
+   "lat": -33.87417,
+   "lon": 151.23233,
+   "rotta": 68.0,
+   "vel": 0.1,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Min River No 2",
+   "classi": {
+    "ALL BOATS": "67"
+   },
+   "t": 1798570800,
+   "lat": -43.2003,
+   "lon": 147.5653,
+   "rotta": 342.0,
+   "vel": 7.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Kraken Sails Toecutter No 2",
+   "classi": {
+    "ALL BOATS": "68"
+   },
+   "t": 1798570800,
+   "lat": -43.2639,
+   "lon": 147.8507,
+   "rotta": 301.0,
+   "vel": 3.9,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Minerva No 2",
+   "classi": {
+    "ALL BOATS": "69"
+   },
+   "t": 1798570822,
+   "lat": -43.1646,
+   "lon": 147.6526,
+   "rotta": 326.0,
+   "vel": 6.7,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Western Morning",
+   "classi": {
+    "ALL BOATS": "70"
+   },
+   "t": 1798570800,
+   "lat": -41.38797,
+   "lon": 148.51425,
+   "rotta": 189.0,
+   "vel": 7.1,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Western Morning No. 2",
+   "classi": {
+    "ALL BOATS": "71"
+   },
+   "t": 1798570800,
+   "lat": -41.388,
+   "lon": 148.5143,
+   "rotta": 190.0,
+   "vel": 5.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Challenge No 2",
+   "classi": {
+    "ALL BOATS": "72"
+   },
+   "t": 1798570800,
+   "lat": -42.4372,
+   "lon": 148.4274,
+   "rotta": 199.0,
+   "vel": 6.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Challenge",
+   "classi": {
+    "ALL BOATS": "73"
+   },
+   "t": 1798570800,
+   "lat": -42.43723,
+   "lon": 148.42738,
+   "rotta": 200.0,
+   "vel": 6.6,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Tribeca LOYAL",
+   "classi": {
+    "ALL BOATS": "74"
+   },
+   "t": 1798447157,
+   "lat": -42.88277,
+   "lon": 147.33418,
+   "rotta": 297.0,
+   "vel": 0.9,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Tribeca Loyal 2",
+   "classi": {
+    "ALL BOATS": "75"
+   },
+   "t": 1798570800,
+   "lat": -42.883,
+   "lon": 147.3342,
+   "rotta": 0.0,
+   "vel": 0.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "InfoTrack",
+   "classi": {
+    "ALL BOATS": "76"
+   },
+   "t": 1798452975,
+   "lat": -42.88272,
+   "lon": 147.33422,
+   "rotta": 343.0,
+   "vel": 0.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "InfoTrack No. 2",
+   "classi": {
+    "ALL BOATS": "77"
+   },
+   "t": 1798453096,
+   "lat": -42.88273,
+   "lon": 147.33413,
+   "rotta": 338.0,
+   "vel": 0.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Palm Beach XI",
+   "classi": {
+    "ALL BOATS": "78"
+   },
+   "t": 1798458204,
+   "lat": -42.88275,
+   "lon": 147.33418,
+   "rotta": 297.0,
+   "vel": 0.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Palm Beach XI No. 2",
+   "classi": {
+    "ALL BOATS": "79"
+   },
+   "t": 1798458109,
+   "lat": -42.88275,
+   "lon": 147.33413,
+   "rotta": 297.0,
+   "vel": 0.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Wild Thing 100",
+   "classi": {
+    "ALL BOATS": "80"
+   },
+   "t": 1798468527,
+   "lat": -42.88275,
+   "lon": 147.33423,
+   "rotta": 347.0,
+   "vel": 0.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Wild Thing 100 No. 2",
+   "classi": {
+    "ALL BOATS": "81"
+   },
+   "t": 1798468543,
+   "lat": -42.88275,
+   "lon": 147.33423,
+   "rotta": 307.0,
+   "vel": 0.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "URM Group",
+   "classi": {
+    "ALL BOATS": "82"
+   },
+   "t": 1798487120,
+   "lat": -42.88277,
+   "lon": 147.33418,
+   "rotta": 299.0,
+   "vel": 0.4,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "URM Group No. 2",
+   "classi": {
+    "ALL BOATS": "83"
+   },
+   "t": 1798487124,
+   "lat": -42.88275,
+   "lon": 147.33423,
+   "rotta": 225.0,
+   "vel": 0.6,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Ichi Ban No 2",
+   "classi": {
+    "ALL BOATS": "84"
+   },
+   "t": 1798513200,
+   "lat": -42.8829,
+   "lon": 147.334,
+   "rotta": 234.0,
+   "vel": 0.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Alive",
+   "classi": {
+    "ALL BOATS": "85"
+   },
+   "t": 1798489111,
+   "lat": -42.88273,
+   "lon": 147.33417,
+   "rotta": 332.0,
+   "vel": 0.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Alive No. 2",
+   "classi": {
+    "ALL BOATS": "86"
+   },
+   "t": 1798513200,
+   "lat": -42.8831,
+   "lon": 147.3341,
+   "rotta": 206.0,
+   "vel": 0.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Moneypenny",
+   "classi": {
+    "ALL BOATS": "87"
+   },
+   "t": 1798490161,
+   "lat": -42.88278,
+   "lon": 147.33418,
+   "rotta": 317.0,
+   "vel": 0.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Moneypenny No. 2",
+   "classi": {
+    "ALL BOATS": "88"
+   },
+   "t": 1798490102,
+   "lat": -42.88275,
+   "lon": 147.33418,
+   "rotta": 318.0,
+   "vel": 0.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "No Limit",
+   "classi": {
+    "ALL BOATS": "89"
+   },
+   "t": 1798500458,
+   "lat": -42.88277,
+   "lon": 147.33423,
+   "rotta": 301.0,
+   "vel": 0.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "No Limit No 2",
+   "classi": {
+    "ALL BOATS": "90"
+   },
+   "t": 1798500437,
+   "lat": -42.88277,
+   "lon": 147.33417,
+   "rotta": 300.0,
+   "vel": 0.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "KD5",
+   "classi": {
+    "ALL BOATS": "91"
+   },
+   "t": 1798514425,
+   "lat": -42.88275,
+   "lon": 147.3342,
+   "rotta": 13.0,
+   "vel": 0.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Islero",
+   "classi": {
+    "ALL BOATS": "92"
+   },
+   "t": 1798514698,
+   "lat": -42.88272,
+   "lon": 147.33427,
+   "rotta": 353.0,
+   "vel": 0.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Islero No. 2",
+   "classi": {
+    "ALL BOATS": "93"
+   },
+   "t": 1798514787,
+   "lat": -42.8827,
+   "lon": 147.33425,
+   "rotta": 295.0,
+   "vel": 0.6,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Smuggler",
+   "classi": {
+    "ALL BOATS": "94"
+   },
+   "t": 1798516890,
+   "lat": -42.88273,
+   "lon": 147.33422,
+   "rotta": 242.0,
+   "vel": 0.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Smuggler No. 2",
+   "classi": {
+    "ALL BOATS": "95"
+   },
+   "t": 1798516814,
+   "lat": -42.8827,
+   "lon": 147.3342,
+   "rotta": 337.0,
+   "vel": 3.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Sticky",
+   "classi": {
+    "ALL BOATS": "96"
+   },
+   "t": 1798570800,
+   "lat": -42.8828,
+   "lon": 147.3342,
+   "rotta": 269.0,
+   "vel": 0.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Back 2 Black",
+   "classi": {
+    "ALL BOATS": "97"
+   },
+   "t": 1798531130,
+   "lat": -42.88277,
+   "lon": 147.33418,
+   "rotta": 343.0,
+   "vel": 0.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Back 2 Black No. 2",
+   "classi": {
+    "ALL BOATS": "98"
+   },
+   "t": 1798531100,
+   "lat": -42.88267,
+   "lon": 147.3342,
+   "rotta": 286.0,
+   "vel": 0.6,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Gusto",
+   "classi": {
+    "ALL BOATS": "99"
+   },
+   "t": 1798532149,
+   "lat": -42.88272,
+   "lon": 147.33422,
+   "rotta": 311.0,
+   "vel": 0.6,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Antipodes",
+   "classi": {
+    "ALL BOATS": "100"
+   },
+   "t": 1798534577,
+   "lat": -42.88275,
+   "lon": 147.33422,
+   "rotta": 304.0,
+   "vel": 0.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Yendys",
+   "classi": {
+    "ALL BOATS": "101"
+   },
+   "t": 1798549645,
+   "lat": -42.88278,
+   "lon": 147.33417,
+   "rotta": 312.0,
+   "vel": 0.4,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Yendys No. 2",
+   "classi": {
+    "ALL BOATS": "102"
+   },
+   "t": 1798549652,
+   "lat": -42.88277,
+   "lon": 147.33417,
+   "rotta": 300.0,
+   "vel": 0.4,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Ichi Ban",
+   "classi": {
+    "ALL BOATS": "103"
+   },
+   "t": 1798513200,
+   "lat": -42.8828,
+   "lon": 147.3342,
+   "rotta": 0.0,
+   "vel": 0.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Cockatoo",
+   "classi": {
+    "ALL BOATS": "104"
+   },
+   "t": 1798557051,
+   "lat": -42.88282,
+   "lon": 147.33417,
+   "rotta": 325.0,
+   "vel": 0.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Caol Ila",
+   "classi": {
+    "ALL BOATS": "105"
+   },
+   "t": 1798554092,
+   "lat": -42.88277,
+   "lon": 147.33418,
+   "rotta": 341.0,
+   "vel": 0.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "V5",
+   "classi": {
+    "ALL BOATS": "106"
+   },
+   "t": 1798554764,
+   "lat": -42.8828,
+   "lon": 147.33422,
+   "rotta": 289.0,
+   "vel": 0.6,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Ambition",
+   "classi": {
+    "ALL BOATS": "107"
+   },
+   "t": 1798563436,
+   "lat": -42.88277,
+   "lon": 147.33422,
+   "rotta": 330.0,
+   "vel": 0.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Burning Palms",
+   "classi": {
+    "ALL BOATS": "108"
+   },
+   "t": 1798568637,
+   "lat": -42.88277,
+   "lon": 147.33418,
+   "rotta": 338.0,
+   "vel": 0.2,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Tempo",
+   "classi": {
+    "ALL BOATS": "109"
+   },
+   "t": 1798566880,
+   "lat": -42.88277,
+   "lon": 147.33418,
+   "rotta": 301.0,
+   "vel": 0.4,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Tempo No. 2",
+   "classi": {
+    "ALL BOATS": "110"
+   },
+   "t": 1798566979,
+   "lat": -42.88278,
+   "lon": 147.33417,
+   "rotta": 325.0,
+   "vel": 1.7,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "MRV",
+   "classi": {
+    "ALL BOATS": "111"
+   },
+   "t": 1798571056,
+   "lat": -42.88278,
+   "lon": 147.33422,
+   "rotta": 298.0,
+   "vel": 1.1,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Chutzpah",
+   "classi": {
+    "ALL BOATS": "112"
+   },
+   "t": 1798570993,
+   "lat": -42.88275,
+   "lon": 147.33417,
+   "rotta": 215.0,
+   "vel": 0.3,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RACING"
+  },
+  {
+   "nome": "Veloce",
+   "classi": {
+    "ALL BOATS": "RTD"
+   },
+   "t": 1798495211,
+   "lat": -34.7419,
+   "lon": 149.9061,
+   "rotta": 47.0,
+   "vel": 47.7,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RETIRED"
+  },
+  {
+   "nome": "Pacman (DH)",
+   "classi": {
+    "ALL BOATS": "RTD"
+   },
+   "t": 1798570800,
+   "lat": -37.0437,
+   "lon": 149.9992,
+   "rotta": 69.0,
+   "vel": 4.8,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RETIRED"
+  },
+  {
+   "nome": "Mignight Rambler (DH)",
+   "classi": {
+    "ALL BOATS": "RTD"
+   },
+   "t": 1798570800,
+   "lat": -41.25937,
+   "lon": 149.7567,
+   "rotta": 184.0,
+   "vel": 6.5,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RETIRED"
+  },
+  {
+   "nome": "Mako",
+   "classi": {
+    "ALL BOATS": "RTD"
+   },
+   "t": 1798516814,
+   "lat": -32.8027,
+   "lon": 151.8403,
+   "rotta": 48.0,
+   "vel": 0.1,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RETIRED"
+  },
+  {
+   "nome": "Foggy Dew (DH)",
+   "classi": {
+    "ALL BOATS": "RTD"
+   },
+   "t": 1798545600,
+   "lat": -37.8694,
+   "lon": 144.8323,
+   "rotta": 200.0,
+   "vel": 1.0,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RETIRED"
+  },
+  {
+   "nome": "Brittany Double (DH)",
+   "classi": {
+    "ALL BOATS": "RTD"
+   },
+   "t": 1798570800,
+   "lat": -37.0589,
+   "lon": 149.9843,
+   "rotta": 78.0,
+   "vel": 3.9,
+   "dtf": 0.0,
+   "vela": "",
+   "tipo": "MONO_S",
+   "gruppi": [
+    "ALL BOATS"
+   ],
+   "stato": "RETIRED"
+  }
+ ]
+}

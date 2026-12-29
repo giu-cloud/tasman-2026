@@ -1,0 +1,28 @@
+{
+ "giro": 1798571433,
+ "codice": "rolexs2h2026",
+ "letto": 1798571433,
+ "barche": 118,
+ "iscritte_yb": 125,
+ "ultima_posizione": 1798571100,
+ "posizioni_in_tutto": 54218,
+ "riuscito": true,
+ "note": [],
+ "prove": [
+  {
+   "url": "https://yb.tl/l/rolexs2h2026",
+   "esito": 200,
+   "byte": 10727
+  },
+  {
+   "url": "https://yb.tl/JSON/rolexs2h2026/RaceSetup",
+   "esito": 200,
+   "byte": 40772
+  },
+  {
+   "url": "https://yb.tl/BIN/rolexs2h2026/AllPositions3",
+   "esito": 200,
+   "byte": 323523
+  }
+ ]
+}
