@@ -1,0 +1,1999 @@
+calcolo 202612252222, dopo 3 ore, 4 barche; vere: 4 mn guadagnate
+  gem     previste     6  in più   +2.3  lontane   3.8 mn
+  ecmwf   previste     5  in più   +1.0  lontane   5.3 mn
+  ukmo    previste     5  in più   +0.6  lontane   6.1 mn
+  aifs    previste     3  in più   -0.7  lontane   7.0 mn
+  ideale  previste     9  in più   +4.8  lontane   7.4 mn
+  icon    previste    17  in più  +12.5  lontane  12.9 mn
+  gfs     previste    19  in più  +14.4  lontane  15.9 mn
+calcolo 202612252222, dopo 6 ore, 4 barche; vere: 14 mn guadagnate
+  ecmwf   previste    14  in più   +0.5  lontane   3.3 mn
+  aifs    previste    20  in più   +5.8  lontane   6.6 mn
+  ukmo    previste    21  in più   +7.1  lontane   7.9 mn
+  gem     previste    25  in più  +11.4  lontane  14.9 mn
+  ideale  previste    29  in più  +15.0  lontane  21.2 mn
+  gfs     previste    41  in più  +27.2  lontane  27.7 mn
+  icon    previste    43  in più  +29.2  lontane  30.6 mn
+calcolo 202612252222, dopo 12 ore, 4 barche; vere: 46 mn guadagnate
+  ecmwf   previste    56  in più  +10.8  lontane  15.1 mn
+  aifs    previste    59  in più  +13.9  lontane  16.7 mn
+  ukmo    previste    72  in più  +26.4  lontane  29.5 mn
+  gem     previste    74  in più  +28.3  lontane  32.8 mn
+  ideale  previste    78  in più  +32.5  lontane  38.4 mn
+  gfs     previste    85  in più  +40.0  lontane  44.0 mn
+  icon    previste    94  in più  +48.6  lontane  49.6 mn
+calcolo 202612252222, dopo 24 ore, 4 barche; vere: 123 mn guadagnate
+  aifs    previste   133  in più  +10.2  lontane  40.7 mn
+  ecmwf   previste   143  in più  +20.6  lontane  58.9 mn
+  ideale  previste   165  in più  +42.4  lontane  67.9 mn
+  gem     previste   172  in più  +49.3  lontane  73.5 mn
+  ukmo    previste   166  in più  +42.7  lontane  78.4 mn
+  icon    previste   190  in più  +67.3  lontane  92.6 mn
+  gfs     previste   182  in più  +58.7  lontane  93.1 mn
+calcolo 202612252222, dopo 48 ore, 4 barche; vere: 254 mn guadagnate
+  aifs    previste   304  in più  +49.9  lontane  80.0 mn
+  ecmwf   previste   314  in più  +59.3  lontane  85.4 mn
+  ideale  previste   341  in più  +86.7  lontane 100.3 mn
+  ukmo    previste   338  in più  +83.8  lontane 104.3 mn
+  gfs     previste   346  in più  +92.0  lontane 105.1 mn
+  icon    previste   360  in più +105.5  lontane 125.0 mn
+  gem     previste   361  in più +106.1  lontane 126.5 mn
+calcolo 202612260515, dopo 3 ore, 4 barche; vere: 10 mn guadagnate
+  ecmwf   previste    11  in più   +0.8  lontane   7.8 mn
+  ideale  previste    15  in più   +5.2  lontane   9.2 mn
+  gfs     previste    15  in più   +5.0  lontane   9.8 mn
+  ukmo    previste    17  in più   +7.8  lontane  10.3 mn
+  aifs    previste    17  in più   +7.7  lontane  10.5 mn
+  gem     previste    19  in più   +9.2  lontane  13.6 mn
+  icon    previste    28  in più  +17.9  lontane  19.3 mn
+calcolo 202612260515, dopo 6 ore, 4 barche; vere: 27 mn guadagnate
+  ecmwf   previste    30  in più   +2.8  lontane   7.6 mn
+  ideale  previste    34  in più   +6.6  lontane  10.1 mn
+  aifs    previste    37  in più  +10.3  lontane  12.3 mn
+  gfs     previste    34  in più   +7.0  lontane  13.8 mn
+  ukmo    previste    42  in più  +14.6  lontane  15.9 mn
+  gem     previste    43  in più  +15.6  lontane  19.4 mn
+  icon    previste    54  in più  +27.2  lontane  28.0 mn
+calcolo 202612260515, dopo 12 ore, 4 barche; vere: 65 mn guadagnate
+  ecmwf   previste    82  in più  +17.8  lontane  22.6 mn
+  ideale  previste    80  in più  +15.2  lontane  25.6 mn
+  aifs    previste    82  in più  +17.5  lontane  28.2 mn
+  gfs     previste    82  in più  +17.0  lontane  32.6 mn
+  gem     previste    93  in più  +28.2  lontane  37.4 mn
+  ukmo    previste    95  in più  +30.7  lontane  40.3 mn
+  icon    previste   104  in più  +39.7  lontane  45.0 mn
+calcolo 202612260515, dopo 24 ore, 4 barche; vere: 136 mn guadagnate
+  aifs    previste   157  in più  +21.6  lontane  50.7 mn
+  ideale  previste   165  in più  +29.7  lontane  56.6 mn
+  gfs     previste   165  in più  +29.1  lontane  58.0 mn
+  ecmwf   previste   163  in più  +27.4  lontane  74.3 mn
+  icon    previste   195  in più  +59.9  lontane  77.5 mn
+  gem     previste   192  in più  +56.4  lontane  83.3 mn
+  ukmo    previste   185  in più  +49.6  lontane  84.7 mn
+calcolo 202612260515, dopo 48 ore, 4 barche; vere: 263 mn guadagnate
+  aifs    previste   323  in più  +59.8  lontane  73.9 mn
+  ideale  previste   333  in più  +70.5  lontane  85.9 mn
+  ecmwf   previste   334  in più  +71.6  lontane  91.2 mn
+  gfs     previste   343  in più  +79.8  lontane  93.7 mn
+  icon    previste   367  in più +104.1  lontane 117.3 mn
+  ukmo    previste   357  in più  +94.3  lontane 117.7 mn
+  gem     previste   373  in più +110.4  lontane 134.4 mn
+calcolo 202612260616, dopo 3 ore, 4 barche; vere: 15 mn guadagnate
+  ideale  previste    16  in più   +1.3  lontane   5.0 mn
+  ecmwf   previste    12  in più   -2.3  lontane   5.4 mn
+  aifs    previste    10  in più   -4.7  lontane   5.4 mn
+  gfs     previste    16  in più   +1.1  lontane   5.5 mn
+  ukmo    previste    19  in più   +4.1  lontane   6.9 mn
+  gem     previste    21  in più   +6.0  lontane   9.4 mn
+  icon    previste    27  in più  +12.8  lontane  13.7 mn
+calcolo 202612260616, dopo 6 ore, 4 barche; vere: 31 mn guadagnate
+  aifs    previste    27  in più   -3.2  lontane   6.6 mn
+  ecmwf   previste    33  in più   +2.2  lontane   6.7 mn
+  ideale  previste    35  in più   +4.9  lontane   9.3 mn
+  gfs     previste    36  in più   +5.6  lontane  11.4 mn
+  ukmo    previste    45  in più  +14.2  lontane  15.8 mn
+  gem     previste    44  in più  +13.7  lontane  17.0 mn
+  icon    previste    54  in più  +23.2  lontane  24.0 mn
+calcolo 202612260616, dopo 12 ore, 4 barche; vere: 71 mn guadagnate
+  aifs    previste    69  in più   -1.4  lontane  13.1 mn
+  ecmwf   previste    85  in più  +14.2  lontane  21.3 mn
+  gfs     previste    84  in più  +13.8  lontane  24.0 mn
+  ideale  previste    83  in più  +12.3  lontane  24.6 mn
+  gem     previste    92  in più  +21.9  lontane  31.1 mn
+  ukmo    previste    97  in più  +26.3  lontane  38.5 mn
+  icon    previste   103  in più  +32.8  lontane  41.8 mn
+calcolo 202612260616, dopo 24 ore, 4 barche; vere: 141 mn guadagnate
+  aifs    previste   141  in più   +0.4  lontane  43.3 mn
+  ideale  previste   166  in più  +25.5  lontane  54.1 mn
+  gfs     previste   167  in più  +26.1  lontane  56.1 mn
+  ukmo    previste   182  in più  +41.4  lontane  62.6 mn
+  gem     previste   191  in più  +50.0  lontane  64.4 mn
+  ecmwf   previste   164  in più  +22.7  lontane  75.9 mn
+  icon    previste   192  in più  +50.6  lontane  83.0 mn
+calcolo 202612260616, dopo 48 ore, 4 barche; vere: 266 mn guadagnate
+  aifs    previste   293  in più  +27.5  lontane  64.7 mn
+  ideale  previste   337  in più  +70.6  lontane  85.1 mn
+  ecmwf   previste   336  in più  +70.0  lontane  89.7 mn
+  gfs     previste   344  in più  +78.3  lontane  92.4 mn
+  ukmo    previste   358  in più  +92.3  lontane 114.6 mn
+  icon    previste   364  in più  +97.6  lontane 116.8 mn
+  gem     previste   374  in più +108.1  lontane 130.2 mn
+calcolo 202612260648, dopo 3 ore, 4 barche; vere: 16 mn guadagnate
+  ideale  previste    17  in più   +0.8  lontane   4.2 mn
+  ecmwf   previste    14  in più   -2.4  lontane   4.7 mn
+  gfs     previste    16  in più   +0.1  lontane   4.8 mn
+  aifs    previste    10  in più   -5.7  lontane   6.4 mn
+  ukmo    previste    20  in più   +3.8  lontane   6.5 mn
+  gem     previste    21  in più   +5.5  lontane   8.1 mn
+  icon    previste    27  in più  +11.5  lontane  12.3 mn
+calcolo 202612260648, dopo 6 ore, 4 barche; vere: 32 mn guadagnate
+  aifs    previste    29  in più   -2.7  lontane   6.3 mn
+  ecmwf   previste    35  in più   +3.1  lontane   6.9 mn
+  ideale  previste    37  in più   +5.1  lontane   9.5 mn
+  gfs     previste    37  in più   +5.7  lontane  13.2 mn
+  ukmo    previste    46  in più  +14.8  lontane  16.2 mn
+  gem     previste    46  in più  +14.3  lontane  16.2 mn
+  icon    previste    54  in più  +22.2  lontane  23.2 mn
+calcolo 202612260648, dopo 12 ore, 4 barche; vere: 72 mn guadagnate
+  aifs    previste    72  in più   -0.1  lontane  13.1 mn
+  ecmwf   previste    86  in più  +13.5  lontane  20.5 mn
+  ideale  previste    85  in più  +12.2  lontane  24.3 mn
+  gfs     previste    85  in più  +12.8  lontane  25.8 mn
+  gem     previste    93  in più  +20.6  lontane  29.0 mn
+  ukmo    previste    98  in più  +25.2  lontane  39.3 mn
+  icon    previste   103  in più  +30.6  lontane  41.7 mn
+calcolo 202612260648, dopo 24 ore, 4 barche; vere: 143 mn guadagnate
+  ideale  previste   167  in più  +24.3  lontane  52.6 mn
+  gfs     previste   168  in più  +25.2  lontane  54.9 mn
+  ukmo    previste   184  in più  +40.8  lontane  61.5 mn
+  gem     previste   192  in più  +49.0  lontane  64.1 mn
+  aifs    previste   144  in più   +1.7  lontane  69.0 mn
+  ecmwf   previste   165  in più  +22.0  lontane  76.3 mn
+  icon    previste   191  in più  +48.4  lontane  82.4 mn
+calcolo 202612260648, dopo 48 ore, 4 barche; vere: 267 mn guadagnate
+  aifs    previste   291  in più  +24.5  lontane  73.2 mn
+  ideale  previste   335  in più  +67.9  lontane  83.7 mn
+  ecmwf   previste   337  in più  +70.1  lontane  90.2 mn
+  gfs     previste   346  in più  +78.7  lontane  93.1 mn
+  icon    previste   364  in più  +97.5  lontane 113.8 mn
+  ukmo    previste   359  in più  +92.0  lontane 114.1 mn
+  gem     previste   375  in più +107.7  lontane 129.3 mn
+calcolo 202612260847, dopo 3 ore, 4 barche; vere: 17 mn guadagnate
+  aifs    previste    15  in più   -2.0  lontane   4.7 mn
+  ideale  previste    18  in più   +1.7  lontane   5.2 mn
+  ecmwf   previste    19  in più   +1.9  lontane   6.5 mn
+  gem     previste    23  in più   +5.9  lontane   7.0 mn
+  gfs     previste    18  in più   +1.5  lontane   7.3 mn
+  ukmo    previste    24  in più   +7.4  lontane   8.4 mn
+  icon    previste    27  in più  +10.2  lontane  11.3 mn
+calcolo 202612260847, dopo 6 ore, 4 barche; vere: 31 mn guadagnate
+  aifs    previste    36  in più   +4.4  lontane   8.6 mn
+  ideale  previste    40  in più   +8.6  lontane  12.4 mn
+  gfs     previste    40  in più   +8.7  lontane  15.1 mn
+  gem     previste    46  in più  +14.6  lontane  17.8 mn
+  icon    previste    53  in più  +21.9  lontane  23.4 mn
+  ukmo    previste    52  in più  +21.1  lontane  23.8 mn
+  ecmwf   previste    45  in più  +14.3  lontane  24.3 mn
+calcolo 202612260847, dopo 12 ore, 4 barche; vere: 75 mn guadagnate
+  aifs    previste    76  in più   +0.3  lontane  13.3 mn
+  ideale  previste    88  in più  +12.9  lontane  28.6 mn
+  gem     previste    92  in più  +16.9  lontane  28.6 mn
+  gfs     previste    89  in più  +13.5  lontane  29.8 mn
+  icon    previste    99  in più  +24.0  lontane  37.6 mn
+  ukmo    previste   100  in più  +24.6  lontane  42.5 mn
+  ecmwf   previste    91  in più  +15.6  lontane  48.3 mn
+calcolo 202612260847, dopo 24 ore, 4 barche; vere: 146 mn guadagnate
+  aifs    previste   148  in più   +2.1  lontane  46.2 mn
+  ideale  previste   169  in più  +22.5  lontane  50.7 mn
+  gfs     previste   170  in più  +23.5  lontane  53.9 mn
+  icon    previste   184  in più  +37.5  lontane  58.2 mn
+  ukmo    previste   184  in più  +38.3  lontane  58.5 mn
+  gem     previste   195  in più  +48.7  lontane  64.7 mn
+  ecmwf   previste   172  in più  +25.7  lontane  84.2 mn
+calcolo 202612260847, dopo 48 ore, 4 barche; vere: 266 mn guadagnate
+  aifs    previste   294  in più  +28.6  lontane  66.3 mn
+  ecmwf   previste   322  in più  +56.1  lontane  82.3 mn
+  ideale  previste   340  in più  +73.7  lontane  88.1 mn
+  gfs     previste   348  in più  +81.9  lontane  92.6 mn
+  icon    previste   358  in più  +92.6  lontane 109.7 mn
+  ukmo    previste   360  in più  +94.2  lontane 115.5 mn
+  gem     previste   374  in più +107.8  lontane 125.5 mn
+calcolo 202612260855, dopo 3 ore, 4 barche; vere: 16 mn guadagnate
+  gem     previste    18  in più   +2.1  lontane   4.6 mn
+  aifs    previste    16  in più   -0.4  lontane   4.8 mn
+  icon    previste    17  in più   +1.0  lontane   5.2 mn
+  ukmo    previste    20  in più   +3.8  lontane   5.3 mn
+  ideale  previste    18  in più   +1.2  lontane   5.5 mn
+  gfs     previste    18  in più   +2.0  lontane   7.5 mn
+  ecmwf   previste    20  in più   +3.6  lontane   8.3 mn
+calcolo 202612260855, dopo 6 ore, 4 barche; vere: 31 mn guadagnate
+  aifs    previste    37  in più   +5.6  lontane   8.6 mn
+  icon    previste    38  in più   +6.7  lontane  10.0 mn
+  gem     previste    38  in più   +6.9  lontane  11.0 mn
+  ideale  previste    39  in più   +7.7  lontane  11.2 mn
+  gfs     previste    40  in più   +8.7  lontane  15.4 mn
+  ukmo    previste    44  in più  +13.0  lontane  15.7 mn
+  ecmwf   previste    46  in più  +15.0  lontane  25.4 mn
+calcolo 202612260855, dopo 12 ore, 4 barche; vere: 75 mn guadagnate
+  aifs    previste    76  in più   +1.0  lontane  14.4 mn
+  icon    previste    77  in più   +1.9  lontane  18.5 mn
+  gem     previste    79  in più   +3.9  lontane  21.3 mn
+  ideale  previste    84  in più   +9.5  lontane  23.8 mn
+  ukmo    previste    88  in più  +12.8  lontane  26.7 mn
+  gfs     previste    89  in più  +13.8  lontane  30.5 mn
+  ecmwf   previste    91  in più  +16.3  lontane  50.7 mn
+calcolo 202612260855, dopo 24 ore, 4 barche; vere: 146 mn guadagnate
+  icon    previste   157  in più  +11.6  lontane  34.7 mn
+  ukmo    previste   170  in più  +23.8  lontane  47.9 mn
+  aifs    previste   148  in più   +2.5  lontane  48.0 mn
+  ideale  previste   170  in più  +23.8  lontane  48.5 mn
+  gem     previste   175  in più  +29.4  lontane  49.4 mn
+  gfs     previste   170  in più  +24.2  lontane  53.5 mn
+  ecmwf   previste   172  in più  +25.9  lontane  84.3 mn
+calcolo 202612260855, dopo 48 ore, 4 barche; vere: 265 mn guadagnate
+  aifs    previste   296  in più  +30.6  lontane  64.9 mn
+  icon    previste   327  in più  +61.6  lontane  75.9 mn
+  ecmwf   previste   322  in più  +57.3  lontane  84.2 mn
+  gfs     previste   348  in più  +82.8  lontane  93.8 mn
+  ideale  previste   345  in più  +80.3  lontane 105.1 mn
+  gem     previste   351  in più  +86.2  lontane 108.7 mn
+  ukmo    previste   356  in più  +90.8  lontane 115.0 mn
+calcolo 202612261032, dopo 3 ore, 4 barche; vere: 15 mn guadagnate
+  gem     previste    18  in più   +3.0  lontane   5.8 mn
+  aifs    previste    20  in più   +4.4  lontane   6.4 mn
+  ideale  previste    21  in più   +6.0  lontane   8.3 mn
+  icon    previste    21  in più   +5.1  lontane   9.8 mn
+  ukmo    previste    23  in più   +7.6  lontane  10.7 mn
+  gfs     previste    21  in più   +5.8  lontane  11.7 mn
+  ecmwf   previste    26  in più  +10.1  lontane  18.3 mn
+calcolo 202612261032, dopo 6 ore, 4 barche; vere: 36 mn guadagnate
+  aifs    previste    41  in più   +4.7  lontane  10.5 mn
+  gem     previste    42  in più   +6.4  lontane  11.3 mn
+  ideale  previste    45  in più   +8.8  lontane  12.7 mn
+  gfs     previste    45  in più   +9.4  lontane  14.3 mn
+  ukmo    previste    46  in più   +9.8  lontane  14.4 mn
+  icon    previste    44  in più   +7.9  lontane  17.4 mn
+  ecmwf   previste    50  in più  +14.5  lontane  25.4 mn
+calcolo 202612261032, dopo 12 ore, 4 barche; vere: 74 mn guadagnate
+  aifs    previste    77  in più   +3.4  lontane  22.7 mn
+  gem     previste    79  in più   +5.0  lontane  24.5 mn
+  ideale  previste    86  in più  +12.3  lontane  27.5 mn
+  ukmo    previste    89  in più  +15.5  lontane  31.5 mn
+  gfs     previste    91  in più  +17.9  lontane  37.1 mn
+  icon    previste    82  in più   +8.2  lontane  37.4 mn
+  ecmwf   previste    94  in più  +20.2  lontane  59.0 mn
+calcolo 202612261032, dopo 24 ore, 4 barche; vere: 145 mn guadagnate
+  icon    previste   158  in più  +13.4  lontane  43.6 mn
+  aifs    previste   152  in più   +7.6  lontane  48.1 mn
+  ideale  previste   170  in più  +25.0  lontane  49.0 mn
+  ukmo    previste   171  in più  +26.1  lontane  49.9 mn
+  gem     previste   176  in più  +31.8  lontane  52.6 mn
+  gfs     previste   174  in più  +29.2  lontane  56.0 mn
+  ecmwf   previste   172  in più  +27.6  lontane  83.2 mn
+calcolo 202612261032, dopo 48 ore, 4 barche; vere: 264 mn guadagnate
+  aifs    previste   299  in più  +34.7  lontane  71.5 mn
+  icon    previste   330  in più  +66.0  lontane  80.2 mn
+  ecmwf   previste   325  in più  +60.6  lontane  83.6 mn
+  gfs     previste   350  in più  +85.9  lontane  96.5 mn
+  ideale  previste   342  in più  +77.5  lontane 102.1 mn
+  gem     previste   350  in più  +85.7  lontane 109.1 mn
+  ukmo    previste   357  in più  +92.6  lontane 116.2 mn
+calcolo 202612261038, dopo 3 ore, 4 barche; vere: 15 mn guadagnate
+  gem     previste    18  in più   +3.0  lontane   5.8 mn
+  aifs    previste    20  in più   +4.4  lontane   6.4 mn
+  icon    previste    21  in più   +5.1  lontane   9.8 mn
+  ukmo    previste    23  in più   +7.6  lontane  10.7 mn
+  ideale  previste    22  in più   +7.0  lontane  11.7 mn
+  ecmwf   previste    26  in più  +10.1  lontane  18.3 mn
+  gfs     previste    24  in più   +8.7  lontane  20.1 mn
+calcolo 202612261038, dopo 6 ore, 4 barche; vere: 36 mn guadagnate
+  aifs    previste    41  in più   +4.7  lontane  10.5 mn
+  gem     previste    42  in più   +6.4  lontane  11.3 mn
+  ukmo    previste    46  in più   +9.8  lontane  14.4 mn
+  icon    previste    44  in più   +7.9  lontane  17.4 mn
+  ideale  previste    46  in più   +9.7  lontane  18.3 mn
+  ecmwf   previste    50  in più  +14.5  lontane  25.4 mn
+  gfs     previste    43  in più   +7.3  lontane  26.3 mn
+calcolo 202612261038, dopo 12 ore, 4 barche; vere: 74 mn guadagnate
+  aifs    previste    77  in più   +3.4  lontane  22.7 mn
+  gem     previste    79  in più   +5.0  lontane  24.5 mn
+  ukmo    previste    89  in più  +15.5  lontane  31.5 mn
+  ideale  previste    87  in più  +13.5  lontane  37.4 mn
+  icon    previste    82  in più   +8.2  lontane  37.4 mn
+  gfs     previste    83  in più   +9.3  lontane  57.3 mn
+  ecmwf   previste    94  in più  +20.2  lontane  59.0 mn
+calcolo 202612261038, dopo 24 ore, 4 barche; vere: 145 mn guadagnate
+  icon    previste   158  in più  +13.4  lontane  43.6 mn
+  aifs    previste   152  in più   +7.6  lontane  48.1 mn
+  ideale  previste   166  in più  +21.8  lontane  48.9 mn
+  ukmo    previste   171  in più  +26.1  lontane  49.9 mn
+  gem     previste   176  in più  +31.8  lontane  52.6 mn
+  gfs     previste   167  in più  +22.0  lontane  77.7 mn
+  ecmwf   previste   172  in più  +27.6  lontane  83.2 mn
+calcolo 202612261038, dopo 48 ore, 4 barche; vere: 264 mn guadagnate
+  aifs    previste   299  in più  +34.7  lontane  71.5 mn
+  icon    previste   330  in più  +66.0  lontane  80.2 mn
+  ecmwf   previste   325  in più  +60.6  lontane  83.6 mn
+  ideale  previste   337  in più  +72.3  lontane  88.0 mn
+  gfs     previste   341  in più  +76.6  lontane  89.4 mn
+  gem     previste   350  in più  +85.7  lontane 109.1 mn
+  ukmo    previste   357  in più  +92.6  lontane 116.2 mn
+calcolo 202612261241, dopo 3 ore, 4 barche; vere: 18 mn guadagnate
+  gem     previste    22  in più   +4.7  lontane   6.6 mn
+  aifs    previste    22  in più   +3.8  lontane   7.0 mn
+  ideale  previste    23  in più   +5.7  lontane   7.3 mn
+  icon    previste    21  in più   +2.9  lontane   9.6 mn
+  ukmo    previste    25  in più   +7.3  lontane   9.7 mn
+  gfs     previste    23  in più   +5.0  lontane  10.5 mn
+  ecmwf   previste    28  in più  +10.2  lontane  17.5 mn
+calcolo 202612261241, dopo 6 ore, 4 barche; vere: 41 mn guadagnate
+  gem     previste    42  in più   +1.5  lontane  12.4 mn
+  ideale  previste    45  in più   +3.9  lontane  14.0 mn
+  aifs    previste    43  in più   +2.3  lontane  14.9 mn
+  icon    previste    42  in più   +0.9  lontane  16.3 mn
+  ukmo    previste    47  in più   +6.0  lontane  17.4 mn
+  gfs     previste    43  in più   +2.5  lontane  21.8 mn
+  ecmwf   previste    53  in più  +11.6  lontane  30.7 mn
+calcolo 202612261241, dopo 12 ore, 4 barche; vere: 74 mn guadagnate
+  icon    previste    82  in più   +7.3  lontane  21.9 mn
+  gem     previste    83  in più   +8.4  lontane  23.6 mn
+  ideale  previste    84  in più   +9.4  lontane  29.9 mn
+  ukmo    previste    87  in più  +12.4  lontane  41.2 mn
+  aifs    previste    79  in più   +4.6  lontane  42.5 mn
+  gfs     previste    83  in più   +8.4  lontane  59.4 mn
+  ecmwf   previste    95  in più  +20.4  lontane  68.8 mn
+calcolo 202612261241, dopo 24 ore, 4 barche; vere: 143 mn guadagnate
+  icon    previste   160  in più  +17.2  lontane  39.5 mn
+  ideale  previste   167  in più  +24.0  lontane  50.8 mn
+  gem     previste   178  in più  +35.2  lontane  56.1 mn
+  ukmo    previste   170  in più  +27.0  lontane  62.4 mn
+  aifs    previste   153  in più   +9.8  lontane  71.7 mn
+  gfs     previste   166  in più  +23.1  lontane  77.7 mn
+  ecmwf   previste   166  in più  +22.9  lontane  79.4 mn
+calcolo 202612261241, dopo 48 ore, 4 barche; vere: 266 mn guadagnate
+  aifs    previste   301  in più  +34.8  lontane  80.4 mn
+  icon    previste   331  in più  +64.8  lontane  81.4 mn
+  ecmwf   previste   324  in più  +58.3  lontane  81.7 mn
+  gfs     previste   344  in più  +77.9  lontane  89.1 mn
+  ideale  previste   335  in più  +69.6  lontane  97.9 mn
+  gem     previste   348  in più  +82.6  lontane 105.3 mn
+  ukmo    previste   357  in più  +90.9  lontane 111.7 mn
+calcolo 202612261350, dopo 3 ore, 4 barche; vere: 22 mn guadagnate
+  gem     previste    24  in più   +2.3  lontane   5.6 mn
+  gfs     previste    22  in più   +0.7  lontane   6.6 mn
+  ideale  previste    24  in più   +1.7  lontane   7.5 mn
+  ukmo    previste    25  in più   +2.8  lontane   7.8 mn
+  aifs    previste    21  in più   -1.0  lontane  11.2 mn
+  ecmwf   previste    25  in più   +2.7  lontane  12.0 mn
+  icon    previste    21  in più   -0.8  lontane  12.9 mn
+calcolo 202612261350, dopo 6 ore, 4 barche; vere: 43 mn guadagnate
+  ideale  previste    45  in più   +1.6  lontane  15.2 mn
+  aifs    previste    43  in più   +0.4  lontane  16.1 mn
+  gem     previste    40  in più   -2.6  lontane  16.2 mn
+  icon    previste    42  in più   -0.8  lontane  17.0 mn
+  ukmo    previste    46  in più   +3.5  lontane  18.9 mn
+  ecmwf   previste    47  in più   +4.0  lontane  23.0 mn
+  gfs     previste    43  in più   +0.2  lontane  24.6 mn
+calcolo 202612261350, dopo 12 ore, 4 barche; vere: 76 mn guadagnate
+  icon    previste    84  in più   +7.3  lontane  22.8 mn
+  gem     previste    85  in più   +8.5  lontane  24.2 mn
+  ideale  previste    84  in più   +7.3  lontane  31.8 mn
+  ecmwf   previste    84  in più   +7.6  lontane  44.2 mn
+  aifs    previste    78  in più   +2.0  lontane  45.5 mn
+  ukmo    previste    85  in più   +8.8  lontane  45.7 mn
+  gfs     previste    82  in più   +6.1  lontane  61.3 mn
+calcolo 202612261350, dopo 24 ore, 4 barche; vere: 143 mn guadagnate
+  icon    previste   161  in più  +17.6  lontane  38.5 mn
+  ecmwf   previste   155  in più  +12.2  lontane  49.8 mn
+  ideale  previste   167  in più  +24.0  lontane  51.8 mn
+  gem     previste   178  in più  +35.5  lontane  56.5 mn
+  ukmo    previste   171  in più  +27.7  lontane  62.0 mn
+  aifs    previste   152  in più   +8.6  lontane  71.4 mn
+  gfs     previste   167  in più  +23.9  lontane  72.5 mn
+calcolo 202612261350, dopo 48 ore, 4 barche; vere: 267 mn guadagnate
+  ecmwf   previste   322  in più  +55.3  lontane  74.0 mn
+  aifs    previste   299  in più  +32.5  lontane  79.7 mn
+  icon    previste   329  in più  +62.8  lontane  80.6 mn
+  gfs     previste   346  in più  +79.6  lontane  89.6 mn
+  ideale  previste   334  in più  +66.9  lontane  95.8 mn
+  gem     previste   346  in più  +79.4  lontane 101.8 mn
+  ukmo    previste   356  in più  +88.9  lontane 109.9 mn
+calcolo 202612261530, dopo 3 ore, 4 barche; vere: 24 mn guadagnate
+  ideale  previste    22  in più   -1.4  lontane   8.6 mn
+  aifs    previste    22  in più   -2.1  lontane   8.7 mn
+  ecmwf   previste    24  in più   +0.1  lontane   9.5 mn
+  gem     previste    19  in più   -4.6  lontane  10.4 mn
+  gfs     previste    23  in più   -1.3  lontane  10.7 mn
+  ukmo    previste    23  in più   -0.7  lontane  10.9 mn
+  icon    previste    20  in più   -3.6  lontane  11.6 mn
+calcolo 202612261530, dopo 6 ore, 4 barche; vere: 42 mn guadagnate
+  icon    previste    40  in più   -1.9  lontane  13.9 mn
+  ideale  previste    42  in più   +0.4  lontane  15.0 mn
+  gem     previste    37  in più   -4.5  lontane  15.9 mn
+  aifs    previste    42  in più   +0.8  lontane  16.3 mn
+  ukmo    previste    44  in più   +2.2  lontane  20.0 mn
+  ecmwf   previste    44  in più   +2.3  lontane  22.3 mn
+  gfs     previste    42  in più   +0.8  lontane  29.7 mn
+calcolo 202612261530, dopo 12 ore, 4 barche; vere: 76 mn guadagnate
+  icon    previste    82  in più   +5.9  lontane  24.6 mn
+  gem     previste    84  in più   +8.2  lontane  28.5 mn
+  ideale  previste    81  in più   +5.3  lontane  35.5 mn
+  aifs    previste    77  in più   +1.1  lontane  37.3 mn
+  ecmwf   previste    83  in più   +7.0  lontane  37.8 mn
+  ukmo    previste    82  in più   +6.0  lontane  52.7 mn
+  gfs     previste    81  in più   +5.3  lontane  60.7 mn
+calcolo 202612261530, dopo 24 ore, 4 barche; vere: 141 mn guadagnate
+  icon    previste   159  in più  +17.9  lontane  41.7 mn
+  aifs    previste   147  in più   +6.2  lontane  41.9 mn
+  ecmwf   previste   153  in più  +12.0  lontane  44.6 mn
+  ideale  previste   167  in più  +25.8  lontane  55.6 mn
+  gem     previste   177  in più  +35.8  lontane  60.9 mn
+  ukmo    previste   171  in più  +29.7  lontane  64.8 mn
+  gfs     previste   170  in più  +29.1  lontane  71.9 mn
+calcolo 202612261530, dopo 48 ore, 4 barche; vere: 267 mn guadagnate
+  aifs    previste   300  in più  +32.6  lontane  56.0 mn
+  ecmwf   previste   321  in più  +54.2  lontane  66.8 mn
+  icon    previste   325  in più  +57.6  lontane  77.9 mn
+  gfs     previste   347  in più  +80.1  lontane  89.4 mn
+  ideale  previste   330  in più  +63.0  lontane  91.6 mn
+  gem     previste   342  in più  +74.5  lontane  99.8 mn
+  ukmo    previste   354  in più  +86.6  lontane 104.0 mn
+calcolo 202612261628, dopo 3 ore, 4 barche; vere: 22 mn guadagnate
+  aifs    previste    22  in più   -0.2  lontane   9.6 mn
+  ideale  previste    21  in più   -1.1  lontane  10.3 mn
+  icon    previste    19  in più   -2.9  lontane  11.1 mn
+  ukmo    previste    22  in più   +0.0  lontane  12.7 mn
+  ecmwf   previste    23  in più   +1.1  lontane  12.7 mn
+  gem     previste    16  in più   -5.8  lontane  13.2 mn
+  gfs     previste    23  in più   +1.5  lontane  17.4 mn
+calcolo 202612261628, dopo 6 ore, 4 barche; vere: 38 mn guadagnate
+  icon    previste    37  in più   -1.4  lontane  14.8 mn
+  ideale  previste    39  in più   +0.8  lontane  17.8 mn
+  gem     previste    34  in più   -4.6  lontane  18.9 mn
+  aifs    previste    39  in più   +0.9  lontane  22.9 mn
+  ukmo    previste    42  in più   +3.3  lontane  23.0 mn
+  ecmwf   previste    42  in più   +3.5  lontane  25.5 mn
+  gfs     previste    41  in più   +2.7  lontane  33.1 mn
+calcolo 202612261628, dopo 12 ore, 4 barche; vere: 73 mn guadagnate
+  icon    previste    79  in più   +6.4  lontane  28.2 mn
+  gem     previste    83  in più  +10.1  lontane  31.1 mn
+  ideale  previste    78  in più   +5.0  lontane  37.0 mn
+  ecmwf   previste    81  in più   +8.5  lontane  38.3 mn
+  aifs    previste    75  in più   +2.1  lontane  40.3 mn
+  ukmo    previste    79  in più   +6.5  lontane  54.2 mn
+  gfs     previste    79  in più   +6.2  lontane  69.6 mn
+calcolo 202612261628, dopo 24 ore, 4 barche; vere: 138 mn guadagnate
+  aifs    previste   145  in più   +6.9  lontane  41.3 mn
+  icon    previste   156  in più  +18.3  lontane  43.5 mn
+  ecmwf   previste   151  in più  +13.3  lontane  44.4 mn
+  ideale  previste   163  in più  +25.2  lontane  57.0 mn
+  gem     previste   174  in più  +36.3  lontane  63.5 mn
+  ukmo    previste   169  in più  +30.9  lontane  66.0 mn
+  gfs     previste   168  in più  +29.8  lontane  70.7 mn
+calcolo 202612261628, dopo 48 ore, 4 barche; vere: 266 mn guadagnate
+  aifs    previste   298  in più  +32.6  lontane  56.9 mn
+  ecmwf   previste   321  in più  +55.0  lontane  65.4 mn
+  icon    previste   321  in più  +55.3  lontane  78.5 mn
+  gfs     previste   344  in più  +77.9  lontane  84.5 mn
+  ideale  previste   327  in più  +60.8  lontane  89.1 mn
+  gem     previste   339  in più  +73.7  lontane  98.8 mn
+  ukmo    previste   352  in più  +86.3  lontane 103.2 mn
+calcolo 202612261859, dopo 3 ore, 4 barche; vere: 17 mn guadagnate
+  ukmo    previste    18  in più   +0.3  lontane  12.9 mn
+  gem     previste    19  in più   +1.3  lontane  14.5 mn
+  ideale  previste    18  in più   +1.0  lontane  16.0 mn
+  aifs    previste    19  in più   +2.1  lontane  16.9 mn
+  ecmwf   previste    19  in più   +1.4  lontane  16.9 mn
+  icon    previste    17  in più   -0.3  lontane  16.9 mn
+  gfs     previste    19  in più   +1.7  lontane  20.2 mn
+calcolo 202612261859, dopo 6 ore, 4 barche; vere: 33 mn guadagnate
+  ideale  previste    38  in più   +4.2  lontane  25.5 mn
+  icon    previste    36  in più   +3.0  lontane  26.3 mn
+  gem     previste    36  in più   +2.8  lontane  27.9 mn
+  ukmo    previste    36  in più   +2.5  lontane  28.7 mn
+  ecmwf   previste    36  in più   +2.6  lontane  30.0 mn
+  aifs    previste    37  in più   +3.4  lontane  31.6 mn
+  gfs     previste    36  in più   +3.1  lontane  37.3 mn
+calcolo 202612261859, dopo 12 ore, 4 barche; vere: 70 mn guadagnate
+  gem     previste    76  in più   +5.6  lontane  37.9 mn
+  ideale  previste    77  in più   +6.8  lontane  39.3 mn
+  ecmwf   previste    76  in più   +5.3  lontane  40.0 mn
+  icon    previste    79  in più   +8.2  lontane  43.9 mn
+  aifs    previste    73  in più   +2.1  lontane  49.0 mn
+  ukmo    previste    75  in più   +4.5  lontane  52.2 mn
+  gfs     previste    75  in più   +4.9  lontane  72.9 mn
+calcolo 202612261859, dopo 24 ore, 4 barche; vere: 135 mn guadagnate
+  icon    previste   151  in più  +15.8  lontane  37.7 mn
+  aifs    previste   141  in più   +5.4  lontane  38.2 mn
+  ideale  previste   153  in più  +17.7  lontane  38.9 mn
+  gem     previste   156  in più  +20.9  lontane  41.1 mn
+  ecmwf   previste   149  in più  +13.3  lontane  43.0 mn
+  gfs     previste   164  in più  +28.3  lontane  63.7 mn
+  ukmo    previste   165  in più  +29.3  lontane  66.3 mn
+calcolo 202612261859, dopo 48 ore, 4 barche; vere: 270 mn guadagnate
+  aifs    previste   302  in più  +32.4  lontane  52.5 mn
+  icon    previste   313  in più  +43.7  lontane  59.4 mn
+  ideale  previste   320  in più  +50.4  lontane  61.5 mn
+  ecmwf   previste   319  in più  +49.1  lontane  63.6 mn
+  gem     previste   319  in più  +49.4  lontane  64.1 mn
+  gfs     previste   342  in più  +72.9  lontane  80.7 mn
+  ukmo    previste   348  in più  +77.9  lontane 103.7 mn
+calcolo 202612262014, dopo 3 ore, 4 barche; vere: 15 mn guadagnate
+  gfs     previste    16  in più   +1.1  lontane  14.5 mn
+  ideale  previste    17  in più   +2.5  lontane  14.7 mn
+  ecmwf   previste    17  in più   +2.7  lontane  15.1 mn
+  aifs    previste    19  in più   +4.1  lontane  15.3 mn
+  icon    previste    15  in più   +0.5  lontane  16.6 mn
+  ukmo    previste    19  in più   +4.2  lontane  17.4 mn
+  gem     previste    18  in più   +3.1  lontane  17.8 mn
+calcolo 202612262014, dopo 6 ore, 4 barche; vere: 33 mn guadagnate
+  ideale  previste    36  in più   +2.6  lontane  23.4 mn
+  gem     previste    35  in più   +1.9  lontane  24.1 mn
+  icon    previste    36  in più   +2.1  lontane  24.1 mn
+  gfs     previste    32  in più   -1.3  lontane  27.5 mn
+  ecmwf   previste    34  in più   +0.2  lontane  28.5 mn
+  aifs    previste    35  in più   +1.8  lontane  29.7 mn
+  ukmo    previste    37  in più   +3.3  lontane  31.9 mn
+calcolo 202612262014, dopo 12 ore, 4 barche; vere: 70 mn guadagnate
+  gem     previste    75  in più   +5.0  lontane  37.7 mn
+  ideale  previste    73  in più   +3.0  lontane  38.9 mn
+  ecmwf   previste    71  in più   +1.1  lontane  40.2 mn
+  icon    previste    74  in più   +4.0  lontane  43.2 mn
+  gfs     previste    71  in più   +0.9  lontane  44.7 mn
+  ukmo    previste    75  in più   +4.4  lontane  45.1 mn
+  aifs    previste    69  in più   -1.7  lontane  48.9 mn
+calcolo 202612262014, dopo 24 ore, 4 barche; vere: 133 mn guadagnate
+  icon    previste   147  in più  +14.3  lontane  35.6 mn
+  aifs    previste   136  in più   +3.2  lontane  38.1 mn
+  ideale  previste   151  in più  +17.6  lontane  39.9 mn
+  gem     previste   154  in più  +21.0  lontane  41.7 mn
+  ecmwf   previste   146  in più  +12.4  lontane  43.4 mn
+  gfs     previste   160  in più  +27.1  lontane  45.9 mn
+  ukmo    previste   159  in più  +25.6  lontane  50.7 mn
+calcolo 202612262014, dopo 48 ore, 4 barche; vere: 273 mn guadagnate
+  aifs    previste   302  in più  +29.3  lontane  51.7 mn
+  icon    previste   313  in più  +40.4  lontane  60.2 mn
+  ideale  previste   316  in più  +43.1  lontane  61.8 mn
+  gem     previste   322  in più  +48.9  lontane  62.3 mn
+  ecmwf   previste   317  in più  +44.7  lontane  62.7 mn
+  ukmo    previste   328  in più  +55.1  lontane  67.3 mn
+  gfs     previste   341  in più  +68.2  lontane  76.6 mn
+calcolo 202612262054, dopo 3 ore, 4 barche; vere: 15 mn guadagnate
+  ecmwf   previste    15  in più   +0.7  lontane   9.8 mn
+  ideale  previste    17  in più   +2.7  lontane  14.3 mn
+  icon    previste    16  in più   +1.6  lontane  14.5 mn
+  gfs     previste    16  in più   +0.9  lontane  14.5 mn
+  aifs    previste    18  in più   +3.5  lontane  15.9 mn
+  ukmo    previste    19  in più   +3.8  lontane  17.4 mn
+  gem     previste    18  in più   +3.1  lontane  17.6 mn
+calcolo 202612262054, dopo 6 ore, 4 barche; vere: 34 mn guadagnate
+  gem     previste    35  in più   +1.6  lontane  21.7 mn
+  icon    previste    36  in più   +2.6  lontane  23.0 mn
+  ideale  previste    36  in più   +2.3  lontane  23.4 mn
+  ecmwf   previste    29  in più   -4.3  lontane  23.6 mn
+  gfs     previste    32  in più   -1.9  lontane  28.1 mn
+  aifs    previste    35  in più   +1.4  lontane  29.8 mn
+  ukmo    previste    37  in più   +2.9  lontane  31.7 mn
+calcolo 202612262054, dopo 12 ore, 4 barche; vere: 71 mn guadagnate
+  ecmwf   previste    67  in più   -3.5  lontane  26.7 mn
+  gem     previste    75  in più   +3.9  lontane  36.7 mn
+  ideale  previste    73  in più   +2.0  lontane  37.5 mn
+  icon    previste    73  in più   +1.9  lontane  39.8 mn
+  ukmo    previste    74  in più   +3.1  lontane  43.7 mn
+  gfs     previste    72  in più   +1.0  lontane  44.8 mn
+  aifs    previste    68  in più   -3.1  lontane  47.1 mn
+calcolo 202612262054, dopo 24 ore, 4 barche; vere: 133 mn guadagnate
+  ecmwf   previste   147  in più  +14.3  lontane  30.7 mn
+  icon    previste   147  in più  +14.4  lontane  37.3 mn
+  aifs    previste   135  in più   +2.5  lontane  39.2 mn
+  ideale  previste   150  in più  +17.0  lontane  40.2 mn
+  gem     previste   154  in più  +20.6  lontane  40.9 mn
+  gfs     previste   161  in più  +27.8  lontane  45.7 mn
+  ukmo    previste   158  in più  +25.3  lontane  50.9 mn
+calcolo 202612262054, dopo 48 ore, 4 barche; vere: 275 mn guadagnate
+  aifs    previste   303  in più  +28.0  lontane  51.6 mn
+  ecmwf   previste   316  in più  +40.6  lontane  58.6 mn
+  ideale  previste   317  in più  +41.3  lontane  60.5 mn
+  gem     previste   323  in più  +47.8  lontane  61.0 mn
+  icon    previste   314  in più  +38.2  lontane  62.3 mn
+  ukmo    previste   329  in più  +54.0  lontane  65.9 mn
+  gfs     previste   343  in più  +67.1  lontane  75.2 mn
+calcolo 202612262230, dopo 3 ore, 4 barche; vere: 17 mn guadagnate
+  icon    previste    14  in più   -2.5  lontane   6.9 mn
+  ecmwf   previste    15  in più   -2.0  lontane   7.8 mn
+  gem     previste    17  in più   +0.3  lontane  10.8 mn
+  ideale  previste    16  in più   -0.8  lontane  13.7 mn
+  gfs     previste    15  in più   -1.8  lontane  14.0 mn
+  aifs    previste    17  in più   +0.1  lontane  14.7 mn
+  ukmo    previste    17  in più   +0.3  lontane  15.6 mn
+calcolo 202612262230, dopo 6 ore, 4 barche; vere: 35 mn guadagnate
+  icon    previste    35  in più   +1.0  lontane  11.1 mn
+  gem     previste    35  in più   +0.1  lontane  17.4 mn
+  ecmwf   previste    28  in più   -6.1  lontane  18.6 mn
+  ideale  previste    34  in più   -1.0  lontane  25.1 mn
+  gfs     previste    30  in più   -4.2  lontane  27.0 mn
+  ukmo    previste    35  in più   +0.6  lontane  30.7 mn
+  aifs    previste    32  in più   -2.1  lontane  30.8 mn
+calcolo 202612262230, dopo 12 ore, 4 barche; vere: 71 mn guadagnate
+  icon    previste    70  in più   -0.5  lontane  14.6 mn
+  ecmwf   previste    64  in più   -6.4  lontane  25.7 mn
+  gem     previste    73  in più   +1.8  lontane  32.3 mn
+  ideale  previste    68  in più   -3.0  lontane  38.9 mn
+  ukmo    previste    71  in più   +0.1  lontane  41.8 mn
+  aifs    previste    63  in più   -7.5  lontane  43.8 mn
+  gfs     previste    70  in più   -1.3  lontane  44.7 mn
+calcolo 202612262230, dopo 24 ore, 4 barche; vere: 135 mn guadagnate
+  icon    previste   149  in più  +14.1  lontane  17.4 mn
+  ecmwf   previste   145  in più  +10.3  lontane  26.2 mn
+  aifs    previste   130  in più   -4.2  lontane  39.6 mn
+  ideale  previste   145  in più  +10.5  lontane  40.4 mn
+  gfs     previste   159  in più  +24.2  lontane  41.8 mn
+  gem     previste   148  in più  +13.8  lontane  42.3 mn
+  ukmo    previste   154  in più  +19.6  lontane  48.5 mn
+calcolo 202612262230, dopo 48 ore, 4 barche; vere: 283 mn guadagnate
+  aifs    previste   303  in più  +20.2  lontane  51.3 mn
+  icon    previste   314  in più  +31.5  lontane  52.8 mn
+  ecmwf   previste   319  in più  +35.8  lontane  56.3 mn
+  gem     previste   327  in più  +43.9  lontane  57.3 mn
+  ideale  previste   319  in più  +35.9  lontane  59.4 mn
+  ukmo    previste   330  in più  +46.7  lontane  60.8 mn
+  gfs     previste   344  in più  +61.1  lontane  72.6 mn
+calcolo 202612262246, dopo 3 ore, 4 barche; vere: 18 mn guadagnate
+  icon    previste    15  in più   -3.2  lontane   8.6 mn
+  ecmwf   previste    15  in più   -2.8  lontane   9.3 mn
+  gem     previste    17  in più   -0.6  lontane   9.9 mn
+  gfs     previste    15  in più   -2.9  lontane  13.9 mn
+  ideale  previste    16  in più   -2.0  lontane  14.1 mn
+  aifs    previste    17  in più   -0.9  lontane  15.1 mn
+  ukmo    previste    17  in più   -0.4  lontane  15.5 mn
+calcolo 202612262246, dopo 6 ore, 4 barche; vere: 35 mn guadagnate
+  icon    previste    37  in più   +2.1  lontane  12.8 mn
+  gem     previste    35  in più   +0.4  lontane  18.1 mn
+  ecmwf   previste    29  in più   -6.0  lontane  18.4 mn
+  ideale  previste    33  in più   -1.8  lontane  26.7 mn
+  gfs     previste    31  in più   -4.2  lontane  29.5 mn
+  ukmo    previste    35  in più   +0.4  lontane  30.1 mn
+  aifs    previste    32  in più   -3.0  lontane  32.2 mn
+calcolo 202612262246, dopo 12 ore, 4 barche; vere: 71 mn guadagnate
+  icon    previste    71  in più   +0.0  lontane  15.7 mn
+  ecmwf   previste    65  in più   -6.3  lontane  25.3 mn
+  gem     previste    73  in più   +1.9  lontane  33.0 mn
+  ideale  previste    67  in più   -4.1  lontane  39.9 mn
+  ukmo    previste    71  in più   +0.3  lontane  41.0 mn
+  aifs    previste    63  in più   -8.4  lontane  44.3 mn
+  gfs     previste    69  in più   -2.0  lontane  44.5 mn
+calcolo 202612262246, dopo 24 ore, 4 barche; vere: 135 mn guadagnate
+  icon    previste   149  in più  +14.1  lontane  16.8 mn
+  ecmwf   previste   145  in più   +9.7  lontane  27.0 mn
+  aifs    previste   130  in più   -5.4  lontane  40.4 mn
+  ideale  previste   144  in più   +9.4  lontane  41.4 mn
+  gem     previste   148  in più  +13.0  lontane  43.9 mn
+  gfs     previste   156  in più  +21.3  lontane  47.6 mn
+  ukmo    previste   154  in più  +18.7  lontane  48.9 mn
+calcolo 202612262246, dopo 48 ore, 4 barche; vere: 285 mn guadagnate
+  aifs    previste   305  in più  +20.2  lontane  48.1 mn
+  icon    previste   316  in più  +30.9  lontane  52.8 mn
+  ecmwf   previste   320  in più  +35.1  lontane  56.0 mn
+  gem     previste   329  in più  +43.8  lontane  57.7 mn
+  ideale  previste   320  in più  +35.3  lontane  59.5 mn
+  ukmo    previste   330  in più  +45.0  lontane  60.6 mn
+  gfs     previste   348  in più  +63.0  lontane  72.8 mn
+calcolo 202612270053, dopo 3 ore, 4 barche; vere: 18 mn guadagnate
+  gem     previste    17  in più   -1.6  lontane   6.4 mn
+  icon    previste    18  in più   -0.4  lontane   9.9 mn
+  aifs    previste    16  in più   -2.7  lontane  12.6 mn
+  ecmwf   previste    14  in più   -4.6  lontane  12.7 mn
+  ideale  previste    15  in più   -3.8  lontane  12.8 mn
+  ukmo    previste    17  in più   -1.1  lontane  13.3 mn
+  gfs     previste    14  in più   -4.3  lontane  13.9 mn
+calcolo 202612270053, dopo 6 ore, 4 barche; vere: 37 mn guadagnate
+  gem     previste    36  in più   -1.4  lontane   8.7 mn
+  icon    previste    38  in più   +1.1  lontane  13.5 mn
+  ideale  previste    33  in più   -3.6  lontane  14.2 mn
+  ukmo    previste    36  in più   -1.3  lontane  15.0 mn
+  gfs     previste    31  in più   -5.7  lontane  17.1 mn
+  aifs    previste    30  in più   -6.9  lontane  21.7 mn
+  ecmwf   previste    28  in più   -8.6  lontane  22.0 mn
+calcolo 202612270053, dopo 12 ore, 4 barche; vere: 68 mn guadagnate
+  icon    previste    70  in più   +1.3  lontane  15.1 mn
+  gem     previste    74  in più   +5.8  lontane  15.2 mn
+  ideale  previste    70  in più   +1.5  lontane  18.4 mn
+  gfs     previste    75  in più   +6.3  lontane  22.2 mn
+  ukmo    previste    78  in più   +9.7  lontane  22.6 mn
+  ecmwf   previste    64  in più   -4.8  lontane  22.8 mn
+  aifs    previste    61  in più   -7.2  lontane  24.8 mn
+calcolo 202612270053, dopo 24 ore, 4 barche; vere: 134 mn guadagnate
+  icon    previste   149  in più  +15.1  lontane  18.3 mn
+  aifs    previste   135  in più   +0.5  lontane  24.8 mn
+  ideale  previste   148  in più  +13.6  lontane  27.7 mn
+  ecmwf   previste   144  in più   +9.5  lontane  28.8 mn
+  gem     previste   147  in più  +12.9  lontane  29.7 mn
+  gfs     previste   163  in più  +28.3  lontane  36.9 mn
+  ukmo    previste   158  in più  +23.8  lontane  40.0 mn
+calcolo 202612270053, dopo 48 ore, 4 barche; vere: 294 mn guadagnate
+  aifs    previste   307  in più  +13.8  lontane  45.0 mn
+  gem     previste   307  in più  +53.2  lontane  60.7 mn
+  ukmo    previste   334  in più  +40.8  lontane  49.8 mn
+  ideale  previste   330  in più  +36.6  lontane  56.9 mn
+  icon    previste   327  in più  +33.7  lontane  58.4 mn
+  ecmwf   previste   330  in più  +36.3  lontane  58.8 mn
+  gfs     previste   357  in più  +63.3  lontane  74.8 mn
+calcolo 202612270259, dopo 3 ore, 4 barche; vere: 18 mn guadagnate
+  gem     previste    17  in più   -0.7  lontane   3.5 mn
+  ideale  previste    15  in più   -2.5  lontane   8.0 mn
+  gfs     previste    15  in più   -3.0  lontane   8.1 mn
+  icon    previste    18  in più   +0.8  lontane   8.3 mn
+  aifs    previste    14  in più   -3.3  lontane   9.0 mn
+  ukmo    previste    17  in più   -1.1  lontane   9.6 mn
+  ecmwf   previste    13  in più   -4.5  lontane  10.3 mn
+calcolo 202612270259, dopo 6 ore, 4 barche; vere: 37 mn guadagnate
+  gem     previste    37  in più   -0.5  lontane   8.4 mn
+  icon    previste    35  in più   -2.2  lontane   9.8 mn
+  ideale  previste    33  in più   -4.4  lontane  12.3 mn
+  ukmo    previste    36  in più   -1.6  lontane  13.3 mn
+  gfs     previste    33  in più   -3.8  lontane  14.9 mn
+  aifs    previste    28  in più   -9.1  lontane  19.9 mn
+  ecmwf   previste    28  in più   -9.1  lontane  20.0 mn
+calcolo 202612270259, dopo 12 ore, 4 barche; vere: 65 mn guadagnate
+  icon    previste    67  in più   +2.4  lontane  12.5 mn
+  ideale  previste    69  in più   +4.5  lontane  16.3 mn
+  gem     previste    73  in più   +8.3  lontane  16.6 mn
+  ecmwf   previste    61  in più   -4.4  lontane  20.6 mn
+  aifs    previste    57  in più   -8.3  lontane  21.9 mn
+  ukmo    previste    79  in più  +13.8  lontane  24.0 mn
+  gfs     previste    75  in più  +10.2  lontane  24.4 mn
+calcolo 202612270259, dopo 24 ore, 4 barche; vere: 130 mn guadagnate
+  icon    previste   144  in più  +14.2  lontane  19.6 mn
+  aifs    previste   128  in più   -1.8  lontane  26.2 mn
+  gem     previste   147  in più  +16.8  lontane  28.2 mn
+  ideale  previste   145  in più  +15.3  lontane  29.0 mn
+  ecmwf   previste   140  in più   +9.8  lontane  32.6 mn
+  gfs     previste   161  in più  +31.1  lontane  38.7 mn
+  ukmo    previste   155  in più  +25.1  lontane  44.2 mn
+calcolo 202612270259, dopo 48 ore, 3 barche; vere: 260 mn guadagnate
+  aifs    previste   287  in più  +27.2  lontane  51.7 mn
+  gem     previste   316  in più  +56.2  lontane  64.9 mn
+  ukmo    previste   315  in più  +55.2  lontane  65.4 mn
+  icon    previste   319  in più  +59.2  lontane  69.4 mn
+  ideale  previste   320  in più  +59.7  lontane  69.4 mn
+  ecmwf   previste   319  in più  +59.5  lontane  70.6 mn
+  gfs     previste   347  in più  +87.6  lontane 100.2 mn
+calcolo 202612270437, dopo 3 ore, 4 barche; vere: 20 mn guadagnate
+  icon    previste    19  in più   -1.3  lontane   4.7 mn
+  gem     previste    19  in più   -1.4  lontane   5.1 mn
+  ideale  previste    16  in più   -3.7  lontane   8.6 mn
+  ukmo    previste    17  in più   -2.6  lontane   9.1 mn
+  gfs     previste    16  in più   -3.5  lontane  10.0 mn
+  ecmwf   previste    14  in più   -5.7  lontane  12.1 mn
+  aifs    previste    13  in più   -7.2  lontane  14.0 mn
+calcolo 202612270437, dopo 6 ore, 4 barche; vere: 36 mn guadagnate
+  icon    previste    33  in più   -3.0  lontane   7.3 mn
+  gem     previste    38  in più   +2.3  lontane   8.3 mn
+  ideale  previste    34  in più   -2.7  lontane  12.4 mn
+  ecmwf   previste    31  in più   -5.2  lontane  13.1 mn
+  ukmo    previste    38  in più   +1.4  lontane  13.6 mn
+  gfs     previste    38  in più   +1.4  lontane  14.9 mn
+  aifs    previste    27  in più   -9.7  lontane  20.0 mn
+calcolo 202612270437, dopo 12 ore, 4 barche; vere: 65 mn guadagnate
+  icon    previste    68  in più   +3.0  lontane  10.0 mn
+  ecmwf   previste    65  in più   -0.7  lontane  14.9 mn
+  ideale  previste    71  in più   +5.8  lontane  16.5 mn
+  gem     previste    75  in più   +9.6  lontane  18.1 mn
+  aifs    previste    55  in più  -10.2  lontane  22.9 mn
+  ukmo    previste    80  in più  +15.0  lontane  23.9 mn
+  gfs     previste    82  in più  +16.6  lontane  28.6 mn
+calcolo 202612270437, dopo 24 ore, 4 barche; vere: 129 mn guadagnate
+  icon    previste   145  in più  +16.4  lontane  21.3 mn
+  aifs    previste   126  in più   -2.7  lontane  30.3 mn
+  gem     previste   149  in più  +20.8  lontane  31.9 mn
+  ideale  previste   147  in più  +18.4  lontane  32.0 mn
+  ecmwf   previste   142  in più  +13.8  lontane  34.2 mn
+  ukmo    previste   153  in più  +24.8  lontane  45.6 mn
+  gfs     previste   169  in più  +40.3  lontane  51.5 mn
+calcolo 202612270437, dopo 48 ore, 3 barche; vere: 266 mn guadagnate
+  aifs    previste   294  in più  +28.1  lontane  51.6 mn
+  ukmo    previste   323  in più  +56.6  lontane  66.3 mn
+  gem     previste   327  in più  +61.1  lontane  68.7 mn
+  ideale  previste   329  in più  +63.0  lontane  72.2 mn
+  icon    previste   329  in più  +62.9  lontane  72.4 mn
+  ecmwf   previste   329  in più  +63.0  lontane  72.5 mn
+  gfs     previste   360  in più  +93.5  lontane 109.5 mn
+calcolo 202612270550, dopo 3 ore, 4 barche; vere: 20 mn guadagnate
+  ukmo    previste    21  in più   +0.7  lontane   4.4 mn
+  ideale  previste    18  in più   -1.8  lontane   5.6 mn
+  icon    previste    17  in più   -2.9  lontane   5.7 mn
+  gem     previste    20  in più   -0.1  lontane   5.7 mn
+  gfs     previste    20  in più   -0.3  lontane   7.4 mn
+  ecmwf   previste    15  in più   -4.9  lontane  11.7 mn
+  aifs    previste    13  in più   -6.5  lontane  13.6 mn
+calcolo 202612270550, dopo 6 ore, 4 barche; vere: 34 mn guadagnate
+  icon    previste    31  in più   -2.4  lontane   6.8 mn
+  ideale  previste    35  in più   +1.4  lontane   7.1 mn
+  ukmo    previste    41  in più   +7.1  lontane   8.9 mn
+  gem     previste    39  in più   +5.2  lontane   9.5 mn
+  ecmwf   previste    31  in più   -2.0  lontane   9.8 mn
+  gfs     previste    40  in più   +6.1  lontane  12.7 mn
+  aifs    previste    28  in più   -5.4  lontane  15.4 mn
+calcolo 202612270550, dopo 12 ore, 4 barche; vere: 66 mn guadagnate
+  icon    previste    69  in più   +3.7  lontane  10.2 mn
+  ecmwf   previste    67  in più   +1.3  lontane  14.1 mn
+  ideale  previste    74  in più   +7.9  lontane  15.8 mn
+  gem     previste    75  in più   +9.5  lontane  17.7 mn
+  ukmo    previste    82  in più  +15.9  lontane  19.8 mn
+  aifs    previste    63  in più   -2.6  lontane  22.8 mn
+  gfs     previste    84  in più  +18.2  lontane  26.4 mn
+calcolo 202612270550, dopo 24 ore, 4 barche; vere: 126 mn guadagnate
+  icon    previste   144  in più  +18.3  lontane  22.9 mn
+  ecmwf   previste   142  in più  +16.5  lontane  27.0 mn
+  gem     previste   149  in più  +23.0  lontane  33.0 mn
+  ideale  previste   149  in più  +23.0  lontane  35.9 mn
+  aifs    previste   141  in più  +15.4  lontane  38.9 mn
+  gfs     previste   169  in più  +43.6  lontane  47.5 mn
+  ukmo    previste   152  in più  +26.1  lontane  50.2 mn
+calcolo 202612270550, dopo 48 ore, 3 barche; vere: 269 mn guadagnate
+  ukmo    previste   329  in più  +59.2  lontane  66.2 mn
+  gem     previste   335  in più  +65.7  lontane  72.2 mn
+  ecmwf   previste   335  in più  +65.7  lontane  73.7 mn
+  aifs    previste   334  in più  +65.0  lontane  74.8 mn
+  icon    previste   336  in più  +66.7  lontane  75.0 mn
+  ideale  previste   339  in più  +69.2  lontane  77.6 mn
+  gfs     previste   367  in più  +97.5  lontane 111.7 mn
+calcolo 202612270641, dopo 3 ore, 4 barche; vere: 18 mn guadagnate
+  ukmo    previste    20  in più   +1.9  lontane   5.0 mn
+  ideale  previste    18  in più   -0.8  lontane   5.1 mn
+  icon    previste    16  in più   -2.7  lontane   5.4 mn
+  gfs     previste    20  in più   +2.0  lontane   5.9 mn
+  gem     previste    19  in più   +0.3  lontane   6.3 mn
+  ecmwf   previste    15  in più   -3.3  lontane   8.8 mn
+  aifs    previste    12  in più   -6.1  lontane  13.1 mn
+calcolo 202612270641, dopo 6 ore, 4 barche; vere: 32 mn guadagnate
+  icon    previste    30  in più   -1.8  lontane   6.2 mn
+  ideale  previste    35  in più   +2.6  lontane   7.0 mn
+  ecmwf   previste    31  in più   -0.9  lontane   8.0 mn
+  gem     previste    37  in più   +4.8  lontane  10.0 mn
+  gfs     previste    40  in più   +8.5  lontane  11.4 mn
+  ukmo    previste    41  in più   +8.9  lontane  11.4 mn
+  aifs    previste    26  in più   -5.5  lontane  14.8 mn
+calcolo 202612270641, dopo 12 ore, 4 barche; vere: 65 mn guadagnate
+  icon    previste    69  in più   +4.3  lontane  10.6 mn
+  ecmwf   previste    68  in più   +2.4  lontane  12.5 mn
+  ideale  previste    73  in più   +8.3  lontane  15.0 mn
+  gem     previste    74  in più   +8.5  lontane  18.0 mn
+  ukmo    previste    81  in più  +16.0  lontane  20.0 mn
+  aifs    previste    62  in più   -3.2  lontane  22.4 mn
+  gfs     previste    84  in più  +19.0  lontane  22.8 mn
+calcolo 202612270641, dopo 24 ore, 4 barche; vere: 124 mn guadagnate
+  icon    previste   143  in più  +18.8  lontane  23.6 mn
+  ecmwf   previste   142  in più  +17.6  lontane  26.8 mn
+  gem     previste   147  in più  +22.8  lontane  34.6 mn
+  ideale  previste   148  in più  +23.8  lontane  36.0 mn
+  aifs    previste   139  in più  +15.3  lontane  39.6 mn
+  gfs     previste   168  in più  +43.5  lontane  44.8 mn
+  ukmo    previste   151  in più  +26.9  lontane  50.5 mn
+calcolo 202612270641, dopo 48 ore, 3 barche; vere: 271 mn guadagnate
+  ukmo    previste   331  in più  +59.7  lontane  68.8 mn
+  gem     previste   336  in più  +64.4  lontane  71.2 mn
+  ecmwf   previste   337  in più  +65.8  lontane  73.7 mn
+  aifs    previste   336  in più  +64.7  lontane  75.2 mn
+  icon    previste   339  in più  +67.7  lontane  75.7 mn
+  ideale  previste   341  in più  +69.5  lontane  77.9 mn
+  gfs     previste   371  in più +100.2  lontane 110.8 mn
+calcolo 202612270724, dopo 3 ore, 4 barche; vere: 17 mn guadagnate
+  ideale  previste    17  in più   +0.2  lontane   4.5 mn
+  icon    previste    15  in più   -2.1  lontane   4.8 mn
+  gem     previste    20  in più   +3.5  lontane   5.0 mn
+  ukmo    previste    20  in più   +3.5  lontane   5.5 mn
+  ecmwf   previste    15  in più   -1.4  lontane   5.8 mn
+  gfs     previste    20  in più   +3.2  lontane   5.8 mn
+  aifs    previste    15  in più   -1.4  lontane   7.2 mn
+calcolo 202612270724, dopo 6 ore, 4 barche; vere: 30 mn guadagnate
+  icon    previste    29  in più   -0.8  lontane   4.9 mn
+  ideale  previste    34  in più   +3.7  lontane   6.4 mn
+  ecmwf   previste    30  in più   +0.2  lontane   7.1 mn
+  gem     previste    38  in più   +7.5  lontane   8.8 mn
+  aifs    previste    28  in più   -2.0  lontane   9.8 mn
+  ukmo    previste    41  in più  +10.6  lontane  12.8 mn
+  gfs     previste    41  in più  +10.4  lontane  14.0 mn
+calcolo 202612270724, dopo 12 ore, 4 barche; vere: 64 mn guadagnate
+  icon    previste    68  in più   +4.6  lontane  10.8 mn
+  ecmwf   previste    68  in più   +4.0  lontane  13.6 mn
+  ideale  previste    74  in più  +10.3  lontane  13.9 mn
+  aifs    previste    63  in più   -0.4  lontane  17.2 mn
+  ukmo    previste    80  in più  +15.9  lontane  19.1 mn
+  gem     previste    79  in più  +15.4  lontane  19.9 mn
+  gfs     previste    84  in più  +19.9  lontane  24.7 mn
+calcolo 202612270724, dopo 24 ore, 4 barche; vere: 122 mn guadagnate
+  icon    previste   142  in più  +20.4  lontane  24.0 mn
+  ecmwf   previste   143  in più  +20.7  lontane  26.6 mn
+  ideale  previste   146  in più  +24.5  lontane  28.8 mn
+  aifs    previste   141  in più  +19.1  lontane  40.3 mn
+  gem     previste   159  in più  +37.1  lontane  42.1 mn
+  gfs     previste   170  in più  +47.9  lontane  49.4 mn
+  ukmo    previste   150  in più  +28.4  lontane  50.6 mn
+calcolo 202612270724, dopo 48 ore, 3 barche; vere: 272 mn guadagnate
+  ukmo    previste   334  in più  +61.3  lontane  69.8 mn
+  ecmwf   previste   340  in più  +67.4  lontane  74.8 mn
+  aifs    previste   338  in più  +65.8  lontane  75.6 mn
+  icon    previste   340  in più  +67.7  lontane  76.8 mn
+  ideale  previste   346  in più  +73.7  lontane  82.9 mn
+  gem     previste   364  in più  +91.3  lontane  99.0 mn
+  gfs     previste   376  in più +103.2  lontane 111.6 mn
+calcolo 202612270855, dopo 3 ore, 4 barche; vere: 13 mn guadagnate
+  icon    previste    12  in più   -1.1  lontane   3.1 mn
+  ideale  previste    16  in più   +2.5  lontane   3.5 mn
+  aifs    previste    13  in più   +0.0  lontane   4.2 mn
+  ecmwf   previste    14  in più   +0.7  lontane   4.3 mn
+  ukmo    previste    15  in più   +1.7  lontane   5.3 mn
+  gem     previste    18  in più   +5.0  lontane   5.7 mn
+  gfs     previste    19  in più   +5.4  lontane   6.2 mn
+calcolo 202612270855, dopo 6 ore, 4 barche; vere: 28 mn guadagnate
+  icon    previste    29  in più   +1.7  lontane   5.4 mn
+  ecmwf   previste    29  in più   +1.4  lontane   6.1 mn
+  ideale  previste    33  in più   +5.6  lontane   7.1 mn
+  aifs    previste    28  in più   -0.2  lontane   7.6 mn
+  gem     previste    37  in più   +9.3  lontane  10.8 mn
+  ukmo    previste    31  in più   +3.6  lontane  10.9 mn
+  gfs     previste    40  in più  +12.3  lontane  14.3 mn
+calcolo 202612270855, dopo 12 ore, 4 barche; vere: 62 mn guadagnate
+  icon    previste    71  in più   +9.3  lontane  13.4 mn
+  ecmwf   previste    70  in più   +7.7  lontane  13.5 mn
+  aifs    previste    65  in più   +2.9  lontane  15.3 mn
+  ideale  previste    74  in più  +11.5  lontane  16.5 mn
+  ukmo    previste    68  in più   +5.8  lontane  21.1 mn
+  gem     previste    78  in più  +16.4  lontane  21.4 mn
+  gfs     previste    83  in più  +20.5  lontane  23.9 mn
+calcolo 202612270855, dopo 24 ore, 4 barche; vere: 119 mn guadagnate
+  ideale  previste   146  in più  +26.3  lontane  31.0 mn
+  ecmwf   previste   144  in più  +25.2  lontane  32.7 mn
+  icon    previste   149  in più  +29.4  lontane  38.6 mn
+  ukmo    previste   137  in più  +18.2  lontane  42.8 mn
+  aifs    previste   142  in più  +23.2  lontane  43.5 mn
+  gem     previste   159  in più  +39.5  lontane  44.4 mn
+  gfs     previste   170  in più  +50.3  lontane  51.7 mn
+calcolo 202612270855, dopo 48 ore, 3 barche; vere: 278 mn guadagnate
+  gem     previste   353  in più  +93.0  lontane  97.1 mn
+  ukmo    previste   339  in più  +61.5  lontane  70.3 mn
+  aifs    previste   344  in più  +66.1  lontane  72.2 mn
+  ecmwf   previste   346  in più  +68.3  lontane  75.1 mn
+  gfs     previste   372  in più +112.2  lontane 119.0 mn
+  ideale  previste   355  in più  +77.1  lontane  82.5 mn
+  icon    previste   361  in più  +83.6  lontane  87.3 mn
+calcolo 202612270919, dopo 3 ore, 4 barche; vere: 13 mn guadagnate
+  ecmwf   previste    14  in più   +1.0  lontane   2.8 mn
+  icon    previste    12  in più   -0.9  lontane   3.1 mn
+  ideale  previste    16  in più   +2.3  lontane   3.3 mn
+  aifs    previste    13  in più   +0.0  lontane   4.0 mn
+  ukmo    previste    15  in più   +1.5  lontane   5.6 mn
+  gem     previste    18  in più   +4.8  lontane   5.6 mn
+  gfs     previste    19  in più   +5.4  lontane   6.2 mn
+calcolo 202612270919, dopo 6 ore, 4 barche; vere: 28 mn guadagnate
+  ecmwf   previste    31  in più   +2.9  lontane   5.4 mn
+  icon    previste    30  in più   +2.1  lontane   6.0 mn
+  aifs    previste    28  in più   -0.2  lontane   7.3 mn
+  ideale  previste    33  in più   +5.6  lontane   7.5 mn
+  gem     previste    37  in più   +9.2  lontane  10.5 mn
+  ukmo    previste    31  in più   +3.1  lontane  11.3 mn
+  gfs     previste    40  in più  +12.0  lontane  14.0 mn
+calcolo 202612270919, dopo 12 ore, 4 barche; vere: 62 mn guadagnate
+  aifs    previste    66  in più   +3.6  lontane  13.6 mn
+  icon    previste    72  in più   +9.9  lontane  14.1 mn
+  ecmwf   previste    72  in più   +9.4  lontane  15.2 mn
+  ideale  previste    74  in più  +11.7  lontane  16.0 mn
+  gem     previste    78  in più  +15.9  lontane  21.1 mn
+  ukmo    previste    68  in più   +5.6  lontane  21.5 mn
+  gfs     previste    82  in più  +19.9  lontane  24.2 mn
+calcolo 202612270919, dopo 24 ore, 4 barche; vere: 119 mn guadagnate
+  ideale  previste   147  in più  +28.1  lontane  32.7 mn
+  icon    previste   150  in più  +30.7  lontane  39.4 mn
+  aifs    previste   143  in più  +23.7  lontane  43.4 mn
+  ecmwf   previste   159  in più  +39.9  lontane  43.4 mn
+  ukmo    previste   137  in più  +18.1  lontane  43.4 mn
+  gem     previste   159  in più  +39.7  lontane  44.7 mn
+  gfs     previste   170  in più  +50.6  lontane  52.2 mn
+calcolo 202612270919, dopo 48 ore, 3 barche; vere: 279 mn guadagnate
+  gem     previste   353  in più  +92.1  lontane  96.2 mn
+  ukmo    previste   340  in più  +61.0  lontane  69.1 mn
+  aifs    previste   344  in più  +65.8  lontane  71.2 mn
+  gfs     previste   372  in più +111.7  lontane 118.1 mn
+  ideale  previste   358  in più  +79.3  lontane  83.8 mn
+  icon    previste   363  in più  +84.1  lontane  87.7 mn
+  ecmwf   previste   363  in più  +84.1  lontane  88.1 mn
+calcolo 202612271038, dopo 3 ore, 4 barche; vere: 14 mn guadagnate
+  icon    previste    14  in più   +0.1  lontane   3.0 mn
+  ideale  previste    16  in più   +1.9  lontane   3.2 mn
+  aifs    previste    13  in più   -0.6  lontane   3.8 mn
+  ecmwf   previste    13  in più   -0.4  lontane   4.0 mn
+  ukmo    previste    14  in più   +0.3  lontane   4.1 mn
+  gem     previste    17  in più   +3.6  lontane   4.6 mn
+  gfs     previste    20  in più   +6.7  lontane   8.6 mn
+calcolo 202612271038, dopo 6 ore, 4 barche; vere: 30 mn guadagnate
+  aifs    previste    29  in più   -0.7  lontane   7.0 mn
+  icon    previste    33  in più   +3.5  lontane   7.5 mn
+  ideale  previste    34  in più   +4.2  lontane   8.0 mn
+  ecmwf   previste    31  in più   +1.2  lontane   9.0 mn
+  ukmo    previste    30  in più   +0.0  lontane   9.9 mn
+  gem     previste    37  in più   +7.5  lontane  10.5 mn
+  gfs     previste    43  in più  +13.3  lontane  16.5 mn
+calcolo 202612271038, dopo 12 ore, 4 barche; vere: 64 mn guadagnate
+  aifs    previste    68  in più   +4.3  lontane  12.2 mn
+  ideale  previste    75  in più  +10.7  lontane  15.7 mn
+  icon    previste    76  in più  +11.8  lontane  16.9 mn
+  ecmwf   previste    73  in più   +8.6  lontane  17.0 mn
+  gem     previste    78  in più  +13.5  lontane  19.2 mn
+  ukmo    previste    67  in più   +3.3  lontane  19.4 mn
+  gfs     previste    88  in più  +23.7  lontane  28.7 mn
+calcolo 202612271038, dopo 24 ore, 4 barche; vere: 120 mn guadagnate
+  ideale  previste   150  in più  +30.1  lontane  37.1 mn
+  aifs    previste   143  in più  +23.4  lontane  40.7 mn
+  ukmo    previste   136  in più  +15.8  lontane  42.5 mn
+  gem     previste   156  in più  +35.9  lontane  42.8 mn
+  ecmwf   previste   160  in più  +39.8  lontane  43.5 mn
+  icon    previste   154  in più  +33.9  lontane  44.5 mn
+  gfs     previste   176  in più  +55.9  lontane  58.0 mn
+calcolo 202612271038, dopo 48 ore, 2 barche; vere: 264 mn guadagnate
+  ecmwf   previste   355  in più  +90.4  lontane  91.4 mn
+  ideale  previste   354  in più  +89.3  lontane  92.2 mn
+  gem     previste   358  in più  +93.6  lontane  94.4 mn
+  ukmo    previste   345  in più  +62.3  lontane  63.4 mn
+  icon    previste   361  in più  +96.5  lontane  98.2 mn
+  aifs    previste   353  in più  +69.9  lontane  73.3 mn
+  gfs     previste   385  in più +121.0  lontane 123.1 mn
+calcolo 202612271404, dopo 3 ore, 4 barche; vere: 17 mn guadagnate
+  aifs    previste    16  in più   -0.4  lontane   3.5 mn
+  ideale  previste    18  in più   +1.3  lontane   5.1 mn
+  icon    previste    19  in più   +2.6  lontane   5.3 mn
+  gem     previste    19  in più   +2.5  lontane   5.4 mn
+  ecmwf   previste    17  in più   +0.5  lontane   6.5 mn
+  ukmo    previste    15  in più   -1.6  lontane   6.8 mn
+  gfs     previste    22  in più   +5.0  lontane   7.9 mn
+calcolo 202612271404, dopo 6 ore, 4 barche; vere: 34 mn guadagnate
+  aifs    previste    35  in più   +1.4  lontane   7.3 mn
+  ukmo    previste    33  in più   -1.2  lontane   8.5 mn
+  ideale  previste    37  in più   +3.5  lontane   8.9 mn
+  icon    previste    40  in più   +5.7  lontane   9.5 mn
+  ecmwf   previste    38  in più   +3.6  lontane   9.9 mn
+  gem     previste    38  in più   +4.2  lontane  11.2 mn
+  gfs     previste    43  in più   +9.3  lontane  12.2 mn
+calcolo 202612271404, dopo 12 ore, 4 barche; vere: 66 mn guadagnate
+  aifs    previste    74  in più   +7.6  lontane  10.2 mn
+  ideale  previste    75  in più   +9.3  lontane  13.9 mn
+  gem     previste    76  in più  +10.3  lontane  16.8 mn
+  icon    previste    80  in più  +14.0  lontane  20.5 mn
+  ecmwf   previste    78  in più  +12.3  lontane  20.9 mn
+  ukmo    previste    69  in più   +3.5  lontane  22.4 mn
+  gfs     previste    85  in più  +18.5  lontane  25.7 mn
+calcolo 202612271404, dopo 24 ore, 4 barche; vere: 124 mn guadagnate
+  aifs    previste   150  in più  +25.6  lontane  31.5 mn
+  ideale  previste   154  in più  +30.4  lontane  40.1 mn
+  ukmo    previste   139  in più  +15.4  lontane  41.7 mn
+  gem     previste   158  in più  +34.2  lontane  44.1 mn
+  icon    previste   160  in più  +35.5  lontane  46.3 mn
+  ecmwf   previste   166  in più  +41.6  lontane  46.5 mn
+  gfs     previste   176  in più  +52.3  lontane  54.2 mn
+calcolo 202612271404, dopo 48 ore, 2 barche; vere: 271 mn guadagnate
+  ukmo    previste   354  in più  +82.5  lontane  85.9 mn
+  aifs    previste   354  in più  +82.9  lontane  86.2 mn
+  gfs     previste   385  in più +187.6  lontane 188.0 mn
+  gem     previste   372  in più +101.2  lontane 102.0 mn
+  ideale  previste   371  in più +100.2  lontane 102.7 mn
+  ecmwf   previste   375  in più +103.6  lontane 106.0 mn
+  icon    previste   381  in più +110.3  lontane 111.7 mn
+calcolo 202612271712, dopo 3 ore, 4 barche; vere: 17 mn guadagnate
+  aifs    previste    19  in più   +1.6  lontane   5.4 mn
+  ukmo    previste    17  in più   +0.1  lontane   5.5 mn
+  icon    previste    20  in più   +2.5  lontane   5.6 mn
+  ecmwf   previste    19  in più   +2.3  lontane   6.1 mn
+  ideale  previste    18  in più   +1.2  lontane   6.2 mn
+  gfs     previste    20  in più   +2.4  lontane   6.7 mn
+  gem     previste    18  in più   +1.1  lontane   7.2 mn
+calcolo 202612271712, dopo 6 ore, 4 barche; vere: 34 mn guadagnate
+  aifs    previste    37  in più   +3.2  lontane   6.8 mn
+  ideale  previste    38  in più   +3.8  lontane   8.9 mn
+  icon    previste    40  in più   +6.3  lontane  10.4 mn
+  gem     previste    38  in più   +3.9  lontane  10.7 mn
+  ecmwf   previste    40  in più   +5.7  lontane  11.8 mn
+  gfs     previste    39  in più   +5.0  lontane  12.4 mn
+  ukmo    previste    36  in più   +2.5  lontane  12.5 mn
+calcolo 202612271712, dopo 12 ore, 4 barche; vere: 61 mn guadagnate
+  gfs     previste    75  in più  +13.3  lontane  16.2 mn
+  ideale  previste    72  in più  +10.5  lontane  16.3 mn
+  aifs    previste    72  in più  +10.6  lontane  17.0 mn
+  gem     previste    74  in più  +12.5  lontane  18.5 mn
+  ecmwf   previste    78  in più  +16.5  lontane  20.0 mn
+  icon    previste    76  in più  +15.0  lontane  21.3 mn
+  ukmo    previste    71  in più   +9.5  lontane  31.8 mn
+calcolo 202612271712, dopo 24 ore, 4 barche; vere: 129 mn guadagnate
+  aifs    previste   155  in più  +25.8  lontane  35.3 mn
+  ukmo    previste   149  in più  +19.1  lontane  36.4 mn
+  ideale  previste   156  in più  +26.8  lontane  38.1 mn
+  icon    previste   160  in più  +30.5  lontane  42.9 mn
+  gem     previste   161  in più  +31.1  lontane  44.6 mn
+  gfs     previste   171  in più  +41.2  lontane  46.9 mn
+  ecmwf   previste   169  in più  +39.5  lontane  47.4 mn
+calcolo 202612271712, dopo 48 ore, 1 barche; vere: 203 mn guadagnate
+  ukmo    previste   326  in più +123.2  lontane 128.4 mn
+  aifs    previste   339  in più +135.9  lontane 140.4 mn
+  ideale  previste   344  in più +141.2  lontane 143.9 mn
+  icon    previste   358  in più +155.0  lontane 157.4 mn
+  gem     previste   359  in più +156.4  lontane 157.8 mn
+  ecmwf   previste   365  in più +162.0  lontane 164.7 mn
+calcolo 202612271904, dopo 3 ore, 4 barche; vere: 16 mn guadagnate
+  aifs    previste    18  in più   +1.4  lontane   4.0 mn
+  icon    previste    20  in più   +3.6  lontane   4.6 mn
+  gem     previste    19  in più   +2.7  lontane   4.7 mn
+  ideale  previste    19  in più   +2.4  lontane   4.9 mn
+  ukmo    previste    18  in più   +1.9  lontane   5.8 mn
+  gfs     previste    19  in più   +2.6  lontane   6.9 mn
+  ecmwf   previste    19  in più   +2.6  lontane   7.0 mn
+calcolo 202612271904, dopo 6 ore, 4 barche; vere: 33 mn guadagnate
+  ideale  previste    37  in più   +3.8  lontane   7.8 mn
+  gfs     previste    38  in più   +5.6  lontane   8.1 mn
+  icon    previste    39  in più   +6.5  lontane  11.6 mn
+  ecmwf   previste    39  in più   +6.5  lontane  12.0 mn
+  aifs    previste    34  in più   +1.0  lontane  14.2 mn
+  gem     previste    38  in più   +4.9  lontane  16.7 mn
+  ukmo    previste    36  in più   +3.6  lontane  17.5 mn
+calcolo 202612271904, dopo 12 ore, 4 barche; vere: 59 mn guadagnate
+  ideale  previste    70  in più  +11.3  lontane  18.8 mn
+  gfs     previste    75  in più  +15.9  lontane  19.2 mn
+  icon    previste    74  in più  +14.9  lontane  22.4 mn
+  ecmwf   previste    80  in più  +21.8  lontane  24.8 mn
+  aifs    previste    69  in più  +10.4  lontane  26.0 mn
+  gem     previste    76  in più  +17.0  lontane  33.1 mn
+  ukmo    previste    70  in più  +11.7  lontane  34.6 mn
+calcolo 202612271904, dopo 24 ore, 4 barche; vere: 135 mn guadagnate
+  ukmo    previste   155  in più  +20.3  lontane  34.2 mn
+  aifs    previste   156  in più  +21.0  lontane  37.3 mn
+  ideale  previste   159  in più  +24.3  lontane  39.6 mn
+  icon    previste   163  in più  +28.0  lontane  41.0 mn
+  ecmwf   previste   172  in più  +37.5  lontane  42.8 mn
+  gem     previste   169  in più  +34.0  lontane  46.6 mn
+  gfs     previste   173  in più  +37.9  lontane  48.0 mn
+calcolo 202612271952, dopo 3 ore, 4 barche; vere: 17 mn guadagnate
+  icon    previste    17  in più   +0.6  lontane   5.4 mn
+  gfs     previste    19  in più   +2.5  lontane   5.9 mn
+  ideale  previste    17  in più   +0.8  lontane   6.4 mn
+  ukmo    previste    16  in più   -0.7  lontane   6.5 mn
+  aifs    previste    17  in più   +0.7  lontane   6.6 mn
+  ecmwf   previste    19  in più   +2.6  lontane   6.8 mn
+  gem     previste    19  in più   +2.3  lontane   6.8 mn
+calcolo 202612271952, dopo 6 ore, 4 barche; vere: 32 mn guadagnate
+  gfs     previste    38  in più   +5.5  lontane   8.9 mn
+  ecmwf   previste    39  in più   +6.7  lontane  10.6 mn
+  icon    previste    35  in più   +2.6  lontane  11.6 mn
+  aifs    previste    33  in più   +1.3  lontane  15.7 mn
+  ukmo    previste    31  in più   -1.3  lontane  16.6 mn
+  ideale  previste    34  in più   +2.2  lontane  16.7 mn
+  gem     previste    37  in più   +5.0  lontane  19.7 mn
+calcolo 202612271952, dopo 12 ore, 4 barche; vere: 58 mn guadagnate
+  icon    previste    69  in più  +10.7  lontane  19.6 mn
+  gfs     previste    75  in più  +16.5  lontane  20.8 mn
+  ecmwf   previste    78  in più  +19.5  lontane  23.8 mn
+  aifs    previste    69  in più  +10.5  lontane  26.8 mn
+  ideale  previste    69  in più  +11.2  lontane  27.5 mn
+  ukmo    previste    61  in più   +3.0  lontane  29.6 mn
+  gem     previste    75  in più  +17.4  lontane  33.8 mn
+calcolo 202612271952, dopo 24 ore, 4 barche; vere: 138 mn guadagnate
+  ukmo    previste   144  in più   +5.4  lontane  27.8 mn
+  icon    previste   154  in più  +16.1  lontane  29.8 mn
+  aifs    previste   159  in più  +20.2  lontane  36.8 mn
+  ideale  previste   160  in più  +21.3  lontane  39.5 mn
+  ecmwf   previste   174  in più  +35.3  lontane  41.9 mn
+  gem     previste   172  in più  +33.2  lontane  45.0 mn
+  gfs     previste   175  in più  +36.4  lontane  48.6 mn
+calcolo 202612272115, dopo 3 ore, 4 barche; vere: 17 mn guadagnate
+  gfs     previste    19  in più   +2.4  lontane   5.6 mn
+  icon    previste    17  in più   +0.4  lontane   7.7 mn
+  aifs    previste    16  in più   -0.8  lontane   9.1 mn
+  ukmo    previste    16  in più   -1.0  lontane   9.7 mn
+  ideale  previste    17  in più   -0.1  lontane   9.9 mn
+  gem     previste    18  in più   +1.3  lontane  11.1 mn
+  ecmwf   previste    17  in più   -0.1  lontane  11.9 mn
+calcolo 202612272115, dopo 6 ore, 4 barche; vere: 30 mn guadagnate
+  gfs     previste    36  in più   +6.2  lontane   9.9 mn
+  icon    previste    34  in più   +3.9  lontane  12.6 mn
+  aifs    previste    32  in più   +1.9  lontane  18.3 mn
+  ideale  previste    34  in più   +4.1  lontane  20.1 mn
+  gem     previste    37  in più   +7.0  lontane  21.7 mn
+  ukmo    previste    30  in più   -0.4  lontane  22.2 mn
+  ecmwf   previste    32  in più   +2.2  lontane  22.4 mn
+calcolo 202612272115, dopo 12 ore, 4 barche; vere: 57 mn guadagnate
+  icon    previste    70  in più  +13.1  lontane  22.7 mn
+  gfs     previste    77  in più  +20.4  lontane  24.5 mn
+  aifs    previste    68  in più  +11.1  lontane  29.3 mn
+  ideale  previste    70  in più  +13.7  lontane  32.0 mn
+  ukmo    previste    61  in più   +4.0  lontane  33.2 mn
+  gem     previste    76  in più  +19.8  lontane  36.6 mn
+  ecmwf   previste    71  in più  +14.7  lontane  38.7 mn
+calcolo 202612272115, dopo 24 ore, 4 barche; vere: 144 mn guadagnate
+  ukmo    previste   152  in più   +7.3  lontane  28.2 mn
+  icon    previste   160  in più  +16.0  lontane  28.9 mn
+  aifs    previste   163  in più  +19.0  lontane  37.0 mn
+  ideale  previste   167  in più  +22.6  lontane  38.5 mn
+  ecmwf   previste   169  in più  +24.9  lontane  40.7 mn
+  gem     previste   176  in più  +31.5  lontane  42.5 mn
+  gfs     previste   179  in più  +34.4  lontane  49.4 mn
+calcolo 202612272235, dopo 3 ore, 4 barche; vere: 16 mn guadagnate
+  ideale  previste    18  in più   +2.0  lontane   6.5 mn
+  gfs     previste    19  in più   +3.1  lontane   7.0 mn
+  ecmwf   previste    18  in più   +2.6  lontane   7.5 mn
+  icon    previste    17  in più   +1.5  lontane  10.4 mn
+  ukmo    previste    16  in più   -0.2  lontane  13.9 mn
+  aifs    previste    15  in più   -1.1  lontane  14.0 mn
+  gem     previste    18  in più   +2.1  lontane  15.2 mn
+calcolo 202612272235, dopo 6 ore, 4 barche; vere: 28 mn guadagnate
+  ideale  previste    34  in più   +6.2  lontane  10.4 mn
+  gfs     previste    36  in più   +8.0  lontane  11.6 mn
+  ecmwf   previste    35  in più   +6.4  lontane  11.7 mn
+  icon    previste    34  in più   +5.6  lontane  14.2 mn
+  aifs    previste    32  in più   +3.5  lontane  19.8 mn
+  gem     previste    37  in più   +8.6  lontane  23.9 mn
+  ukmo    previste    30  in più   +2.1  lontane  25.1 mn
+calcolo 202612272235, dopo 12 ore, 4 barche; vere: 56 mn guadagnate
+  ideale  previste    72  in più  +15.9  lontane  24.4 mn
+  icon    previste    71  in più  +15.2  lontane  26.0 mn
+  ecmwf   previste    74  in più  +17.7  lontane  27.3 mn
+  gfs     previste    80  in più  +24.2  lontane  29.5 mn
+  aifs    previste    68  in più  +11.9  lontane  30.5 mn
+  ukmo    previste    59  in più   +3.5  lontane  34.3 mn
+  gem     previste    77  in più  +20.9  lontane  39.5 mn
+calcolo 202612272235, dopo 24 ore, 4 barche; vere: 150 mn guadagnate
+  ukmo    previste   158  in più   +8.3  lontane  29.8 mn
+  icon    previste   166  in più  +16.3  lontane  29.9 mn
+  ecmwf   previste   175  in più  +25.2  lontane  34.9 mn
+  aifs    previste   168  in più  +18.6  lontane  39.2 mn
+  ideale  previste   173  in più  +23.3  lontane  39.7 mn
+  gem     previste   180  in più  +30.3  lontane  42.8 mn
+  gfs     previste   185  in più  +34.7  lontane  48.0 mn
+calcolo 202612272241, dopo 3 ore, 4 barche; vere: 16 mn guadagnate
+  ideale  previste    18  in più   +2.0  lontane   6.5 mn
+  gfs     previste    19  in più   +3.1  lontane   7.0 mn
+  ecmwf   previste    18  in più   +2.6  lontane   7.5 mn
+  icon    previste    17  in più   +1.5  lontane  10.4 mn
+  ukmo    previste    16  in più   -0.2  lontane  13.9 mn
+  aifs    previste    15  in più   -1.1  lontane  14.0 mn
+  gem     previste    18  in più   +2.1  lontane  15.2 mn
+calcolo 202612272241, dopo 6 ore, 4 barche; vere: 28 mn guadagnate
+  ideale  previste    34  in più   +6.2  lontane  10.4 mn
+  gfs     previste    36  in più   +8.0  lontane  11.6 mn
+  ecmwf   previste    35  in più   +6.4  lontane  11.7 mn
+  icon    previste    34  in più   +5.6  lontane  14.2 mn
+  aifs    previste    32  in più   +3.5  lontane  19.8 mn
+  gem     previste    37  in più   +8.6  lontane  23.9 mn
+  ukmo    previste    30  in più   +2.1  lontane  25.1 mn
+calcolo 202612272241, dopo 12 ore, 4 barche; vere: 56 mn guadagnate
+  ideale  previste    72  in più  +15.9  lontane  24.4 mn
+  icon    previste    71  in più  +15.2  lontane  26.0 mn
+  ecmwf   previste    74  in più  +17.7  lontane  27.3 mn
+  gfs     previste    80  in più  +24.2  lontane  29.5 mn
+  aifs    previste    68  in più  +11.9  lontane  30.5 mn
+  ukmo    previste    59  in più   +3.5  lontane  34.3 mn
+  gem     previste    77  in più  +20.9  lontane  39.5 mn
+calcolo 202612272241, dopo 24 ore, 4 barche; vere: 150 mn guadagnate
+  ukmo    previste   158  in più   +8.3  lontane  29.8 mn
+  icon    previste   166  in più  +16.3  lontane  29.9 mn
+  ecmwf   previste   175  in più  +25.2  lontane  34.9 mn
+  aifs    previste   168  in più  +18.6  lontane  39.2 mn
+  ideale  previste   173  in più  +23.3  lontane  39.7 mn
+  gem     previste   180  in più  +30.3  lontane  42.8 mn
+  gfs     previste   185  in più  +34.7  lontane  48.0 mn
+calcolo 202612280031, dopo 3 ore, 4 barche; vere: 13 mn guadagnate
+  ideale  previste    17  in più   +4.3  lontane   6.9 mn
+  icon    previste    17  in più   +3.4  lontane   7.1 mn
+  aifs    previste    16  in più   +3.0  lontane   7.5 mn
+  gfs     previste    18  in più   +4.7  lontane   7.6 mn
+  ecmwf   previste    17  in più   +3.6  lontane   7.8 mn
+  gem     previste    19  in più   +5.8  lontane   8.2 mn
+  ukmo    previste    14  in più   +0.6  lontane  16.8 mn
+calcolo 202612280031, dopo 6 ore, 4 barche; vere: 26 mn guadagnate
+  ideale  previste    35  in più   +8.4  lontane  11.1 mn
+  icon    previste    33  in più   +7.0  lontane  11.2 mn
+  aifs    previste    33  in più   +6.6  lontane  12.1 mn
+  gfs     previste    37  in più  +10.5  lontane  12.8 mn
+  gem     previste    36  in più  +10.0  lontane  12.9 mn
+  ecmwf   previste    34  in più   +7.9  lontane  13.3 mn
+  ukmo    previste    30  in più   +3.8  lontane  23.4 mn
+calcolo 202612280031, dopo 12 ore, 4 barche; vere: 57 mn guadagnate
+  icon    previste    73  in più  +16.3  lontane  19.7 mn
+  aifs    previste    72  in più  +15.3  lontane  23.4 mn
+  ideale  previste    75  in più  +18.4  lontane  23.5 mn
+  ukmo    previste    61  in più   +4.4  lontane  25.0 mn
+  ecmwf   previste    74  in più  +17.6  lontane  29.5 mn
+  gfs     previste    84  in più  +27.2  lontane  29.9 mn
+  gem     previste    79  in più  +22.7  lontane  30.5 mn
+calcolo 202612280031, dopo 24 ore, 4 barche; vere: 157 mn guadagnate
+  icon    previste   175  in più  +17.5  lontane  34.9 mn
+  ukmo    previste   167  in più  +10.4  lontane  35.7 mn
+  ecmwf   previste   183  in più  +26.0  lontane  36.6 mn
+  aifs    previste   179  in più  +21.6  lontane  39.0 mn
+  gem     previste   188  in più  +30.7  lontane  41.5 mn
+  ideale  previste   182  in più  +25.0  lontane  41.6 mn
+  gfs     previste   193  in più  +35.9  lontane  48.6 mn
+calcolo 202612280327, dopo 3 ore, 4 barche; vere: 13 mn guadagnate
+  ukmo    previste    15  in più   +1.4  lontane   4.8 mn
+  icon    previste    16  in più   +3.0  lontane   5.3 mn
+  aifs    previste    17  in più   +3.5  lontane   5.5 mn
+  ecmwf   previste    17  in più   +4.1  lontane   6.0 mn
+  ideale  previste    17  in più   +3.6  lontane   6.3 mn
+  gfs     previste    19  in più   +5.6  lontane   7.0 mn
+  gem     previste    17  in più   +3.8  lontane   7.0 mn
+calcolo 202612280327, dopo 6 ore, 4 barche; vere: 26 mn guadagnate
+  ukmo    previste    30  in più   +3.4  lontane   8.9 mn
+  icon    previste    35  in più   +8.3  lontane  10.6 mn
+  aifs    previste    35  in più   +8.6  lontane  12.2 mn
+  ideale  previste    35  in più   +8.9  lontane  13.1 mn
+  ecmwf   previste    37  in più  +10.4  lontane  14.0 mn
+  gem     previste    37  in più  +10.4  lontane  14.7 mn
+  gfs     previste    41  in più  +14.6  lontane  16.0 mn
+calcolo 202612280327, dopo 12 ore, 4 barche; vere: 62 mn guadagnate
+  ukmo    previste    65  in più   +3.5  lontane  15.9 mn
+  icon    previste    77  in più  +15.4  lontane  18.9 mn
+  aifs    previste    80  in più  +18.3  lontane  23.2 mn
+  ideale  previste    79  in più  +17.8  lontane  25.6 mn
+  ecmwf   previste    81  in più  +18.9  lontane  28.4 mn
+  gem     previste    82  in più  +20.6  lontane  28.8 mn
+  gfs     previste    90  in più  +28.7  lontane  31.4 mn
+calcolo 202612280327, dopo 24 ore, 3 barche; vere: 145 mn guadagnate
+  ukmo    previste   172  in più  +26.4  lontane  43.4 mn
+  icon    previste   177  in più  +31.1  lontane  45.0 mn
+  ideale  previste   186  in più  +40.4  lontane  49.5 mn
+  aifs    previste   183  in più  +37.6  lontane  49.6 mn
+  ecmwf   previste   184  in più  +38.2  lontane  50.4 mn
+  gem     previste   186  in più  +40.5  lontane  50.9 mn
+  gfs     previste   197  in più  +51.2  lontane  62.9 mn
+calcolo 202612280457, dopo 3 ore, 4 barche; vere: 13 mn guadagnate
+  ukmo    previste    15  in più   +1.2  lontane   4.5 mn
+  icon    previste    17  in più   +3.7  lontane   5.7 mn
+  ideale  previste    17  in più   +3.9  lontane   6.4 mn
+  ecmwf   previste    18  in più   +5.1  lontane   6.4 mn
+  aifs    previste    18  in più   +4.5  lontane   7.0 mn
+  gfs     previste    20  in più   +6.7  lontane   7.4 mn
+  gem     previste    18  in più   +4.3  lontane   7.7 mn
+calcolo 202612280457, dopo 6 ore, 4 barche; vere: 28 mn guadagnate
+  ukmo    previste    30  in più   +2.3  lontane  10.1 mn
+  icon    previste    37  in più   +9.0  lontane  11.9 mn
+  aifs    previste    38  in più   +9.5  lontane  12.6 mn
+  ideale  previste    37  in più   +9.2  lontane  13.8 mn
+  gem     previste    39  in più  +11.1  lontane  15.6 mn
+  ecmwf   previste    39  in più  +10.9  lontane  15.8 mn
+  gfs     previste    44  in più  +15.9  lontane  18.4 mn
+calcolo 202612280457, dopo 12 ore, 4 barche; vere: 67 mn guadagnate
+  ukmo    previste    68  in più   +1.7  lontane  17.3 mn
+  icon    previste    79  in più  +12.6  lontane  17.8 mn
+  aifs    previste    84  in più  +16.9  lontane  24.9 mn
+  ideale  previste    82  in più  +15.5  lontane  25.2 mn
+  ecmwf   previste    84  in più  +17.1  lontane  27.4 mn
+  gem     previste    84  in più  +17.1  lontane  27.8 mn
+  gfs     previste    94  in più  +27.1  lontane  29.8 mn
+calcolo 202612280457, dopo 24 ore, 3 barche; vere: 151 mn guadagnate
+  ukmo    previste   180  in più  +28.3  lontane  45.9 mn
+  icon    previste   183  in più  +31.3  lontane  48.4 mn
+  ecmwf   previste   189  in più  +37.5  lontane  49.8 mn
+  gem     previste   192  in più  +41.0  lontane  50.0 mn
+  aifs    previste   190  in più  +38.5  lontane  50.6 mn
+  ideale  previste   191  in più  +40.0  lontane  50.8 mn
+  gfs     previste   201  in più  +49.9  lontane  61.6 mn
+calcolo 202612280554, dopo 3 ore, 4 barche; vere: 13 mn guadagnate
+  ukmo    previste    15  in più   +1.7  lontane   5.3 mn
+  aifs    previste    17  in più   +4.1  lontane   5.4 mn
+  icon    previste    18  in più   +4.2  lontane   5.7 mn
+  ideale  previste    18  in più   +4.5  lontane   7.0 mn
+  ecmwf   previste    19  in più   +5.7  lontane   7.3 mn
+  gem     previste    18  in più   +5.0  lontane   7.8 mn
+  gfs     previste    21  in più   +8.0  lontane   8.9 mn
+calcolo 202612280554, dopo 6 ore, 4 barche; vere: 29 mn guadagnate
+  ukmo    previste    31  in più   +1.9  lontane  10.6 mn
+  aifs    previste    37  in più   +7.8  lontane  10.8 mn
+  icon    previste    38  in più   +9.1  lontane  11.5 mn
+  ideale  previste    38  in più   +9.0  lontane  14.4 mn
+  ecmwf   previste    40  in più  +10.9  lontane  15.5 mn
+  gem     previste    41  in più  +11.1  lontane  15.9 mn
+  gfs     previste    46  in più  +16.8  lontane  19.1 mn
+calcolo 202612280554, dopo 12 ore, 4 barche; vere: 71 mn guadagnate
+  ukmo    previste    72  in più   +1.0  lontane  19.4 mn
+  icon    previste    80  in più   +9.4  lontane  20.7 mn
+  aifs    previste    82  in più  +11.7  lontane  21.2 mn
+  ecmwf   previste    85  in più  +14.4  lontane  24.7 mn
+  ideale  previste    84  in più  +12.8  lontane  26.6 mn
+  gem     previste    85  in più  +14.4  lontane  27.3 mn
+  gfs     previste    95  in più  +24.2  lontane  30.2 mn
+calcolo 202612280554, dopo 24 ore, 3 barche; vere: 156 mn guadagnate
+  aifs    previste   188  in più  +31.9  lontane  46.0 mn
+  ukmo    previste   186  in più  +30.2  lontane  46.5 mn
+  ecmwf   previste   193  in più  +36.6  lontane  49.1 mn
+  gem     previste   196  in più  +40.4  lontane  49.4 mn
+  icon    previste   187  in più  +31.2  lontane  49.9 mn
+  ideale  previste   195  in più  +39.3  lontane  50.4 mn
+  gfs     previste   205  in più  +48.6  lontane  60.8 mn
+calcolo 202612280711, dopo 3 ore, 4 barche; vere: 14 mn guadagnate
+  aifs    previste    18  in più   +3.8  lontane   5.8 mn
+  ukmo    previste    16  in più   +1.9  lontane   6.2 mn
+  icon    previste    19  in più   +4.9  lontane   6.9 mn
+  ideale  previste    19  in più   +5.2  lontane   7.1 mn
+  gem     previste    19  in più   +5.6  lontane   7.4 mn
+  ecmwf   previste    20  in più   +5.9  lontane   9.3 mn
+  gfs     previste    23  in più   +9.1  lontane  10.8 mn
+calcolo 202612280711, dopo 6 ore, 4 barche; vere: 31 mn guadagnate
+  ukmo    previste    33  in più   +1.8  lontane  10.3 mn
+  aifs    previste    39  in più   +8.2  lontane  10.5 mn
+  icon    previste    40  in più   +9.0  lontane  11.2 mn
+  gem     previste    41  in più  +10.0  lontane  12.0 mn
+  ideale  previste    41  in più   +9.4  lontane  12.3 mn
+  ecmwf   previste    41  in più  +10.2  lontane  15.0 mn
+  gfs     previste    48  in più  +16.8  lontane  19.2 mn
+calcolo 202612280711, dopo 12 ore, 4 barche; vere: 77 mn guadagnate
+  aifs    previste    85  in più   +8.2  lontane  21.0 mn
+  ukmo    previste    77  in più   -0.5  lontane  21.8 mn
+  gem     previste    86  in più   +9.4  lontane  22.3 mn
+  ecmwf   previste    88  in più  +11.0  lontane  22.4 mn
+  icon    previste    81  in più   +4.3  lontane  24.3 mn
+  ideale  previste    86  in più   +8.9  lontane  25.9 mn
+  gfs     previste    97  in più  +19.5  lontane  29.0 mn
+calcolo 202612280711, dopo 24 ore, 3 barche; vere: 163 mn guadagnate
+  aifs    previste   194  in più  +30.6  lontane  45.1 mn
+  ecmwf   previste   198  in più  +34.9  lontane  46.8 mn
+  ukmo    previste   194  in più  +30.7  lontane  48.7 mn
+  icon    previste   193  in più  +29.9  lontane  51.0 mn
+  ideale  previste   201  in più  +37.4  lontane  51.0 mn
+  gem     previste   199  in più  +35.7  lontane  51.6 mn
+  gfs     previste   210  in più  +46.5  lontane  57.6 mn
+calcolo 202612280731, dopo 3 ore, 4 barche; vere: 14 mn guadagnate
+  aifs    previste    18  in più   +3.7  lontane   5.9 mn
+  ukmo    previste    16  in più   +1.7  lontane   6.6 mn
+  icon    previste    19  in più   +4.8  lontane   7.1 mn
+  gem     previste    20  in più   +5.4  lontane   7.2 mn
+  ideale  previste    19  in più   +4.9  lontane   7.4 mn
+  ecmwf   previste    20  in più   +5.8  lontane   9.1 mn
+  gfs     previste    23  in più   +9.0  lontane  10.8 mn
+calcolo 202612280731, dopo 6 ore, 4 barche; vere: 32 mn guadagnate
+  aifs    previste    40  in più   +8.2  lontane   9.9 mn
+  ukmo    previste    34  in più   +1.7  lontane  10.1 mn
+  icon    previste    40  in più   +8.7  lontane  11.2 mn
+  gem     previste    41  in più   +9.7  lontane  11.7 mn
+  ideale  previste    41  in più   +9.3  lontane  12.5 mn
+  ecmwf   previste    42  in più   +9.9  lontane  14.6 mn
+  gfs     previste    48  in più  +16.7  lontane  18.5 mn
+calcolo 202612280731, dopo 12 ore, 4 barche; vere: 79 mn guadagnate
+  ecmwf   previste    89  in più  +10.2  lontane  20.9 mn
+  aifs    previste    86  in più   +7.4  lontane  20.9 mn
+  gem     previste    87  in più   +8.2  lontane  22.7 mn
+  ukmo    previste    77  in più   -1.5  lontane  23.8 mn
+  icon    previste    82  in più   +3.4  lontane  23.9 mn
+  ideale  previste    87  in più   +8.3  lontane  25.2 mn
+  gfs     previste    98  in più  +18.7  lontane  26.9 mn
+calcolo 202612280731, dopo 24 ore, 3 barche; vere: 165 mn guadagnate
+  aifs    previste   196  in più  +30.5  lontane  44.3 mn
+  ecmwf   previste   200  in più  +34.5  lontane  46.3 mn
+  ukmo    previste   196  in più  +30.8  lontane  48.8 mn
+  ideale  previste   203  in più  +37.4  lontane  49.5 mn
+  icon    previste   195  in più  +29.9  lontane  50.3 mn
+  gem     previste   201  in più  +35.5  lontane  50.4 mn
+  gfs     previste   205  in più  +34.0  lontane  44.5 mn
+calcolo 202612280803, dopo 3 ore, 4 barche; vere: 15 mn guadagnate
+  aifs    previste    19  in più   +3.7  lontane   6.0 mn
+  ukmo    previste    17  in più   +2.6  lontane   6.5 mn
+  gem     previste    20  in più   +5.3  lontane   7.3 mn
+  icon    previste    20  in più   +4.8  lontane   7.4 mn
+  ideale  previste    20  in più   +5.1  lontane   7.7 mn
+  ecmwf   previste    21  in più   +5.7  lontane   9.3 mn
+  gfs     previste    24  in più   +8.9  lontane  11.2 mn
+calcolo 202612280803, dopo 6 ore, 4 barche; vere: 32 mn guadagnate
+  ukmo    previste    36  in più   +3.7  lontane   8.8 mn
+  aifs    previste    41  in più   +8.7  lontane  10.9 mn
+  icon    previste    41  in più   +8.8  lontane  11.4 mn
+  gem     previste    42  in più   +9.9  lontane  12.1 mn
+  ideale  previste    42  in più   +9.7  lontane  12.5 mn
+  ecmwf   previste    42  in più  +10.0  lontane  14.9 mn
+  gfs     previste    49  in più  +16.5  lontane  18.9 mn
+calcolo 202612280803, dopo 12 ore, 4 barche; vere: 81 mn guadagnate
+  aifs    previste    88  in più   +6.9  lontane  20.4 mn
+  ecmwf   previste    90  in più   +9.3  lontane  20.8 mn
+  gem     previste    89  in più   +7.5  lontane  22.6 mn
+  icon    previste    84  in più   +2.9  lontane  24.0 mn
+  ideale  previste    88  in più   +7.3  lontane  24.8 mn
+  gfs     previste    98  in più  +17.1  lontane  27.2 mn
+  ukmo    previste    78  in più   -2.5  lontane  27.4 mn
+calcolo 202612280803, dopo 24 ore, 3 barche; vere: 168 mn guadagnate
+  aifs    previste   198  in più  +31.0  lontane  42.9 mn
+  ecmwf   previste   202  in più  +34.2  lontane  45.8 mn
+  ukmo    previste   196  in più  +28.4  lontane  46.3 mn
+  gem     previste   203  in più  +35.8  lontane  48.1 mn
+  ideale  previste   204  in più  +36.5  lontane  49.1 mn
+  icon    previste   198  in più  +30.1  lontane  49.4 mn
+  gfs     previste   212  in più  +44.4  lontane  54.5 mn
+calcolo 202612280847, dopo 3 ore, 4 barche; vere: 16 mn guadagnate
+  aifs    previste    20  in più   +3.7  lontane   5.1 mn
+  ukmo    previste    17  in più   +1.1  lontane   5.3 mn
+  ecmwf   previste    19  in più   +3.3  lontane   6.2 mn
+  icon    previste    20  in più   +4.2  lontane   6.2 mn
+  ideale  previste    20  in più   +4.1  lontane   6.5 mn
+  gem     previste    21  in più   +4.5  lontane   7.0 mn
+  gfs     previste    24  in più   +8.4  lontane  10.0 mn
+calcolo 202612280847, dopo 6 ore, 4 barche; vere: 34 mn guadagnate
+  ukmo    previste    36  in più   +2.0  lontane   7.3 mn
+  aifs    previste    42  in più   +8.4  lontane  10.5 mn
+  icon    previste    41  in più   +7.6  lontane  10.6 mn
+  ecmwf   previste    41  in più   +7.0  lontane  11.5 mn
+  ideale  previste    42  in più   +8.5  lontane  11.5 mn
+  gem     previste    43  in più   +8.9  lontane  12.6 mn
+  gfs     previste    49  in più  +15.3  lontane  17.5 mn
+calcolo 202612280847, dopo 12 ore, 4 barche; vere: 85 mn guadagnate
+  aifs    previste    91  in più   +5.5  lontane  20.1 mn
+  ecmwf   previste    88  in più   +3.1  lontane  20.3 mn
+  gem     previste    91  in più   +5.8  lontane  20.9 mn
+  ukmo    previste    81  in più   -3.6  lontane  24.8 mn
+  gfs     previste    99  in più  +14.2  lontane  24.9 mn
+  ideale  previste    90  in più   +4.6  lontane  24.9 mn
+  icon    previste    86  in più   +0.7  lontane  25.4 mn
+calcolo 202612280847, dopo 24 ore, 3 barche; vere: 172 mn guadagnate
+  aifs    previste   203  in più  +31.0  lontane  40.3 mn
+  ecmwf   previste   201  in più  +29.3  lontane  42.3 mn
+  ukmo    previste   199  in più  +27.4  lontane  43.0 mn
+  gem     previste   207  in più  +34.6  lontane  44.5 mn
+  icon    previste   202  in più  +30.0  lontane  45.3 mn
+  ideale  previste   207  in più  +35.0  lontane  46.8 mn
+  gfs     previste   214  in più  +42.4  lontane  49.5 mn
+calcolo 202612281036, dopo 3 ore, 4 barche; vere: 17 mn guadagnate
+  ukmo    previste    17  in più   +0.1  lontane   2.5 mn
+  ideale  previste    20  in più   +3.0  lontane   3.8 mn
+  icon    previste    20  in più   +2.8  lontane   4.4 mn
+  gem     previste    21  in più   +3.8  lontane   4.5 mn
+  aifs    previste    22  in più   +4.2  lontane   4.6 mn
+  ecmwf   previste    20  in più   +2.9  lontane   5.3 mn
+  gfs     previste    22  in più   +4.7  lontane   6.2 mn
+calcolo 202612281036, dopo 6 ore, 4 barche; vere: 37 mn guadagnate
+  ukmo    previste    37  in più   -0.5  lontane   5.2 mn
+  ecmwf   previste    42  in più   +4.7  lontane   7.9 mn
+  icon    previste    41  in più   +3.6  lontane   8.4 mn
+  ideale  previste    42  in più   +4.7  lontane   8.4 mn
+  gem     previste    43  in più   +5.4  lontane   8.6 mn
+  aifs    previste    44  in più   +6.7  lontane  10.7 mn
+  gfs     previste    44  in più   +7.1  lontane  11.2 mn
+calcolo 202612281036, dopo 12 ore, 4 barche; vere: 93 mn guadagnate
+  ecmwf   previste    94  in più   +1.1  lontane  20.6 mn
+  aifs    previste    97  in più   +3.4  lontane  21.4 mn
+  ideale  previste    94  in più   +0.5  lontane  25.1 mn
+  ukmo    previste    88  in più   -5.4  lontane  25.4 mn
+  icon    previste    91  in più   -2.4  lontane  25.6 mn
+  gem     previste    94  in più   +1.2  lontane  26.1 mn
+  gfs     previste    95  in più   +1.7  lontane  26.3 mn
+calcolo 202612281036, dopo 24 ore, 3 barche; vere: 179 mn guadagnate
+  ecmwf   previste   210  in più  +31.2  lontane  38.4 mn
+  aifs    previste   212  in più  +33.3  lontane  39.4 mn
+  ukmo    previste   208  in più  +29.2  lontane  39.8 mn
+  gem     previste   214  in più  +34.8  lontane  40.8 mn
+  gfs     previste   211  in più  +31.7  lontane  40.9 mn
+  icon    previste   210  in più  +31.3  lontane  41.5 mn
+  ideale  previste   213  in più  +34.0  lontane  41.6 mn
+calcolo 202612281359, dopo 3 ore, 4 barche; vere: 22 mn guadagnate
+  ukmo    previste    20  in più   -1.7  lontane   5.1 mn
+  ecmwf   previste    22  in più   +0.8  lontane   5.6 mn
+  icon    previste    21  in più   -0.5  lontane   6.3 mn
+  gfs     previste    22  in più   +0.6  lontane   6.3 mn
+  aifs    previste    23  in più   +1.1  lontane   6.4 mn
+  ideale  previste    21  in più   -0.2  lontane   6.6 mn
+  gem     previste    21  in più   -0.4  lontane   7.3 mn
+calcolo 202612281359, dopo 6 ore, 4 barche; vere: 49 mn guadagnate
+  ecmwf   previste    47  in più   -2.1  lontane  12.3 mn
+  aifs    previste    47  in più   -1.8  lontane  14.4 mn
+  ideale  previste    45  in più   -3.8  lontane  18.1 mn
+  gfs     previste    45  in più   -3.8  lontane  18.5 mn
+  icon    previste    43  in più   -5.2  lontane  19.3 mn
+  gem     previste    45  in più   -3.6  lontane  19.7 mn
+  ukmo    previste    42  in più   -6.8  lontane  21.4 mn
+calcolo 202612281359, dopo 12 ore, 3 barche; vere: 90 mn guadagnate
+  ukmo    previste    98  in più   +7.6  lontane  26.2 mn
+  ideale  previste    99  in più   +8.7  lontane  26.4 mn
+  aifs    previste    99  in più   +8.4  lontane  26.6 mn
+  gem     previste    97  in più   +6.7  lontane  27.0 mn
+  ecmwf   previste    99  in più   +8.2  lontane  27.3 mn
+  gfs     previste    98  in più   +7.7  lontane  27.4 mn
+  icon    previste    98  in più   +7.7  lontane  29.8 mn
+calcolo 202612281359, dopo 24 ore, 3 barche; vere: 184 mn guadagnate
+  gfs     previste   226  in più  +41.8  lontane  45.9 mn
+  ecmwf   previste   227  in più  +43.1  lontane  47.7 mn
+  aifs    previste   229  in più  +44.4  lontane  48.1 mn
+  gem     previste   230  in più  +45.7  lontane  49.2 mn
+  ukmo    previste   229  in più  +44.9  lontane  49.2 mn
+  ideale  previste   229  in più  +45.1  lontane  49.7 mn
+  icon    previste   229  in più  +44.7  lontane  49.8 mn
+calcolo 202612281640, dopo 3 ore, 4 barche; vere: 27 mn guadagnate
+  ecmwf   previste    25  in più   -2.4  lontane   7.3 mn
+  aifs    previste    24  in più   -2.7  lontane  10.2 mn
+  gem     previste    24  in più   -3.5  lontane  13.6 mn
+  ideale  previste    23  in più   -4.5  lontane  14.9 mn
+  icon    previste    22  in più   -5.1  lontane  15.5 mn
+  gfs     previste    22  in più   -5.0  lontane  16.1 mn
+  ukmo    previste    22  in più   -5.2  lontane  17.5 mn
+calcolo 202612281640, dopo 6 ore, 4 barche; vere: 56 mn guadagnate
+  ecmwf   previste    53  in più   -2.9  lontane  13.6 mn
+  aifs    previste    53  in più   -3.3  lontane  16.0 mn
+  gem     previste    52  in più   -3.7  lontane  20.0 mn
+  ideale  previste    51  in più   -5.1  lontane  20.8 mn
+  gfs     previste    50  in più   -5.7  lontane  22.6 mn
+  icon    previste    50  in più   -5.7  lontane  22.8 mn
+  ukmo    previste    51  in più   -4.7  lontane  23.2 mn
+calcolo 202612281640, dopo 12 ore, 3 barche; vere: 95 mn guadagnate
+  gfs     previste   106  in più  +10.3  lontane  28.8 mn
+  ecmwf   previste   108  in più  +12.5  lontane  29.3 mn
+  aifs    previste   105  in più  +10.2  lontane  30.7 mn
+  gem     previste   108  in più  +12.5  lontane  30.8 mn
+  ideale  previste   108  in più  +13.2  lontane  30.9 mn
+  ukmo    previste   111  in più  +15.7  lontane  32.3 mn
+  icon    previste   107  in più  +12.1  lontane  34.5 mn
+calcolo 202612281640, dopo 24 ore, 1 barche; vere: 146 mn guadagnate
+  gfs     previste   219  in più  +73.1  lontane  86.8 mn
+  aifs    previste   224  in più  +77.9  lontane  87.7 mn
+  ukmo    previste   219  in più  +72.5  lontane  88.7 mn
+  icon    previste   222  in più  +75.7  lontane  89.6 mn
+  ecmwf   previste   224  in più  +77.3  lontane  89.7 mn
+  gem     previste   220  in più  +73.5  lontane  89.7 mn
+  ideale  previste   223  in più  +77.2  lontane  92.3 mn
+calcolo 202612281647, dopo 3 ore, 4 barche; vere: 27 mn guadagnate
+  ecmwf   previste    25  in più   -2.4  lontane   7.3 mn
+  aifs    previste    24  in più   -2.7  lontane  10.2 mn
+  gem     previste    24  in più   -3.5  lontane  13.6 mn
+  ideale  previste    23  in più   -4.4  lontane  15.0 mn
+  icon    previste    22  in più   -5.1  lontane  15.5 mn
+  gfs     previste    23  in più   -4.5  lontane  17.1 mn
+  ukmo    previste    22  in più   -5.2  lontane  17.5 mn
+calcolo 202612281647, dopo 6 ore, 4 barche; vere: 56 mn guadagnate
+  ecmwf   previste    53  in più   -2.9  lontane  13.6 mn
+  aifs    previste    53  in più   -3.3  lontane  16.0 mn
+  gem     previste    52  in più   -3.7  lontane  20.0 mn
+  ideale  previste    51  in più   -4.9  lontane  21.2 mn
+  icon    previste    50  in più   -5.7  lontane  22.8 mn
+  gfs     previste    51  in più   -4.9  lontane  23.2 mn
+  ukmo    previste    51  in più   -4.7  lontane  23.2 mn
+calcolo 202612281647, dopo 12 ore, 3 barche; vere: 95 mn guadagnate
+  ecmwf   previste   108  in più  +12.5  lontane  29.3 mn
+  aifs    previste   105  in più  +10.2  lontane  30.7 mn
+  gem     previste   108  in più  +12.5  lontane  30.8 mn
+  ideale  previste   109  in più  +13.4  lontane  31.0 mn
+  gfs     previste   106  in più  +10.7  lontane  32.1 mn
+  ukmo    previste   111  in più  +15.7  lontane  32.3 mn
+  icon    previste   107  in più  +12.1  lontane  34.5 mn
+calcolo 202612281647, dopo 24 ore, 1 barche; vere: 146 mn guadagnate
+  aifs    previste   224  in più  +77.9  lontane  87.7 mn
+  ukmo    previste   219  in più  +72.5  lontane  88.7 mn
+  icon    previste   222  in più  +75.7  lontane  89.6 mn
+  gfs     previste   219  in più  +72.5  lontane  89.6 mn
+  ecmwf   previste   224  in più  +77.3  lontane  89.7 mn
+  gem     previste   220  in più  +73.5  lontane  89.7 mn
+  ideale  previste   223  in più  +76.9  lontane  91.4 mn
+calcolo 202612281816, dopo 3 ore, 4 barche; vere: 28 mn guadagnate
+  ecmwf   previste    27  in più   -1.0  lontane   6.2 mn
+  aifs    previste    26  in più   -1.8  lontane   8.0 mn
+  ideale  previste    26  in più   -2.1  lontane   8.4 mn
+  gfs     previste    26  in più   -1.6  lontane   9.6 mn
+  icon    previste    25  in più   -3.4  lontane  10.2 mn
+  gem     previste    25  in più   -2.4  lontane  10.6 mn
+  ukmo    previste    24  in più   -3.7  lontane  13.3 mn
+calcolo 202612281816, dopo 6 ore, 4 barche; vere: 57 mn guadagnate
+  ecmwf   previste    58  in più   +1.8  lontane  12.0 mn
+  gfs     previste    58  in più   +1.3  lontane  14.0 mn
+  ideale  previste    57  in più   +0.5  lontane  14.2 mn
+  gem     previste    57  in più   +0.4  lontane  14.4 mn
+  aifs    previste    57  in più   -0.1  lontane  14.9 mn
+  icon    previste    55  in più   -1.3  lontane  16.7 mn
+  ukmo    previste    57  in più   +0.2  lontane  18.6 mn
+calcolo 202612281816, dopo 12 ore, 3 barche; vere: 97 mn guadagnate
+  ecmwf   previste   112  in più  +15.6  lontane  32.4 mn
+  aifs    previste   109  in più  +12.2  lontane  33.9 mn
+  icon    previste   112  in più  +15.5  lontane  35.8 mn
+  gem     previste   113  in più  +15.9  lontane  36.1 mn
+  gfs     previste   110  in più  +12.9  lontane  36.7 mn
+  ideale  previste   112  in più  +15.5  lontane  37.4 mn
+  ukmo    previste   116  in più  +18.7  lontane  38.7 mn
+calcolo 202612281938, dopo 3 ore, 4 barche; vere: 29 mn guadagnate
+  ecmwf   previste    29  in più   +0.1  lontane   7.1 mn
+  aifs    previste    29  in più   -0.1  lontane   7.5 mn
+  ideale  previste    28  in più   -0.7  lontane   8.1 mn
+  gem     previste    28  in più   -0.6  lontane   8.5 mn
+  gfs     previste    28  in più   -0.3  lontane   8.9 mn
+  icon    previste    27  in più   -1.5  lontane   9.8 mn
+  ukmo    previste    28  in più   -1.2  lontane  11.1 mn
+calcolo 202612281938, dopo 6 ore, 3 barche; vere: 47 mn guadagnate
+  ecmwf   previste    54  in più   +7.1  lontane  17.7 mn
+  aifs    previste    53  in più   +5.7  lontane  18.9 mn
+  ideale  previste    54  in più   +7.1  lontane  19.2 mn
+  gem     previste    54  in più   +6.6  lontane  19.3 mn
+  gfs     previste    54  in più   +6.7  lontane  19.3 mn
+  icon    previste    55  in più   +7.3  lontane  21.0 mn
+  ukmo    previste    56  in più   +8.6  lontane  23.1 mn
+calcolo 202612281938, dopo 12 ore, 3 barche; vere: 98 mn guadagnate
+  ecmwf   previste   114  in più  +16.1  lontane  34.0 mn
+  aifs    previste   112  in più  +14.3  lontane  34.9 mn
+  gem     previste   106  in più  +13.6  lontane  29.1 mn
+  ideale  previste   116  in più  +17.8  lontane  39.7 mn
+  ukmo    previste   118  in più  +20.4  lontane  42.2 mn
+  icon    previste   115  in più  +16.8  lontane  42.2 mn
+  gfs     previste   103  in più  +10.6  lontane  32.1 mn
+calcolo 202612282014, dopo 3 ore, 4 barche; vere: 29 mn guadagnate
+  ecmwf   previste    30  in più   +0.5  lontane   7.4 mn
+  aifs    previste    29  in più   +0.1  lontane   7.8 mn
+  ideale  previste    29  in più   -0.0  lontane   8.0 mn
+  gem     previste    29  in più   -0.3  lontane   8.4 mn
+  icon    previste    29  in più   -0.4  lontane   8.7 mn
+  gfs     previste    30  in più   +0.4  lontane   8.8 mn
+  ukmo    previste    29  in più   +0.2  lontane  10.0 mn
+calcolo 202612282014, dopo 6 ore, 3 barche; vere: 47 mn guadagnate
+  ecmwf   previste    55  in più   +8.0  lontane  19.3 mn
+  gfs     previste    55  in più   +7.6  lontane  20.8 mn
+  ideale  previste    55  in più   +7.9  lontane  20.9 mn
+  aifs    previste    54  in più   +6.6  lontane  21.1 mn
+  gem     previste    55  in più   +7.8  lontane  21.5 mn
+  icon    previste    55  in più   +8.2  lontane  22.4 mn
+  ukmo    previste    55  in più   +8.3  lontane  26.3 mn
+calcolo 202612282014, dopo 12 ore, 3 barche; vere: 98 mn guadagnate
+  ecmwf   previste   115  in più  +16.9  lontane  33.8 mn
+  aifs    previste   114  in più  +15.4  lontane  34.0 mn
+  gem     previste   118  in più  +19.3  lontane  36.8 mn
+  icon    previste   116  in più  +18.2  lontane  38.2 mn
+  ideale  previste   116  in più  +17.9  lontane  40.3 mn
+  gfs     previste   113  in più  +14.9  lontane  43.0 mn
+  ukmo    previste   117  in più  +18.8  lontane  43.6 mn
+calcolo 202612282217, dopo 3 ore, 4 barche; vere: 29 mn guadagnate
+  gfs     previste    29  in più   +6.1  lontane  10.6 mn
+  ideale  previste    28  in più   +5.8  lontane  12.2 mn
+  icon    previste    29  in più   +5.9  lontane  12.2 mn
+  ukmo    previste    34  in più   +4.6  lontane  10.4 mn
+  gem     previste    32  in più   +2.9  lontane  11.8 mn
+  ecmwf   previste    32  in più   +3.3  lontane  13.2 mn
+  aifs    previste    31  in più   +1.7  lontane  13.6 mn
+calcolo 202612282217, dopo 6 ore, 3 barche; vere: 47 mn guadagnate
+  gfs     previste    58  in più  +11.2  lontane  23.4 mn
+  aifs    previste    57  in più   +9.9  lontane  25.5 mn
+  ideale  previste    59  in più  +11.7  lontane  25.9 mn
+  ecmwf   previste    57  in più  +10.2  lontane  26.3 mn
+  icon    previste    58  in più  +11.4  lontane  27.0 mn
+  gem     previste    59  in più  +11.9  lontane  27.2 mn
+  ukmo    previste    60  in più  +12.5  lontane  28.2 mn
+calcolo 202612282217, dopo 12 ore, 3 barche; vere: 99 mn guadagnate
+  aifs    previste   121  in più  +22.0  lontane  31.0 mn
+  ecmwf   previste   120  in più  +21.4  lontane  34.0 mn
+  gem     previste   123  in più  +24.5  lontane  34.1 mn
+  icon    previste   121  in più  +22.8  lontane  34.6 mn
+  ideale  previste   122  in più  +23.4  lontane  35.7 mn
+  ukmo    previste   123  in più  +24.3  lontane  37.1 mn
+  gfs     previste   118  in più  +20.0  lontane  37.5 mn
+calcolo 202612282226, dopo 3 ore, 4 barche; vere: 29 mn guadagnate
+  gfs     previste    29  in più   +6.3  lontane  10.3 mn
+  ideale  previste    28  in più   +5.7  lontane  12.0 mn
+  icon    previste    29  in più   +5.9  lontane  12.2 mn
+  ukmo    previste    34  in più   +4.6  lontane  10.4 mn
+  gem     previste    32  in più   +2.9  lontane  11.8 mn
+  ecmwf   previste    32  in più   +3.3  lontane  13.2 mn
+  aifs    previste    31  in più   +1.7  lontane  13.6 mn
+calcolo 202612282226, dopo 6 ore, 3 barche; vere: 47 mn guadagnate
+  gfs     previste    59  in più  +11.9  lontane  21.1 mn
+  aifs    previste    57  in più   +9.9  lontane  25.5 mn
+  ideale  previste    59  in più  +11.4  lontane  25.7 mn
+  ecmwf   previste    57  in più  +10.2  lontane  26.3 mn
+  icon    previste    58  in più  +11.4  lontane  27.0 mn
+  gem     previste    59  in più  +11.9  lontane  27.2 mn
+  ukmo    previste    60  in più  +12.5  lontane  28.2 mn
+calcolo 202612282226, dopo 12 ore, 3 barche; vere: 99 mn guadagnate
+  aifs    previste   121  in più  +22.0  lontane  31.0 mn
+  gfs     previste   120  in più  +21.2  lontane  31.9 mn
+  ecmwf   previste   120  in più  +21.4  lontane  34.0 mn
+  gem     previste   123  in più  +24.5  lontane  34.1 mn
+  icon    previste   121  in più  +22.8  lontane  34.6 mn
+  ideale  previste   122  in più  +23.3  lontane  35.0 mn
+  ukmo    previste   123  in più  +24.3  lontane  37.1 mn
+calcolo 202612282304, dopo 3 ore, 3 barche; vere: 23 mn guadagnate
+  gfs     previste    30  in più   +6.9  lontane  11.1 mn
+  ecmwf   previste    29  in più   +6.2  lontane  13.2 mn
+  aifs    previste    28  in più   +5.9  lontane  13.3 mn
+  icon    previste    29  in più   +6.6  lontane  13.9 mn
+  gem     previste    29  in più   +6.6  lontane  14.2 mn
+  ideale  previste    29  in più   +6.2  lontane  14.5 mn
+  ukmo    previste    30  in più   +7.1  lontane  14.5 mn
+calcolo 202612282304, dopo 6 ore, 3 barche; vere: 47 mn guadagnate
+  gfs     previste    59  in più  +11.4  lontane  23.5 mn
+  ecmwf   previste    58  in più  +11.0  lontane  25.1 mn
+  aifs    previste    58  in più  +10.4  lontane  26.1 mn
+  ideale  previste    59  in più  +11.8  lontane  27.7 mn
+  icon    previste    59  in più  +11.8  lontane  28.0 mn
+  gem     previste    60  in più  +12.2  lontane  30.0 mn
+  ukmo    previste    60  in più  +13.0  lontane  30.3 mn
+calcolo 202612282304, dopo 12 ore, 3 barche; vere: 96 mn guadagnate
+  ecmwf   previste   122  in più  +25.5  lontane  31.3 mn
+  aifs    previste   122  in più  +26.0  lontane  32.4 mn
+  gfs     previste   121  in più  +24.9  lontane  33.6 mn
+  icon    previste   123  in più  +26.4  lontane  35.3 mn
+  gem     previste   125  in più  +28.4  lontane  35.9 mn
+  ideale  previste   123  in più  +26.9  lontane  36.2 mn
+  ukmo    previste   124  in più  +28.0  lontane  37.3 mn
+calcolo 202612290109, dopo 3 ore, 3 barche; vere: 24 mn guadagnate
+  aifs    previste    30  in più   +5.2  lontane  12.9 mn
+  ecmwf   previste    29  in più   +4.9  lontane  12.9 mn
+  gfs     previste    30  in più   +5.3  lontane  13.4 mn
+  ideale  previste    30  in più   +5.8  lontane  13.9 mn
+  icon    previste    30  in più   +5.6  lontane  15.3 mn
+  gem     previste    31  in più   +6.3  lontane  15.6 mn
+  ukmo    previste    31  in più   +6.4  lontane  15.9 mn
+calcolo 202612290109, dopo 6 ore, 3 barche; vere: 50 mn guadagnate
+  ecmwf   previste    59  in più   +9.2  lontane  25.9 mn
+  aifs    previste    59  in più   +8.9  lontane  27.6 mn
+  gfs     previste    60  in più   +9.5  lontane  28.0 mn
+  ideale  previste    61  in più  +10.8  lontane  29.9 mn
+  icon    previste    60  in più   +9.6  lontane  30.7 mn
+  gem     previste    61  in più  +11.2  lontane  30.8 mn
+  ukmo    previste    62  in più  +11.5  lontane  31.2 mn
+calcolo 202612290109, dopo 12 ore, 3 barche; vere: 95 mn guadagnate
+  ecmwf   previste   125  in più  +29.9  lontane  33.2 mn
+  gfs     previste   125  in più  +30.3  lontane  35.2 mn
+  icon    previste   126  in più  +31.0  lontane  35.7 mn
+  aifs    previste   127  in più  +31.8  lontane  36.1 mn
+  ideale  previste   127  in più  +31.8  lontane  36.9 mn
+  gem     previste   129  in più  +34.1  lontane  37.9 mn
+  ukmo    previste   128  in più  +32.7  lontane  38.0 mn
+calcolo 202612290312, dopo 3 ore, 3 barche; vere: 25 mn guadagnate
+  ecmwf   previste    30  in più   +4.8  lontane  13.8 mn
+  gfs     previste    30  in più   +4.4  lontane  15.4 mn
+  icon    previste    30  in più   +4.4  lontane  18.0 mn
+  aifs    previste    29  in più   +4.2  lontane  18.0 mn
+  ideale  previste    30  in più   +5.1  lontane  18.4 mn
+  ukmo    previste    31  in più   +5.6  lontane  19.4 mn
+  gem     previste    31  in più   +5.4  lontane  20.0 mn
+calcolo 202612290312, dopo 6 ore, 3 barche; vere: 51 mn guadagnate
+  ecmwf   previste    60  in più   +8.8  lontane  21.9 mn
+  aifs    previste    60  in più   +8.5  lontane  23.6 mn
+  gfs     previste    61  in più   +9.1  lontane  25.7 mn
+  gem     previste    61  in più   +9.9  lontane  26.6 mn
+  icon    previste    60  in più   +8.4  lontane  28.0 mn
+  ideale  previste    61  in più   +9.3  lontane  29.1 mn
+  ukmo    previste    61  in più   +9.2  lontane  30.0 mn
+calcolo 202612290312, dopo 12 ore, 3 barche; vere: 92 mn guadagnate
+  ecmwf   previste   125  in più  +32.8  lontane  36.5 mn
+  icon    previste   124  in più  +32.3  lontane  37.0 mn
+  gfs     previste   125  in più  +32.6  lontane  37.3 mn
+  ideale  previste   127  in più  +34.9  lontane  39.4 mn
+  ukmo    previste   127  in più  +35.0  lontane  39.5 mn
+  aifs    previste   128  in più  +35.9  lontane  39.6 mn
+  gem     previste   129  in più  +36.9  lontane  41.5 mn
+calcolo 202612290431, dopo 3 ore, 3 barche; vere: 26 mn guadagnate
+  ecmwf   previste    30  in più   +4.0  lontane  17.5 mn
+  aifs    previste    29  in più   +3.1  lontane  18.5 mn
+  gfs     previste    31  in più   +4.9  lontane  18.9 mn
+  icon    previste    30  in più   +3.6  lontane  18.9 mn
+  ideale  previste    30  in più   +4.6  lontane  20.1 mn
+  gem     previste    17  in più   +3.7  lontane  15.3 mn
+  ukmo    previste    17  in più   +3.4  lontane  15.5 mn
+calcolo 202612290431, dopo 6 ore, 3 barche; vere: 51 mn guadagnate
+  ecmwf   previste    61  in più  +10.1  lontane  18.9 mn
+  aifs    previste    61  in più  +10.0  lontane  20.6 mn
+  gem     previste    61  in più  +10.6  lontane  22.8 mn
+  gfs     previste    61  in più  +10.3  lontane  23.2 mn
+  ukmo    previste    61  in più  +10.2  lontane  24.6 mn
+  icon    previste    60  in più   +9.2  lontane  24.6 mn
+  ideale  previste    61  in più  +10.3  lontane  25.0 mn
+calcolo 202612290431, dopo 12 ore, 3 barche; vere: 90 mn guadagnate
+  aifs    previste   125  in più  +45.8  lontane  52.1 mn
+  gem     previste   125  in più  +46.2  lontane  53.5 mn
+  icon    previste   123  in più  +32.4  lontane  37.9 mn
+  ecmwf   previste   124  in più  +34.3  lontane  38.9 mn
+  gfs     previste   124  in più  +34.2  lontane  40.2 mn
+  ukmo    previste   125  in più  +35.1  lontane  40.5 mn
+  ideale  previste   126  in più  +35.6  lontane  40.9 mn
+calcolo 202612290634, dopo 3 ore, 3 barche; vere: 26 mn guadagnate
+  aifs    previste    28  in più   +2.1  lontane   9.3 mn
+  ecmwf   previste    29  in più   +3.1  lontane  11.0 mn
+  gfs     previste    29  in più   +3.1  lontane  15.5 mn
+  gem     previste    29  in più   +2.5  lontane  16.1 mn
+  ideale  previste    29  in più   +2.9  lontane  16.5 mn
+  icon    previste    29  in più   +2.7  lontane  16.5 mn
+  ukmo    previste    29  in più   +2.8  lontane  16.7 mn
+calcolo 202612290634, dopo 6 ore, 3 barche; vere: 46 mn guadagnate
+  aifs    previste    62  in più  +15.7  lontane  17.7 mn
+  ecmwf   previste    62  in più  +16.2  lontane  18.5 mn
+  icon    previste    61  in più  +14.7  lontane  20.2 mn
+  gfs     previste    62  in più  +15.9  lontane  20.2 mn
+  ideale  previste    62  in più  +15.8  lontane  20.8 mn
+  gem     previste    62  in più  +16.4  lontane  21.1 mn
+  ukmo    previste    61  in più  +15.2  lontane  21.6 mn
+calcolo 202612290638, dopo 3 ore, 3 barche; vere: 26 mn guadagnate
+  ecmwf   previste    30  in più   +3.3  lontane  10.7 mn
+  aifs    previste    28  in più   +1.5  lontane  11.7 mn
+  gfs     previste    30  in più   +3.4  lontane  15.2 mn
+  gem     previste    29  in più   +3.1  lontane  15.3 mn
+  ideale  previste    30  in più   +3.3  lontane  15.8 mn
+  icon    previste    29  in più   +2.9  lontane  16.4 mn
+  ukmo    previste    29  in più   +2.9  lontane  17.0 mn
+calcolo 202612290638, dopo 6 ore, 3 barche; vere: 46 mn guadagnate
+  aifs    previste    61  in più  +14.6  lontane  17.6 mn
+  ecmwf   previste    62  in più  +16.3  lontane  18.6 mn
+  icon    previste    61  in più  +14.9  lontane  19.8 mn
+  gfs     previste    62  in più  +15.8  lontane  20.0 mn
+  ideale  previste    62  in più  +15.9  lontane  20.2 mn
+  gem     previste    63  in più  +16.7  lontane  21.0 mn
+  ukmo    previste    61  in più  +15.3  lontane  21.8 mn
+calcolo 202612290700, dopo 3 ore, 3 barche; vere: 26 mn guadagnate
+  ecmwf   previste    30  in più   +3.8  lontane   5.6 mn
+  aifs    previste    28  in più   +2.0  lontane   8.0 mn
+  gem     previste    29  in più   +3.2  lontane  12.7 mn
+  gfs     previste    29  in più   +3.0  lontane  15.3 mn
+  icon    previste    29  in più   +2.7  lontane  16.0 mn
+  ideale  previste    29  in più   +2.7  lontane  16.0 mn
+  ukmo    previste    29  in più   +2.4  lontane  17.1 mn
+calcolo 202612290700, dopo 6 ore, 3 barche; vere: 45 mn guadagnate
+  aifs    previste    61  in più  +15.3  lontane  16.8 mn
+  ecmwf   previste    63  in più  +17.2  lontane  17.3 mn
+  icon    previste    60  in più  +15.0  lontane  18.9 mn
+  gfs     previste    62  in più  +16.2  lontane  20.1 mn
+  gem     previste    62  in più  +17.2  lontane  20.4 mn
+  ideale  previste    61  in più  +15.8  lontane  21.1 mn
+  ukmo    previste    61  in più  +15.7  lontane  21.4 mn
+calcolo 202612290741, dopo 3 ore, 3 barche; vere: 24 mn guadagnate
+  aifs    previste    29  in più   +4.7  lontane   7.7 mn
+  ecmwf   previste    30  in più   +5.4  lontane  10.4 mn
+  gem     previste    30  in più   +5.4  lontane  10.9 mn
+  gfs     previste    29  in più   +5.1  lontane  11.2 mn
+  ukmo    previste    29  in più   +5.1  lontane  12.0 mn
+  ideale  previste    29  in più   +5.3  lontane  12.4 mn
+  icon    previste    29  in più   +5.2  lontane  12.4 mn
+calcolo 202612290741, dopo 6 ore, 3 barche; vere: 44 mn guadagnate
+  icon    previste    59  in più  +15.5  lontane  17.2 mn
+  aifs    previste    61  in più  +17.3  lontane  18.1 mn
+  ukmo    previste    61  in più  +17.2  lontane  19.6 mn
+  ideale  previste    61  in più  +17.2  lontane  19.8 mn
+  ecmwf   previste    60  in più  +16.7  lontane  20.2 mn
+  gfs     previste    60  in più  +16.7  lontane  20.7 mn
+  gem     previste    62  in più  +18.7  lontane  20.7 mn
+calcolo 202612290746, dopo 3 ore, 3 barche; vere: 23 mn guadagnate
+  ecmwf   previste    30  in più   +7.0  lontane   7.0 mn
+  aifs    previste    29  in più   +6.0  lontane   9.2 mn
+  gem     previste    30  in più   +6.2  lontane  10.9 mn
+  ideale  previste    30  in più   +6.2  lontane  11.9 mn
+  gfs     previste    29  in più   +5.8  lontane  12.0 mn
+  ukmo    previste    29  in più   +5.8  lontane  12.6 mn
+  icon    previste    29  in più   +5.7  lontane  13.2 mn
+calcolo 202612290746, dopo 6 ore, 3 barche; vere: 43 mn guadagnate
+  icon    previste    59  in più  +15.6  lontane  17.3 mn
+  ecmwf   previste    61  in più  +17.9  lontane  17.9 mn
+  aifs    previste    61  in più  +17.8  lontane  18.4 mn
+  ideale  previste    61  in più  +17.3  lontane  19.4 mn
+  ukmo    previste    61  in più  +17.5  lontane  20.0 mn
+  gfs     previste    60  in più  +16.8  lontane  20.8 mn
+  gem     previste    62  in più  +19.0  lontane  20.9 mn
+calcolo 202612290955, dopo 3 ore, 3 barche; vere: 19 mn guadagnate
+  icon    previste    28  in più   +9.1  lontane  11.3 mn
+  ideale  previste    30  in più  +11.4  lontane  12.0 mn
+  ukmo    previste    30  in più  +11.2  lontane  12.7 mn
+  aifs    previste    32  in più  +12.8  lontane  12.9 mn
+  ecmwf   previste    31  in più  +12.2  lontane  12.9 mn
+  gem     previste    32  in più  +12.6  lontane  13.3 mn
+  gfs     previste    30  in più  +11.1  lontane  14.8 mn
+calcolo 202612290955, dopo 6 ore, 3 barche; vere: 39 mn guadagnate
+  icon    previste    56  in più  +16.8  lontane  18.3 mn
+  ideale  previste    59  in più  +20.4  lontane  20.8 mn
+  ukmo    previste    60  in più  +20.8  lontane  20.9 mn
+  ecmwf   previste    60  in più  +21.1  lontane  21.5 mn
+  gem     previste    61  in più  +22.3  lontane  22.6 mn
+  gfs     previste    59  in più  +19.8  lontane  23.7 mn
+  aifs    previste    62  in più  +23.4  lontane  24.2 mn
+calcolo 202612291028, dopo 3 ore, 3 barche; vere: 19 mn guadagnate
+  icon    previste    28  in più   +8.8  lontane  10.5 mn
+  ideale  previste    30  in più  +11.3  lontane  11.9 mn
+  ecmwf   previste    31  in più  +12.3  lontane  12.6 mn
+  ukmo    previste    30  in più  +11.3  lontane  12.9 mn
+  aifs    previste    32  in più  +13.1  lontane  13.2 mn
+  gem     previste    32  in più  +12.9  lontane  13.3 mn
+  gfs     previste    29  in più  +10.2  lontane  14.8 mn
+calcolo 202612291028, dopo 6 ore, 3 barche; vere: 39 mn guadagnate
+  icon    previste    55  in più  +16.2  lontane  18.0 mn
+  ideale  previste    59  in più  +19.8  lontane  20.4 mn
+  ukmo    previste    59  in più  +20.3  lontane  20.5 mn
+  ecmwf   previste    60  in più  +20.3  lontane  21.0 mn
+  gem     previste    61  in più  +21.5  lontane  22.2 mn
+  gfs     previste    58  in più  +18.9  lontane  23.4 mn
+  aifs    previste    62  in più  +22.8  lontane  24.0 mn
+calcolo 202612291347, dopo 3 ore, 3 barche; vere: 20 mn guadagnate
+  icon    previste    27  in più   +6.3  lontane   8.6 mn
+  gfs     previste    27  in più   +6.5  lontane   8.8 mn
+  ukmo    previste    27  in più   +7.2  lontane   8.8 mn
+  ecmwf   previste    27  in più   +6.6  lontane   8.8 mn
+  ideale  previste    27  in più   +7.0  lontane   9.1 mn
+  gem     previste    28  in più   +7.3  lontane   9.9 mn
+  aifs    previste    29  in più   +8.7  lontane  10.5 mn
